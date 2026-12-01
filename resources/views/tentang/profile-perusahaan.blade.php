@@ -289,30 +289,5 @@
 
         </div>
 
-        <div class="profile-section lembaga-section">
 
-            <div style="display: flex; gap: 30px; justify-content: center; margin-top: 50px;">
-
-                <div>
-                    <img src="{{ asset('images/tentangkami/1.png') }}" alt="Foto 1"
-                        style="width: 80px; height: 80px; object-fit: contain; border-radius: 5px;">
-                </div>
-
-                <div>
-                    <img src="{{ asset('images/tentangkami/2.png') }}" alt="Foto 2"
-                        style="width: 80px; height: 80px; object-fit: contain; border-radius: 5px;">
-                </div>
-
-                <div>
-                    <img src="{{ asset('images/tentangkami/3.png') }}" alt="Foto 3"
-                        style="width: 80px; height: 80px; object-fit: contain; border-radius: 5px;">
-                </div>
-
-                <div>
-                    <img src="{{ asset('images/tentangkami/4.png') }}" alt="Foto 4"
-                        style="width: 60px; height: 60px; object-fit: contain; border-radius: 5px;">
-                </div>
-
-            </div>
-        </div>
     @endsection
