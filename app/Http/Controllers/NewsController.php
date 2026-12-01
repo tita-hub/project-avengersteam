@@ -3,12 +3,16 @@
 namespace App\Http\Controllers;
 
 use App\Models\News;
+use App\Support\NewsAutoSync;
 use Illuminate\Http\Request;
 
 class NewsController extends Controller
 {
     public function index(Request $request)
     {
+        // Ambil berita terbaru dari Newsmaker kalau sudah > 15 menit
+        NewsAutoSync::run();
+
         // Ambil kata kunci dari kotak pencarian (?q=...)
         $q = trim((string) $request->query('q', ''));
 

@@ -39,4 +39,8 @@ return [
         'api_key' => env('OPENAI_API_KEY'),
     ],
 
+    'newsmaker' => [
+    'auto_sync' => env('NEWS_AUTO_SYNC', true),
+    ],
+
 ];

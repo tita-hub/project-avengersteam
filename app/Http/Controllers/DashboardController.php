@@ -3,11 +3,15 @@
 namespace App\Http\Controllers;
 
 use App\Models\News;
+use App\Support\NewsAutoSync;
 
 class DashboardController extends Controller
 {
     public function index()
     {
+        // Ambil berita terbaru dari Newsmaker kalau sudah > 15 menit
+        NewsAutoSync::run();
+
         $latestNews = News::query()
             ->orderByDesc('published_at')
             ->orderByDesc('id')
