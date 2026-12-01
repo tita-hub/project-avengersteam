@@ -819,7 +819,7 @@
     padding: 15px;
     overflow: hidden;
     border-radius: 18px;
-    background: #ffffff; 
+    background: #ffffff;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     font-family: 'arial', sans-serif;
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.3s ease;
@@ -1403,7 +1403,7 @@ body.modal-open {
     }
 
 
-    
+
 
     .avengers-team-page .video-box,
     .avengers-team-page .member-list {
@@ -2238,7 +2238,7 @@ body.modal-open {
     display: -webkit-box;
 
     -webkit-line-clamp: 2;
-
+    line-clamp: 2;
 
     -webkit-box-orient: vertical;
 
@@ -2257,6 +2257,7 @@ body.modal-open {
     display: -webkit-box;
 
     -webkit-line-clamp: 3;
+    line-clamp: 3;
 
     -webkit-box-orient: vertical;
 
@@ -8011,7 +8012,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     width: 245px;
 
     padding: 7px;
-    
+
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -8449,7 +8450,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 
 @media (max-width: 400px) {
-    
+
     .top-logo {
         gap: 6px !important;
     }
@@ -17541,6 +17542,348 @@ body {
     }
 }
 
+/* ============================================================
+   NEWS PAGINATION - FIX OFFSIDE
+   Tempel PALING BAWAH di file CSS utama (app.css)
+   ============================================================ */
 
+.news-page .news-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+    max-width: 100%;
+    margin-top: 30px;
+}
 
+/* Nomor boleh turun baris kalau tetap tidak muat (pengaman) */
+.news-page .news-page-numbers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 0;
+}
 
+/* Titik-titik "…" */
+.news-page .news-page-ellipsis {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 38px;
+    color: #9aa19d;
+    font-size: 13px;
+    font-weight: 700;
+    user-select: none;
+}
+
+.news-page .news-page-btn {
+    flex-shrink: 0;
+}
+
+/* ---------- HP ---------- */
+@media (max-width: 520px) {
+
+    .news-page .news-pagination {
+        gap: 5px;
+    }
+
+    .news-page .news-page-numbers {
+        gap: 4px;
+    }
+
+    /* Tombol Previous / Next jadi ikon saja */
+    .news-page .news-page-btn {
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+        padding: 0;
+    }
+
+    .news-page .news-page-btn-label {
+        display: none;
+    }
+
+    .news-page .news-page-number {
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+        font-size: 10px;
+    }
+
+    .news-page .news-page-ellipsis {
+        width: 16px;
+        height: 34px;
+    }
+
+    /* Di HP cukup 1 nomor di kiri & kanan halaman aktif */
+    .news-page .news-page-number.is-far {
+        display: none;
+    }
+}
+
+/* ============================================================
+   HALAMAN ANALISIS / BERITA
+   Desktop 3 kolom, tablet & HP 2 kolom
+   ============================================================ */
+
+.news-page .all-news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+@media (max-width: 900px) {
+    .news-page .all-news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
+
+/* HP: tetap 2 kolom, isi card dirapatkan supaya muat */
+@media (max-width: 650px) {
+
+    .news-page .news-list-card {
+        padding: 20px 14px 24px;
+        border-radius: 14px;
+    }
+
+    .news-page .all-news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .news-page .news-card-image,
+    .news-page .news-card-placeholder {
+        height: 100px;
+    }
+
+    .news-page .news-card-body {
+        padding: 10px;
+    }
+
+    .news-page .news-meta {
+        font-size: 8px;
+    }
+
+    .news-page .news-card h3 {
+        font-size: 12px;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    .news-page .news-card p {
+        font-size: 10px;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+    }
+
+    .news-page .read-btn {
+        padding: 6px 8px;
+        font-size: 8.5px;
+    }
+}
+
+/* HP sangat kecil */
+@media (max-width: 360px) {
+    .news-page .news-card-image,
+    .news-page .news-card-placeholder {
+        height: 85px;
+    }
+
+    .news-page .read-btn i {
+        display: none;
+    }
+}
+
+/* ============================================================
+   HALAMAN ANALISIS / BERITA
+   Breadcrumb + judul + pencarian
+   Tempel PALING BAWAH di app.css
+   ============================================================ */
+
+/* ---------- Breadcrumb: Analisis > Berita ---------- */
+.news-page .news-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 12px;
+    color: #8a918d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.news-page .news-breadcrumb i {
+    font-size: 10px;
+    color: #b3b9b5;
+}
+
+.news-page .news-breadcrumb .current {
+    color: #8d2634;
+    font-weight: 700;
+}
+
+/* ---------- Baris judul + pencarian ---------- */
+.news-page .news-list-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ---------- Kotak pencarian ---------- */
+.news-page .news-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    height: 42px;
+    border: 1px solid #dfe5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    overflow: hidden;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.news-page .news-search:focus-within {
+    border-color: #00a84f;
+    box-shadow: 0 0 0 3px rgba(0, 168, 79, .10);
+}
+
+.news-page .news-search-icon {
+    position: absolute;
+    left: 13px;
+    color: #9aa19d;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.news-page .news-search input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 10px 0 37px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #202421;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+/* Sembunyikan tombol "x" bawaan browser, pakai tombol sendiri */
+.news-page .news-search input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+.news-page .news-search-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 100%;
+    color: #9aa19d;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.news-page .news-search-clear:hover {
+    color: #8d2634;
+}
+
+.news-page .news-search button {
+    flex-shrink: 0;
+    height: 100%;
+    padding: 0 18px;
+    border: 0;
+    background: #00a84f;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.news-page .news-search button:hover {
+    background: #008b41;
+}
+
+/* Info hasil pencarian */
+.news-page .news-search-info {
+    margin: -10px 0 20px;
+    color: #6b726e;
+    font-size: 12px;
+}
+
+.news-page .news-search-info strong {
+    color: #202421;
+}
+
+/* ---------- HP ---------- */
+@media (max-width: 650px) {
+
+    .news-page .news-breadcrumb {
+        font-size: 12px;
+    }
+
+    .news-page .news-list-title {
+        gap: 12px;
+    }
+
+    .news-page .news-list-title h2 {
+        font-size: 22px;
+    }
+
+    .news-page .news-search {
+        max-width: none;
+        height: 40px;
+    }
+
+    .news-page .news-search button {
+        padding: 0 14px;
+    }
+}
+
+/* ============================================================
+   EDUKASI UMUM - CEGAH HALAMAN GESER KIRI-KANAN
+   Latar full-width (Kegiatan Sosial & Literasi) memakai 100vw,
+   yang ikut menghitung scrollbar sehingga halaman melebar.
+   Kelebihan lebarnya dipotong tanpa mengubah tampilan.
+   ============================================================ */
+
+html:has(.edu-page),
+body:has(.edu-page) {
+    overflow-x: clip;
+}
+
+/* Cadangan untuk browser lama yang belum mendukung :has() */
+.main-content:has(.edu-page),
+.edu-page {
+    max-width: 100%;
+}
+
+@supports not selector(:has(*)) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+}
+
+/* Pastikan elemen dekoratif & gambar tidak ikut melebar */
+.edu-page img,
+.edu-page iframe,
+.edu-page video {
+    max-width: 100%;
+}
+
+#kegiatanIntro,
+#detail-literasi .literasi-header {
+    max-width: 100vw;
+    overflow: hidden;
+}

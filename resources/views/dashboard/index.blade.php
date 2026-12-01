@@ -4866,6 +4866,607 @@ body:has(.dashboard-page) {
     margin-top: 20px;
 }
 
+/* =====================================================
+   A. HERO SERAGAM (semua ukuran layar)
+   Hero = rasio poster. Tombol/logo/teks ada DI ATAS poster
+   dan ikut mengecil/membesar (satuan cqw = % lebar hero).
+===================================================== */
+
+.dashboard-page section.dashboard-hero {
+    container-type: inline-size;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 1600 / 616;          /* ukuran poster (lebar / tinggi) */
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #08131a;
+}
+
+.dashboard-page section.dashboard-hero > .rfb-slider {
+    position: absolute !important;
+    inset: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+
+    /* ukuran tombol (diubah di @container di bawah) */
+    --grp-w: 46cqw;
+    --btn-h: 4.4cqw;
+    --ic: 2cqw;
+    --ic-font: max(11px, 1cqw);
+    --fs-btn: max(9px, .9cqw);
+    --fs-sub: max(7px, .62cqw);
+}
+
+.dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+
+/* Poster */
+.dashboard-page section.dashboard-hero .rfb-slide > img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    filter: none !important;
+}
+
+.dashboard-page section.dashboard-hero .rfb-slide::before {
+    display: none !important;
+}
+.dashboard-page section.dashboard-hero .rfb-slide:not(.slide-welcome)::after {
+    display: none !important;
+}
+
+/* ---------- Tombol: slide 2 di KIRI, slide 3-6 di KANAN ---------- */
+.dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:not(.slide-welcome) > .rfb-slide-content.welcome-content {
+    position: absolute !important;
+    top: auto !important;
+    bottom: 3.2cqw !important;
+    left: 6.5cqw !important;
+    right: auto !important;
+    width: var(--grp-w) !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    order: 0 !important;
+    flex: none !important;
+    z-index: 5 !important;
+}
+
+.dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:is(.slide-gold, .slide-oil, .slide-nikkei, .slide-aud) > .rfb-slide-content.welcome-content {
+    left: auto !important;
+    right: max(7.5cqw, 84px) !important;     /* 84px = aman dari tombol WhatsApp */
+}
+
+/* ---------- Slide 1: teks + tombol di kiri bawah ---------- */
+.dashboard-page section.dashboard-hero .slide-welcome > .welcome-content {
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 3.2cqw !important;
+    left: 6.5cqw !important;
+    right: auto !important;
+    width: 56cqw !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    z-index: 5 !important;
+}
+
+.dashboard-page section.dashboard-hero .slide-welcome .welcome-actions {
+    width: var(--grp-w) !important;
+    margin-top: 1.2cqw !important;
+}
+
+.dashboard-page section.dashboard-hero .slide-welcome .welcome-eyebrow {
+    font-size: max(9px, .68cqw) !important;
+    letter-spacing: .15cqw !important;
+    margin-bottom: .8cqw !important;
+}
+.dashboard-page section.dashboard-hero .slide-welcome .welcome-title {
+    gap: 0 !important;
+    margin: 0 0 .8cqw !important;
+}
+.dashboard-page section.dashboard-hero .slide-welcome .title-line-one {
+    font-size: max(14px, 2.1cqw) !important;
+}
+.dashboard-page section.dashboard-hero .slide-welcome .title-line-two {
+    font-size: max(20px, 3.3cqw) !important;
+    margin-top: 0 !important;
+}
+.dashboard-page section.dashboard-hero .slide-welcome .title-line-three {
+    font-size: max(13px, 1.8cqw) !important;
+    padding: 0 !important;
+    margin-top: 0 !important;
+}
+.dashboard-page section.dashboard-hero .slide-welcome p.welcome-description {
+    font-size: max(11px, .85cqw) !important;
+    max-width: 34cqw !important;
+    margin: 0 !important;
+}
+
+/* ---------- Grup tombol (semua slide) ---------- */
+.dashboard-page section.dashboard-hero .welcome-actions {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: .6cqw !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+}
+
+.dashboard-page section.dashboard-hero .welcome-btn {
+    min-height: var(--btn-h) !important;
+    padding: .4cqw .8cqw !important;
+    gap: .6cqw !important;
+    border-radius: 3cqw !important;
+}
+
+.dashboard-page section.dashboard-hero .welcome-btn-icon {
+    width: var(--ic) !important;
+    height: var(--ic) !important;
+    font-size: var(--ic-font) !important;
+}
+
+.dashboard-page section.dashboard-hero .welcome-btn-text strong {
+    font-size: var(--fs-btn) !important;
+}
+.dashboard-page section.dashboard-hero .welcome-btn-text small {
+    font-size: var(--fs-sub) !important;
+}
+
+/* ---------- Logo pojok kiri atas (slide 3-6) ---------- */
+.dashboard-page section.dashboard-hero .hero-corner-logos {
+    top: 1.3cqw !important;
+    left: 6.5cqw !important;
+    padding: .5cqw 1cqw !important;
+    gap: .7cqw !important;
+    border-radius: .9cqw !important;
+}
+.dashboard-page section.dashboard-hero .hero-corner-rifan    { height: max(22px, 2.2cqw) !important; }
+.dashboard-page section.dashboard-hero .hero-corner-avengers { height: max(18px, 1.9cqw) !important; }
+.dashboard-page section.dashboard-hero .hero-corner-divider  { height: max(16px, 1.6cqw) !important; }
+
+/* ---------- Panah & titik ---------- */
+.dashboard-page section.dashboard-hero #rfbPrev,
+.dashboard-page section.dashboard-hero #rfbNext {
+    width: max(32px, 2.6cqw) !important;
+    height: max(32px, 2.6cqw) !important;
+    font-size: max(14px, 1.2cqw) !important;
+}
+.dashboard-page section.dashboard-hero #rfbPrev { left: 1.2cqw !important; }
+.dashboard-page section.dashboard-hero #rfbNext { right: 1.2cqw !important; }
+.dashboard-page section.dashboard-hero .rfb-slider-controls .rfb-slider-dots {
+    bottom: 1cqw !important;
+}
+
+/* ---------- Layar menengah (< 1100px) ---------- */
+@container (max-width: 1100px) {
+    .dashboard-page section.dashboard-hero > .rfb-slider {
+        --grp-w: 58cqw;
+        --btn-h: 5cqw;
+        --ic: 2.6cqw;
+        --ic-font: max(11px, 1.3cqw);
+        --fs-btn: max(9px, 1.15cqw);
+        --fs-sub: max(7px, .8cqw);
+    }
+    .dashboard-page section.dashboard-hero .slide-welcome p.welcome-description {
+        display: none !important;
+    }
+}
+
+/* ---------- Layar kecil (< 700px) ---------- */
+@container (max-width: 700px) {
+    .dashboard-page section.dashboard-hero > .rfb-slider {
+        --grp-w: 72cqw;
+        --btn-h: 6.4cqw;
+        --ic: 3.6cqw;
+        --ic-font: max(10px, 1.9cqw);
+        --fs-btn: max(8px, 1.5cqw);
+        --fs-sub: max(6px, 1.05cqw);
+    }
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-eyebrow {
+        display: none !important;
+    }
+}
+
+/* ---------- Ukuran HP (< 560px): tombol jadi ikon bulat ---------- */
+@container (max-width: 560px) {
+    .dashboard-page section.dashboard-hero > .rfb-slider {
+        --grp-w: 41cqw;
+        --btn-h: 9cqw;
+        --ic: 5.6cqw;
+        --ic-font: 3.4cqw;
+    }
+
+    .dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:not(.slide-welcome) > .rfb-slide-content.welcome-content {
+        left: 4cqw !important;
+        bottom: 3cqw !important;
+    }
+    .dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:is(.slide-gold, .slide-oil, .slide-nikkei, .slide-aud) > .rfb-slide-content.welcome-content {
+        left: auto !important;
+        right: 4cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .welcome-actions {
+        grid-template-columns: repeat(4, 9cqw) !important;
+        gap: 1.6cqw !important;
+    }
+    .dashboard-page section.dashboard-hero .welcome-btn {
+        padding: 0 !important;
+        justify-content: center !important;
+        border-radius: 50% !important;
+    }
+    .dashboard-page section.dashboard-hero .welcome-btn-text {
+        display: none !important;
+    }
+    .dashboard-page section.dashboard-hero .welcome-btn-icon {
+        background: transparent !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome > .welcome-content {
+        left: 4cqw !important;
+        bottom: 3cqw !important;
+        width: 64cqw !important;
+    }
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-actions {
+        margin-top: 2cqw !important;
+    }
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-one   { font-size: 4.4cqw !important; }
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-two   { font-size: 6.4cqw !important; }
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-three { font-size: 3.8cqw !important; }
+
+    .dashboard-page section.dashboard-hero .hero-corner-logos {
+        top: 2cqw !important;
+        left: 3cqw !important;
+        padding: 1cqw 2cqw !important;
+        gap: 1.6cqw !important;
+        border-radius: 2cqw !important;
+    }
+    .dashboard-page section.dashboard-hero .hero-corner-rifan    { height: 6cqw !important; }
+    .dashboard-page section.dashboard-hero .hero-corner-avengers { height: 5cqw !important; }
+    .dashboard-page section.dashboard-hero .hero-corner-divider  { height: 4.4cqw !important; }
+
+    .dashboard-page section.dashboard-hero #rfbPrev,
+    .dashboard-page section.dashboard-hero #rfbNext {
+        width: 26px !important;
+        height: 26px !important;
+        font-size: 12px !important;
+    }
+    .dashboard-page section.dashboard-hero #rfbPrev { left: 4px !important; }
+    .dashboard-page section.dashboard-hero #rfbNext { right: 4px !important; }
+}
+
+
+/* =====================================================
+   B. TOP NEWS: SELALU SATU BARIS
+   [ TOP NEWS ] [ teks berjalan ......... ] [ tanggal | jam WIB ]
+===================================================== */
+
+.dashboard-page .dashboard-topbar {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+}
+
+.dashboard-page .dashboard-topbar .ticker-wrap {
+    display: flex !important;
+    flex: 1 1 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    align-items: center !important;
+    overflow: hidden !important;
+}
+
+.dashboard-page .dashboard-topbar .ticker-label {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+}
+
+.dashboard-page .dashboard-topbar .ticker-track {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+}
+
+.dashboard-page .dashboard-topbar .dashboard-clock {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+}
+
+@media (max-width: 900px) {
+    .dashboard-page .dashboard-topbar .ticker-label { font-size: 11px !important; padding: 6px 10px !important; }
+    .dashboard-page .dashboard-topbar .ticker-item  { font-size: 13px !important; }
+    .dashboard-page .dashboard-topbar .dashboard-clock { font-size: 12px !important; padding-left: 12px !important; padding-right: 12px !important; }
+}
+
+@media (max-width: 600px) {
+    .dashboard-page .dashboard-topbar .ticker-label i { display: none !important; }
+    .dashboard-page .dashboard-topbar .ticker-label   { font-size: 10px !important; padding: 5px 8px !important; }
+    .dashboard-page .dashboard-topbar .ticker-item    { font-size: 12px !important; }
+    .dashboard-page .dashboard-topbar .dashboard-clock { font-size: 11px !important; padding-left: 8px !important; padding-right: 8px !important; }
+    .dashboard-page .dashboard-topbar .dashboard-clock > i,
+    .dashboard-page .dashboard-topbar #clockDate,
+    .dashboard-page .dashboard-topbar .clock-sep { display: none !important; }
+}
+
+
+/* =====================================================
+   C. MARKET: chart di bawah banner, lalu Harga Pasar
+   & Teknikal berdampingan. Berita Terbaru 2 kolom.
+===================================================== */
+
+.dashboard-page .market-bottom-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr) !important;
+    gap: 20px !important;
+    align-items: stretch !important;
+}
+
+.dashboard-page .market-bottom-grid > * {
+    width: auto !important;
+    min-width: 0 !important;
+}
+
+/* HP: ditumpuk karena widget TradingView tidak terbaca kalau terlalu sempit */
+@media (max-width: 700px) {
+    .dashboard-page .market-bottom-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 14px !important;
+    }
+}
+
+.dashboard-page .dashboard-news .news-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+}
+
+.dashboard-page .dashboard-news .news-grid > .empty-state {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 560px) {
+    .dashboard-page .dashboard-news .news-grid { gap: 12px !important; }
+    .dashboard-page .dashboard-news .news-card h3 { font-size: 13px !important; line-height: 1.35 !important; }
+    .dashboard-page .dashboard-news .news-card p  { font-size: 11px !important; }
+}
+
+/* ============================================================
+   DASHBOARD - BERITA TERBARU
+   Desktop 3 kolom, tablet & HP 2 kolom
+   ============================================================ */
+
+.dashboard-page section.dashboard-news .news-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+}
+
+/* Tablet & HP: 2 kolom */
+@media (max-width: 900px) {
+    .dashboard-page section.dashboard-news .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+    }
+}
+
+/* HP: isi card dirapatkan supaya rapi di 2 kolom */
+@media (max-width: 650px) {
+
+    .dashboard-page section.dashboard-news {
+        padding: 22px 14px 24px !important;
+    }
+
+    .dashboard-page section.dashboard-news .news-grid {
+        gap: 10px !important;
+    }
+
+    .dashboard-page section.dashboard-news .news-card-image,
+    .dashboard-page section.dashboard-news .news-card-placeholder {
+        height: 100px !important;
+    }
+
+    .dashboard-page section.dashboard-news .news-card::after {
+        top: 8px;
+        left: 8px;
+        padding: 3px 6px;
+        font-size: 6px;
+    }
+
+    .dashboard-page section.dashboard-news .news-card-body {
+        padding: 10px !important;
+    }
+
+    .dashboard-page section.dashboard-news .news-meta {
+        font-size: 8px !important;
+    }
+
+    .dashboard-page section.dashboard-news .news-card h3 {
+        font-size: 12px !important;
+        line-height: 1.35 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .dashboard-page section.dashboard-news .news-card p {
+        font-size: 10px !important;
+        -webkit-line-clamp: 2;
+    }
+
+    .dashboard-page section.dashboard-news .news-card .read-btn {
+        padding: 6px 8px !important;
+        font-size: 8.5px !important;
+    }
+}
+
+/* HP sangat kecil */
+@media (max-width: 360px) {
+    .dashboard-page section.dashboard-news .news-card-image,
+    .dashboard-page section.dashboard-news .news-card-placeholder {
+        height: 85px !important;
+    }
+}
+
+/* =====================================================
+   SLIDE 1 - TEKS & TOMBOL DI TENGAH (TIDAK NEMPEL BAWAH)
+===================================================== */
+
+.dashboard-page section.dashboard-hero .slide-welcome {
+    /* Geser posisi blok teks:
+       angka lebih besar = blok makin naik, 0 = tepat di tengah */
+    --welcome-naik: 4cqw;
+}
+
+.dashboard-page section.dashboard-hero .slide-welcome > .welcome-content {
+    top: 0 !important;
+    bottom: 0 !important;
+    justify-content: center !important;
+    padding-top: 0 !important;
+    padding-bottom: var(--welcome-naik) !important;
+}
+
+/* Tablet & HP: blok teks lebih kecil, cukup sedikit naik */
+@container (max-width: 760px) {
+    .dashboard-page section.dashboard-hero .slide-welcome {
+        --welcome-naik: 3cqw;
+    }
+}
+
+/* =====================================================
+   SLIDE 2 - 6: TOMBOL REGISTRASI DINAIKKAN SEDIKIT
+   Hanya desktop & tablet (>= 768px). HP tidak berubah.
+   Angka = jarak tombol dari bawah banner.
+   Sebelumnya 3.2cqw. Makin besar = tombol makin naik.
+===================================================== */
+
+@media (min-width: 768px) {
+
+    .dashboard-page section.dashboard-hero .rfb-slide.slide-avengers { --btn-bawah: 8cqw; }
+    .dashboard-page section.dashboard-hero .rfb-slide.slide-gold     { --btn-bawah: 7cqw; }
+    .dashboard-page section.dashboard-hero .rfb-slide.slide-oil      { --btn-bawah: 7cqw; }
+    .dashboard-page section.dashboard-hero .rfb-slide.slide-nikkei   { --btn-bawah: 7cqw; }
+    .dashboard-page section.dashboard-hero .rfb-slide.slide-aud      { --btn-bawah: 7cqw; }
+
+    .dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:not(.slide-welcome) > .rfb-slide-content.welcome-content {
+        top: auto !important;
+        bottom: var(--btn-bawah, 7cqw) !important;
+    }
+}
+
+/* =====================================================
+   SLIDE 1 - LABEL & DESKRIPSI TETAP TAMPIL DI TABLET / HP
+===================================================== */
+
+/* ---------- Tablet / layar sedang (banner < 1100px) ---------- */
+@container (max-width: 1100px) {
+
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-eyebrow {
+        display: flex !important;
+        font-size: max(8px, .9cqw) !important;
+        margin-bottom: .8cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome p.welcome-description {
+        display: -webkit-box !important;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;          /* maksimal 3 baris */
+        overflow: hidden;
+        max-width: 48cqw !important;
+        margin: .2cqw 0 0 !important;
+        font-size: max(10px, 1.15cqw) !important;
+        line-height: 1.5 !important;
+    }
+}
+
+/* ---------- HP (banner < 700px) ---------- */
+@container (max-width: 700px) {
+
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-eyebrow {
+        display: flex !important;
+        font-size: max(7px, 1.4cqw) !important;
+        letter-spacing: .2cqw !important;
+        margin-bottom: 1cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-eyebrow span {
+        width: 1.2cqw;
+        height: 1.2cqw;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome p.welcome-description {
+        max-width: 62cqw !important;
+        font-size: max(8px, 1.75cqw) !important;
+        line-height: 1.45 !important;
+    }
+}
+
+/* ---------- HP kecil (banner < 560px) ---------- */
+@container (max-width: 560px) {
+
+    /* Judul sedikit dikecilkan supaya semua muat di banner */
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-one   { font-size: 3.8cqw !important; }
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-two   { font-size: 5.6cqw !important; }
+    .dashboard-page section.dashboard-hero .slide-welcome .title-line-three { font-size: 3.4cqw !important; }
+
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-title {
+        margin-bottom: .6cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome > .welcome-content {
+        width: 80cqw !important;
+        padding-bottom: 1cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome p.welcome-description {
+        -webkit-line-clamp: 2;          /* di HP kecil cukup 2 baris */
+        max-width: 78cqw !important;
+        font-size: 2.2cqw !important;
+    }
+
+    .dashboard-page section.dashboard-hero .slide-welcome .welcome-actions {
+        margin-top: 1.5cqw !important;
+    }
+}
+
+/* =====================================================
+   SLIDE 3 - 6: TOMBOL LEBIH KE KANAN DI TABLET / HP
+   (banner < 1100px, tombol WA sudah di luar banner)
+   Desktop lebar tidak berubah.
+===================================================== */
+
+@container (max-width: 1100px) {
+    .dashboard-page section.dashboard-hero .rfb-slider > .rfb-slide:is(.slide-gold, .slide-oil, .slide-nikkei, .slide-aud) > .rfb-slide-content.welcome-content {
+        left: auto !important;
+        /* Jarak dari tepi kanan banner.
+           Makin kecil = tombol makin ke kanan. */
+        right: max(4cqw, 16px) !important;
+    }
+}
+
 </style>
 
 <div class="dashboard-page">
