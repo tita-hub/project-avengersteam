@@ -290,86 +290,93 @@
    IMAGE AREA
    ============================================================ */
 
+
+/* ============================================================
+   IMAGE AREA - PRODUCT RECTANGULAR IMAGE
+   ============================================================ */
+
 .produk-image-wrapper {
-    width: 154px;
-    height: 154px;
+    width: 100% !important;
+    aspect-ratio: 1.45 / 1 !important;
+    height: auto !important;
+
     margin: 4px auto 22px;
-    border-radius: 50%;
-    background:
-        radial-gradient(
-            circle at 35% 25%,
-            #ffffff 0%,
-            #f8fafc 58%,
-            #eef2f6 100%
-        );
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
+    padding: 0;
+
+    border-radius: 14px;
+    background: #f8fafc;
+
+    display: block;
     position: relative;
-    border: 7px solid #ffffff;
-    box-shadow:
-        0 14px 30px rgba(15,23,42,.10),
-        0 0 0 1px rgba(226,232,240,.8);
+    overflow: hidden;
 
-    transition:
-        transform .55s cubic-bezier(.2,.8,.2,1),
-        box-shadow .45s ease;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, .08);
+
+    transform: none !important;
 }
 
+/* Hilangkan dekorasi lingkaran */
 
-/* rotating decorative ring */
-
-.produk-image-wrapper::before {
-    content: "";
-    position: absolute;
-    inset: -7px;
-    border-radius: 50%;
-    border: 1px dashed color-mix(in srgb, var(--produk-color) 38%, transparent);
-    opacity: .55;
-    transition:
-        transform .8s ease,
-        opacity .45s ease;
-}
-
+.produk-image-wrapper::before,
 .produk-image-wrapper::after {
-    content: "";
+    display: none !important;
+    content: none !important;
+}
+
+/* Gambar utama */
+
+.produk-image-wrapper > img:not(.produk-currency-badge) {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain !important;
+    object-position: center;
+
+    border-radius: 0 !important;
+    clip-path: none !important;
+
+    transform: none !important;
+    transition: none !important;
+    filter: none !important;
+}
+
+/* Logo mata uang AUD/USD */
+
+.produk-image-wrapper .produk-currency-badge {
     position: absolute;
-    width: 16px;
-    height: 16px;
-    right: 8px;
-    bottom: 20px;
-    border-radius: 50%;
-    background: var(--produk-color);
-    box-shadow: 0 0 0 6px rgba(255,255,255,.9);
-    opacity: .9;
+    top: 10px;
+    right: 10px;
+
+    width: 65px !important;
+    height: auto !important;
+
+    object-fit: contain !important;
+    border-radius: 0 !important;
+
+    z-index: 5;
+    transform: none !important;
 }
 
-.produk-image-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-    transition:
-        transform .65s cubic-bezier(.2,.8,.2,1),
-        filter .45s ease;
-}
+/* Hilangkan efek zoom */
 
-.produk-card:hover .produk-image-wrapper {
-    transform: translateY(-5px) scale(1.035);
-    box-shadow:
-        0 18px 38px rgba(15,23,42,.14),
-        0 0 0 7px color-mix(in srgb, var(--produk-color) 7%, white);
-}
-
-.produk-card:hover .produk-image-wrapper::before {
-    transform: rotate(180deg);
-    opacity: .9;
-}
-
+.produk-card:hover .produk-image-wrapper,
 .produk-card:hover .produk-image-wrapper img {
-    transform: scale(1.08);
-    filter: saturate(1.06);
+    transform: none !important;
+    filter: none !important;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .produk-image-wrapper {
+        aspect-ratio: 1.45 / 1 !important;
+    }
 }
 
 
