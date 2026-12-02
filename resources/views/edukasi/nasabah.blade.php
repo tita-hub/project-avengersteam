@@ -1096,7 +1096,7 @@
 
 .edu-section {
 
-    margin-top: 35px;
+    margin-top: 15px;
 
 }
 
@@ -1144,7 +1144,7 @@
 
 
 
-    text-align: center;
+    text-align:  left;
 
 
 
@@ -1168,7 +1168,7 @@
 
 .edu-section-subtitle {
 
-    margin: 8px 0 21px;
+    margin: 6px 0 21px;
 
 
 
@@ -1230,11 +1230,11 @@
 
 
 
-    min-height: 275px;
+    min-height: 210px;
 
 
 
-    padding: 27px 24px 22px;
+    padding: 22px 20px 18px;
 
 
 
@@ -1344,7 +1344,7 @@
 
 
 
-    align-items: center;
+    align-items: flex-start;
 
 
 
@@ -1352,7 +1352,7 @@
 
 
 
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 
 }
 
@@ -1379,37 +1379,23 @@
 
 
 .edu-card-icon {
+    position: absolute;
+    top: 22px;
+    right: 20px;
 
     width: 57px;
-
     height: 57px;
-
-
 
     border-radius: 16px;
 
-
-
     display: flex;
-
-
-
     align-items: center;
-
     justify-content: center;
 
-
-
     background: var(--green-soft);
-
-
-
     color: var(--green);
 
-
-
     font-size: 23px;
-
 }
 
 
@@ -1472,7 +1458,7 @@
 
 
 
-    line-height: 1.7;
+    line-height: 1.6;
 
 
 
@@ -1494,11 +1480,11 @@
 
 .edu-card-footer {
 
-    margin-top: auto;
+    margin-top: 22px;
 
 
 
-    padding-top: 22px;
+    padding-top: 0;
 
 
 
