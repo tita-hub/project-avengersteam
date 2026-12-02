@@ -50,6 +50,31 @@
 
             <div class="materi-grid">
 
+                {{-- INFO LOWONGAN PEKERJAAN --}}
+                <div
+                    class="materi-card"
+                    role="button"
+                    tabindex="0"
+                    onclick="bukaMateri('lowongan')"
+                    onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaMateri('lowongan'); }"
+                >
+                    <div class="edukasi-card-image">
+                        <img
+                            src="{{ asset('images/cover-lowongan-pekerjaan.jpg') }}"
+                            alt="Info Lowongan Pekerjaan"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="materi-content">
+                        <h2>Info Lowongan Pekerjaan</h2>
+                        <p>
+                            Temukan informasi kesempatan kerja dan detail
+                            posisi yang tersedia di Avengers Team.
+                        </p>
+                    </div>
+                    <span class="materi-arrow"><i class="bi bi-arrow-right"></i></span>
+                </div>
+
                 {{-- PROGRAM MAGANG --}}
                 <div
                     class="materi-card"
@@ -132,8 +157,113 @@
                     </span>
                 </div>
 
+                {{-- KINDSHIP TEAM --}}
+                <div
+                    class="materi-card"
+                    role="button"
+                    tabindex="0"
+                    onclick="bukaMateri('kindship')"
+                    onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaMateri('kindship'); }"
+                >
+                    <div class="edukasi-card-image">
+                        <img
+                            src="{{ asset('images/cover-kindship-team.jpg') }}"
+                            alt="Kindship Team"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="materi-content">
+                        <h2>Kindship Team</h2>
+                        <p>
+                            Melihat momen kebersamaan, kekompakan, dan
+                            aktivitas internal Avengers Team.
+                        </p>
+                    </div>
+                    <span class="materi-arrow"><i class="bi bi-arrow-right"></i></span>
+                </div>
+
             </div>
 
+        </div>
+    </section>
+
+
+
+    {{-- =====================================================
+        DETAIL LOWONGAN PEKERJAAN
+    ====================================================== --}}
+    <section class="materi-detail" id="detail-lowongan">
+        <div class="edu-container">
+            <div class="lowongan-page">
+                <div class="lowongan-heading">
+                    <span class="lowongan-eyebrow">INFORMASI KARIER</span>
+                    <h2>Lowongan Pekerjaan</h2>
+                    <p>Informasi posisi dan kesempatan bergabung bersama Avengers Team.</p>
+                </div>
+                <div class="lowongan-list" id="lowonganList" aria-live="polite"></div>
+                <article class="lowongan-detail" id="lowonganDetail" hidden>
+                    <button type="button" class="lowongan-back" onclick="kembaliKeDaftarLowongan()">
+                        <i class="bi bi-arrow-left"></i> Semua Lowongan
+                    </button>
+                    <div class="lowongan-detail-heading">
+                        <span class="lowongan-eyebrow" id="lowonganDetailLabel">LOWONGAN PEKERJAAN</span>
+                        <h2 id="lowonganDetailTitle"></h2>
+                        <p id="lowonganDetailMeta"></p>
+                    </div>
+                    <div class="lowongan-detail-actions">
+                        <button type="button" onclick="bagikanLowongan()"><i class="bi bi-share"></i> Bagikan</button>
+                        <button type="button" id="lowonganSaveButton" onclick="simpanLowonganAktif()"><i class="bi bi-bookmark"></i> Simpan</button>
+                    </div>
+                    <div class="lowongan-detail-body" id="lowonganDetailBody"></div>
+                    <div class="lowongan-apply-panel">
+                        <div>
+                            <h3>Tertarik dengan posisi ini?</h3>
+                            <p>Siapkan CV dalam format PDF. Setelah WhatsApp terbuka, lampirkan file CV secara manual sebelum mengirim pesan.</p>
+                        </div>
+                        <button type="button" class="lowongan-apply-button" onclick="bukaFormLamaran()">
+                            <i class="bi bi-send"></i> Apply CV
+                        </button>
+                    </div>
+                </article>
+                <div class="lowongan-apply-modal" id="lowonganApplyModal" aria-hidden="true">
+                    <div class="lowongan-modal-overlay" onclick="tutupFormLamaran()"></div>
+                    <div class="lowongan-modal-box" role="dialog" aria-modal="true" aria-labelledby="lowonganFormTitle">
+                        <button type="button" class="lowongan-modal-close" onclick="tutupFormLamaran()" aria-label="Tutup">&times;</button>
+                        <span class="lowongan-eyebrow">FORMULIR LAMARAN</span>
+                        <h3 id="lowonganFormTitle">Kirim Lamaran</h3>
+                        <p>Isi data berikut. Pesan lamaran akan disiapkan melalui WhatsApp.</p>
+                        <form id="lowonganApplyForm" onsubmit="kirimLamaranWhatsApp(event)">
+                            <label for="pelamarNama">Nama lengkap</label>
+                            <input type="text" id="pelamarNama" name="nama" required maxlength="100">
+                            <label for="pelamarEmail">Email</label>
+                            <input type="email" id="pelamarEmail" name="email" required maxlength="150">
+                            <label for="pelamarTelepon">Nomor WhatsApp</label>
+                            <input type="tel" id="pelamarTelepon" name="telepon" required maxlength="25">
+                            <label for="pelamarPesan">Pesan tambahan</label>
+                            <textarea id="pelamarPesan" name="pesan" rows="3" placeholder="Tulis pesan tambahan (opsional)"></textarea>
+                            <button type="submit" class="lowongan-apply-button">Lanjutkan ke WhatsApp</button>
+                            <small>Nomor WhatsApp tujuan akan diisi sendiri pada bagian konfigurasi JavaScript.</small>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- =====================================================
+        DETAIL KINDSHIP TEAM
+    ====================================================== --}}
+    <section class="materi-detail" id="detail-kindship">
+        <div class="edu-container">
+            <div class="kindship-page">
+                <div class="kindship-heading">
+                    <span class="kindship-eyebrow">AVENGERS TEAM</span>
+                    <h2>Kindship Team</h2>
+                    <p>Galeri momen kebersamaan dan aktivitas internal Avengers Team.</p>
+                </div>
+                <div class="kindship-gallery" id="kindshipGallery"></div>
+                <p class="kindship-empty" id="kindshipEmpty">Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.</p>
+            </div>
         </div>
     </section>
 
@@ -163,6 +293,15 @@
                         <p>
                             Kegiatan edukasi yang dilakukan Avengers Team melalui
                             interaksi langsung dengan sekolah, kampus, dan lingkungan industri.
+                        </p>
+                    </div>
+
+                    <div class="literasi-intro">
+                        <span class="literasi-intro-label">ARTIKEL KEGIATAN</span>
+                        <h2>Cerita dan Dokumentasi Kegiatan</h2>
+                        <p>
+                            Simak berbagai cerita kegiatan literasi Avengers Team, mulai dari
+                            berbagi wawasan bersama sekolah dan kampus hingga mengenal dunia industri.
                         </p>
                     </div>
 
@@ -204,35 +343,6 @@
                     </article>
                 </div>
 
-            </div>
-
-            {{-- POP-UP FOTO DOKUMENTASI LITERASI --}}
-            <div id="literasiFotoPopup"
-                class="literasi-foto-popup"
-                onclick="tutupFotoLiterasi()">
-
-                <button type="button"
-                        class="literasi-foto-popup-close"
-                        onclick="tutupFotoLiterasi()"
-                        aria-label="Tutup foto">
-                    &times;
-                </button>
-
-                <div class="literasi-foto-popup-content"
-                    onclick="event.stopPropagation()">
-
-                    <img id="literasiFotoPopupImage"
-                        src=""
-                        alt="Dokumentasi kegiatan"
-                        onclick="zoomFotoLiterasi()">
-
-                    <p id="literasiFotoPopupHint">
-                        Klik foto untuk memperbesar
-                    </p>
-                </div>
-            </div>
-
-            </div>
             </div>
 
     </section>
@@ -2134,52 +2244,168 @@ function bukaLiterasiDetail(id) {
 }
 
 
-renderArtikelLiterasi();
 
-/* =========================================================
-   POPUP FOTO DOKUMENTASI LITERASI
-========================================================= */
-function bukaFotoLiterasi(foto) {
-    const popup = document.getElementById('literasiFotoPopup');
-    const popupImage = document.getElementById('literasiFotoPopupImage');
-    const hint = document.getElementById('literasiFotoPopupHint');
+// =========================================================
+// INFO LOWONGAN PEKERJAAN
+// Tambahkan data lowongan baru ke array ini saat informasi sudah tersedia.
+// Nomor WhatsApp tujuan diisi sendiri tanpa tanda + atau spasi.
+// =========================================================
+const nomorWhatsAppLowongan = ''; // CONTOH FORMAT: 62812xxxxxxxx
+const dataLowongan = [
+    // Contoh format data (hapus tanda komentar saat ingin menambahkan lowongan):
+    // {
+    //     id: 'nama-posisi',
+    //     title: 'Nama Posisi',
+    //     label: 'FULL TIME',
+    //     location: 'Semarang',
+    //     date: 'Dipublikasikan: 2 Desember 2026',
+    //     intro: 'Pengantar singkat mengenai posisi yang dibuka.',
+    //     description: 'Penjelasan pekerjaan dan gambaran posisi.',
+    //     requirements: ['Kualifikasi pertama', 'Kualifikasi kedua'],
+    //     responsibilities: ['Tanggung jawab pertama', 'Tanggung jawab kedua']
+    // }
+];
+let lowonganAktif = null;
 
-    if (!popup || !popupImage || !foto || !foto.src) return;
+function renderDaftarLowongan() {
+    const list = document.getElementById('lowonganList');
+    if (!list) return;
 
-    popupImage.src = foto.src;
-    popupImage.alt = foto.alt || 'Dokumentasi kegiatan';
-    popupImage.classList.remove('zoomed');
-    if (hint) hint.textContent = 'Klik foto untuk memperbesar';
-
-    popup.classList.add('active');
-    popup.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-}
-
-function zoomFotoLiterasi() {
-    const popupImage = document.getElementById('literasiFotoPopupImage');
-    const hint = document.getElementById('literasiFotoPopupHint');
-    if (!popupImage) return;
-
-    const zoomed = popupImage.classList.toggle('zoomed');
-    if (hint) hint.textContent = zoomed ? 'Klik foto untuk memperkecil' : 'Klik foto untuk memperbesar';
-}
-
-function tutupFotoLiterasi() {
-    const popup = document.getElementById('literasiFotoPopup');
-    const popupImage = document.getElementById('literasiFotoPopupImage');
-    const hint = document.getElementById('literasiFotoPopupHint');
-    if (!popup) return;
-
-    popup.classList.remove('active');
-    popup.setAttribute('aria-hidden', 'true');
-    if (popupImage) {
-        popupImage.classList.remove('zoomed');
-        popupImage.src = '';
+    if (!dataLowongan.length) {
+        list.innerHTML = `
+            <div class="lowongan-empty">
+                <div class="lowongan-empty-icon"><i class="bi bi-briefcase"></i></div>
+                <h3>Belum Ada Lowongan Tersedia</h3>
+                <p>Informasi lowongan pekerjaan akan ditampilkan di halaman ini ketika sudah tersedia.</p>
+            </div>`;
+        return;
     }
-    if (hint) hint.textContent = 'Klik foto untuk memperbesar';
-    document.body.style.overflow = '';
+
+    list.innerHTML = dataLowongan.map(function(item) {
+        return `
+            <article class="lowongan-card">
+                <div class="lowongan-card-content">
+                    <span class="lowongan-card-label">${item.label || 'LOWONGAN PEKERJAAN'}</span>
+                    <h3>${item.title}</h3>
+                    <p>${item.location || 'Lokasi belum ditentukan'}</p>
+                    <span class="lowongan-card-date">${item.date || ''}</span>
+                </div>
+                <button type="button" onclick="bukaDetailLowongan('${item.id}')">Lihat Detail <i class="bi bi-arrow-right"></i></button>
+            </article>`;
+    }).join('');
 }
+
+function bukaDetailLowongan(id) {
+    const item = dataLowongan.find(function(row) { return row.id === id; });
+    if (!item) return;
+    lowonganAktif = item;
+    document.getElementById('lowonganDetailTitle').textContent = item.title || '';
+    document.getElementById('lowonganDetailLabel').textContent = item.label || 'LOWONGAN PEKERJAAN';
+    document.getElementById('lowonganDetailMeta').textContent = [item.location, item.date].filter(Boolean).join(' • ');
+    document.getElementById('lowonganDetailBody').innerHTML = `
+        ${item.intro ? `<p>${item.intro}</p>` : ''}
+        ${item.description ? `<h3>Deskripsi Pekerjaan</h3><p>${item.description}</p>` : ''}
+        ${item.requirements?.length ? `<h3>Kualifikasi</h3><ul>${item.requirements.map(value => `<li>${value}</li>`).join('')}</ul>` : ''}
+        ${item.responsibilities?.length ? `<h3>Tanggung Jawab</h3><ul>${item.responsibilities.map(value => `<li>${value}</li>`).join('')}</ul>` : ''}`;
+    document.getElementById('lowonganList').hidden = true;
+    document.getElementById('lowonganDetail').hidden = false;
+    perbaruiTombolSimpanLowongan();
+}
+
+function kembaliKeDaftarLowongan() {
+    document.getElementById('lowonganDetail').hidden = true;
+    document.getElementById('lowonganList').hidden = false;
+    lowonganAktif = null;
+}
+
+function bagikanLowongan() {
+    if (!lowonganAktif) return;
+    const url = window.location.href;
+    const text = `${lowonganAktif.title} - ${url}`;
+    if (navigator.share) {
+        navigator.share({ title: lowonganAktif.title, text: text, url: url }).catch(() => {});
+    } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => alert('Informasi lowongan berhasil disalin.'));
+    } else {
+        alert(text);
+    }
+}
+
+function simpanLowonganAktif() {
+    if (!lowonganAktif) return;
+    const key = 'avengers_lowongan_tersimpan';
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem(key) || '[]'); } catch (error) { saved = []; }
+    const index = saved.indexOf(lowonganAktif.id);
+    if (index >= 0) saved.splice(index, 1); else saved.push(lowonganAktif.id);
+    localStorage.setItem(key, JSON.stringify(saved));
+    perbaruiTombolSimpanLowongan();
+}
+
+function perbaruiTombolSimpanLowongan() {
+    const button = document.getElementById('lowonganSaveButton');
+    if (!button || !lowonganAktif) return;
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem('avengers_lowongan_tersimpan') || '[]'); } catch (error) { saved = []; }
+    const isSaved = saved.includes(lowonganAktif.id);
+    button.innerHTML = isSaved ? '<i class="bi bi-bookmark-check-fill"></i> Tersimpan' : '<i class="bi bi-bookmark"></i> Simpan';
+}
+
+function bukaFormLamaran() {
+    const modal = document.getElementById('lowonganApplyModal');
+    if (!modal) return;
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+}
+
+function tutupFormLamaran() {
+    const modal = document.getElementById('lowonganApplyModal');
+    if (!modal) return;
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+}
+
+function kirimLamaranWhatsApp(event) {
+    event.preventDefault();
+    if (!nomorWhatsAppLowongan.trim()) {
+        alert('Nomor WhatsApp tujuan belum diisi. Silakan isi variabel nomorWhatsAppLowongan pada JavaScript.');
+        return;
+    }
+    if (!lowonganAktif) return;
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    const message = [
+        'Halo, saya ingin melamar posisi ' + lowonganAktif.title + '.',
+        '',
+        'Nama: ' + data.get('nama'),
+        'Email: ' + data.get('email'),
+        'Nomor WhatsApp: ' + data.get('telepon'),
+        'Pesan: ' + (data.get('pesan') || '-') ,
+        '',
+        'Saya akan melampirkan CV dalam format PDF melalui chat ini.'
+    ].join('\n');
+    window.open('https://wa.me/' + nomorWhatsAppLowongan.replace(/\D/g, '') + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    tutupFormLamaran();
+}
+
+renderDaftarLowongan();
+
+// =========================================================
+// GALERI KINDSHIP TEAM
+// Isi array dengan nama file foto setelah foto disiapkan.
+// Simpan foto di public/images/kindship/
+// =========================================================
+const fotoKindship = [];
+const kindshipGallery = document.getElementById('kindshipGallery');
+const kindshipEmpty = document.getElementById('kindshipEmpty');
+if (kindshipGallery) {
+    kindshipGallery.innerHTML = fotoKindship.map(function(file, index) {
+        return `<figure class="kindship-gallery-item"><img src="{{ asset('images/kindship') }}/${file}" alt="Dokumentasi Kindship Team ${index + 1}" loading="lazy"></figure>`;
+    }).join('');
+    if (kindshipEmpty) kindshipEmpty.hidden = fotoKindship.length > 0;
+}
+
+renderArtikelLiterasi();
 
 /* =========================================================
    TUTUP MODAL DENGAN ESCAPE
@@ -2194,9 +2420,8 @@ document.addEventListener(
         }
 
         tutupFormPengalaman();
-
+        tutupFormLamaran();
         tutupPengalaman();
-        tutupFotoLiterasi();
     }
 );
 
