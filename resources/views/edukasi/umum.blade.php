@@ -194,17 +194,30 @@
     ====================================================== --}}
     <section class="materi-detail" id="detail-lowongan">
         <div class="edu-container">
+            
             <div class="lowongan-page">
-                <div class="lowongan-heading">
-                    <span class="lowongan-eyebrow">INFORMASI KARIER</span>
-                    <h2>Lowongan Pekerjaan</h2>
-                    <p>Informasi posisi dan kesempatan bergabung bersama Avengers Team.</p>
+
+                {{-- BAGIAN DEPAN --}}
+                <div id="lowonganHeader">
+
+                    <div class="lowongan-heading">
+                        <span class="lowongan-eyebrow">INFORMASI KARIER</span>
+                        <h2>Lowongan Pekerjaan</h2>
+                        <p>
+                            Informasi posisi dan kesempatan bergabung
+                            bersama Avengers Team.
+                        </p>
+                    </div>
+
+
+                    <div class="lowongan-list"
+                        id="lowonganList"
+                        aria-live="polite"></div>
+
                 </div>
-                <div class="lowongan-list" id="lowonganList" aria-live="polite"></div>
+
                 <article class="lowongan-detail" id="lowonganDetail" hidden>
-                    <button type="button" class="lowongan-back" onclick="kembaliKeDaftarLowongan()">
-                        <i class="bi bi-arrow-left"></i> Semua Lowongan
-                    </button>
+                    
                     <div class="lowongan-detail-heading">
                         <span class="lowongan-eyebrow" id="lowonganDetailLabel">LOWONGAN PEKERJAAN</span>
                         <h2 id="lowonganDetailTitle"></h2>
@@ -218,34 +231,78 @@
                     <div class="lowongan-apply-panel">
                         <div>
                             <h3>Tertarik dengan posisi ini?</h3>
-                            <p>Siapkan CV dalam format PDF. Setelah WhatsApp terbuka, lampirkan file CV secara manual sebelum mengirim pesan.</p>
+                            <p>
+                                Isi data diri untuk melanjutkan proses lamaran
+                                melalui WhatsApp recruitment.
+                            </p>
                         </div>
+
                         <button type="button" class="lowongan-apply-button" onclick="bukaFormLamaran()">
-                            <i class="bi bi-send"></i> Apply CV
+                            <i class="bi bi-send"></i> Lamar Sekarang
                         </button>
                     </div>
-                </article>
-                <div class="lowongan-apply-modal" id="lowonganApplyModal" aria-hidden="true">
-                    <div class="lowongan-modal-overlay" onclick="tutupFormLamaran()"></div>
-                    <div class="lowongan-modal-box" role="dialog" aria-modal="true" aria-labelledby="lowonganFormTitle">
-                        <button type="button" class="lowongan-modal-close" onclick="tutupFormLamaran()" aria-label="Tutup">&times;</button>
-                        <span class="lowongan-eyebrow">FORMULIR LAMARAN</span>
-                        <h3 id="lowonganFormTitle">Kirim Lamaran</h3>
-                        <p>Isi data berikut. Pesan lamaran akan disiapkan melalui WhatsApp.</p>
-                        <form id="lowonganApplyForm" onsubmit="kirimLamaranWhatsApp(event)">
-                            <label for="pelamarNama">Nama lengkap</label>
-                            <input type="text" id="pelamarNama" name="nama" required maxlength="100">
-                            <label for="pelamarEmail">Email</label>
-                            <input type="email" id="pelamarEmail" name="email" required maxlength="150">
-                            <label for="pelamarTelepon">Nomor WhatsApp</label>
-                            <input type="tel" id="pelamarTelepon" name="telepon" required maxlength="25">
-                            <label for="pelamarPesan">Pesan tambahan</label>
-                            <textarea id="pelamarPesan" name="pesan" rows="3" placeholder="Tulis pesan tambahan (opsional)"></textarea>
-                            <button type="submit" class="lowongan-apply-button">Lanjutkan ke WhatsApp</button>
-                            <small>Nomor WhatsApp tujuan akan diisi sendiri pada bagian konfigurasi JavaScript.</small>
-                        </form>
+
+                    </article>
+
+                    <div class="lowongan-apply-modal" id="lowonganApplyModal" aria-hidden="true">
+                        <div class="lowongan-modal-overlay" onclick="tutupFormLamaran()"></div>
+
+                        <div class="lowongan-modal-box" role="dialog" aria-modal="true" aria-labelledby="lowonganFormTitle">
+
+                            <button type="button" class="lowongan-modal-close"
+                                onclick="tutupFormLamaran()" aria-label="Tutup">&times;</button>
+
+                            <span class="lowongan-eyebrow">FORMULIR LAMARAN</span>
+
+                            <h3 id="lowonganFormTitle">Kirim Lamaran</h3>
+
+                            <p>Silakan lengkapi data diri berikut.</p>
+
+                            <form id="lowonganApplyForm" onsubmit="kirimLamaranWhatsApp(event)">
+
+                                <label for="pelamarNama">Nama Lengkap</label>
+                                <input
+                                    type="text"
+                                    id="pelamarNama"
+                                    name="nama"
+                                    placeholder="Masukkan nama lengkap"
+                                    required
+                                    maxlength="100"
+                                >
+
+                                <label for="pelamarPendidikan">Pendidikan Terakhir</label>
+                                <select id="pelamarPendidikan" name="pendidikan" required>
+                                    <option value="">Pilih pendidikan terakhir</option>
+                                    <option value="SMA/SMK">SMA/SMK</option>
+                                    <option value="D1">D1</option>
+                                    <option value="D2">D2</option>
+                                    <option value="D3">D3</option>
+                                    <option value="S1">S1</option>
+                                    <option value="S2">S2</option>
+                                    <option value="S3">S3</option>
+                                </select>
+
+                                <label for="pelamarDomisili">Domisili</label>
+                                <input
+                                    type="text"
+                                    id="pelamarDomisili"
+                                    name="domisili"
+                                    placeholder="Contoh: Semarang"
+                                    required
+                                    maxlength="100"
+                                >
+
+                                <button type="submit" class="lowongan-apply-button">
+                                    <i class="bi bi-whatsapp"></i> Kirim Lamaran via WhatsApp
+                                </button>
+
+                                <small>
+                                    Setelah WhatsApp terbuka, lampirkan CV PDF secara manual.
+                                </small>
+
+                            </form>
+                        </div>
                     </div>
-                </div>
             </div>
         </div>
     </section>
@@ -296,14 +353,6 @@
                         </p>
                     </div>
 
-                    <div class="literasi-intro">
-                        <span class="literasi-intro-label">ARTIKEL KEGIATAN</span>
-                        <h2>Cerita dan Dokumentasi Kegiatan</h2>
-                        <p>
-                            Simak berbagai cerita kegiatan literasi Avengers Team, mulai dari
-                            berbagi wawasan bersama sekolah dan kampus hingga mengenal dunia industri.
-                        </p>
-                    </div>
 
                     <div class="literasi-list-heading">
                         <h3>Semua Kegiatan</h3>
@@ -337,7 +386,7 @@
                         <div class="literasi-detail-meta" id="literasiDetailMeta"></div>
                         <div class="literasi-article-body" id="literasiArticleBody"></div>
                         <section class="literasi-documentation" id="literasiDocumentation">
-                            <h3>Dokumentasi Kegiatan</h3>
+                            
                             <div class="literasi-detail-gallery" id="literasiDetailGallery"></div>
                         </section>
                     </article>
@@ -2115,18 +2164,14 @@ function tutupPengalaman() {
 ========================================================= */
 const dataLiterasi = [
     {
-        id: 'sosialisasi',
-        label: 'SOSIALISASI',
-        title: 'Sosialisasi ke Sekolah & Kampus',
+        id: 'literasi',
+        label: 'LITERASI KEUANGAN',
+        title: 'Universitas PGRI Semarang',
         excerpt: 'Avengers Team berbagi wawasan kepada siswa dan mahasiswa mengenai dunia kerja, pengenalan industri, serta pengetahuan dasar perdagangan berjangka.',
         meta: '',
         coverImage: 'cover-sosialisasi.jpg',
         bannerImage: 'banner-sosialisasi.jpg',
-        gallery: [
-            'sosialisasi-galeri-01.jpg',
-            'sosialisasi-galeri-02.jpg',
-            'sosialisasi-galeri-03.jpg'
-        ],
+        
         sections: [
             {
                 heading: '',
@@ -2146,9 +2191,9 @@ const dataLiterasi = [
         ]
     },
     {
-        id: 'industri',
-        label: 'KUNJUNGAN INDUSTRI',
-        title: 'Kunjungan Industri',
+        id: 'trading',
+        label: 'TRADING EXPERIENCE',
+        title: 'Universitas Kristen Satya Wacana',
         excerpt: 'Kegiatan kunjungan untuk mengenalkan lingkungan kerja, aktivitas profesional, dan gambaran dunia industri secara langsung kepada peserta.',
         meta: '',
         coverImage: 'cover-kunjungan-industri.jpg',
@@ -2174,8 +2219,44 @@ const dataLiterasi = [
                 ],
                 image: 'kunjungan-industri-02.jpg'
             }
+
         ]
-    }
+    },
+    {
+        id: 'trading-experience',
+        label: 'TRADING LITERACY',
+        title: 'Media Semarang',
+        excerpt: 'Pengenalan pengalaman trading kepada mahasiswa melalui edukasi mengenai perdagangan berjangka, analisis pasar, serta simulasi aktivitas trading.',
+
+        meta: '',
+
+        coverImage: 'cover-trading-experience.jpg',
+        bannerImage: 'banner-trading-experience.jpg',
+
+        gallery: [
+            'trading-experience-galeri-01.jpg',
+            'trading-experience-galeri-02.jpg',
+            'trading-experience-galeri-03.jpg'
+        ],
+
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Trading Experience merupakan kegiatan literasi edukasi yang memberikan kesempatan kepada mahasiswa Universitas Kristen Satya Wacana untuk mengenal lebih dekat dunia trading dan perdagangan berjangka. Kegiatan ini menjadi sarana untuk memperkenalkan pengetahuan dasar mengenai aktivitas perdagangan serta perkembangan pasar keuangan.'
+                ],
+                image: 'trading-experience-01.jpg'
+            },
+            {
+                heading: 'Mengenal Dunia Trading',
+                paragraphs: [
+                    'Dalam kegiatan ini, mahasiswa diperkenalkan dengan konsep dasar trading, cara kerja pasar, serta berbagai instrumen perdagangan yang tersedia. Peserta juga mendapatkan wawasan mengenai pentingnya memahami pergerakan harga dan informasi pasar sebelum mengambil keputusan dalam aktivitas trading.',
+                    'Melalui kegiatan Trading Experience, mahasiswa diharapkan dapat memperoleh pengetahuan dan pengalaman baru mengenai dunia perdagangan berjangka serta memahami gambaran aktivitas trading secara lebih dekat.'
+                ],
+                image: 'trading-experience-02.jpg'
+            }
+        ]
+    },
 ];
 const jumlahArtikelPerHalaman = 6;
 let halamanLiterasiAktif = 1;
@@ -2233,11 +2314,19 @@ function bukaLiterasiDetail(id) {
     document.getElementById('literasiDetailTitle').textContent = data.title;
     document.getElementById('literasiDetailMeta').textContent = data.meta || '';
 
-    // Nama file banner diatur pada properti bannerImage di dataLiterasi.
     const bannerImage = document.getElementById('literasiDetailBannerImage');
+
     if (bannerImage && data.bannerImage) {
-        bannerImage.src = `{{ asset('images/literasi') }}/${data.bannerImage}`;
+        const gambarPreload = preloadBannerLiterasi[data.id];
+
+        bannerImage.loading = 'eager';
+        bannerImage.fetchPriority = 'high';
         bannerImage.alt = `Banner ${data.title}`;
+
+        bannerImage.src = gambarPreload
+            ? gambarPreload.src
+            : `{{ asset('images/literasi') }}/${data.bannerImage}`;
+
     } else if (bannerImage) {
         bannerImage.removeAttribute('src');
     }
@@ -2267,174 +2356,436 @@ function bukaLiterasiDetail(id) {
     listPage.style.display = 'none';
     detailPage.classList.add('active');
     detailPage.setAttribute('aria-hidden', 'false');
-    document.getElementById('detail-literasi').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    window.scrollTo({
+        top: 0,
+        behavior: 'auto'
+    });
 }
 
+// PRELOAD BANNER LITERASI SEJAK SCRIPT DIJALANKAN
+const preloadBannerLiterasi = {};
+
+dataLiterasi.forEach(function(item) {
+    if (item.bannerImage) {
+        const img = new Image();
+        img.fetchPriority = 'high';
+        img.src = `{{ asset('images/literasi') }}/${item.bannerImage}`;
+
+        preloadBannerLiterasi[item.id] = img;
+    }
+});
 
 
 // =========================================================
 // INFO LOWONGAN PEKERJAAN
-// Tambahkan data lowongan baru ke array ini saat informasi sudah tersedia.
-// Nomor WhatsApp tujuan diisi sendiri tanpa tanda + atau spasi.
 // =========================================================
-const nomorWhatsAppLowongan = ''; // CONTOH FORMAT: 62812xxxxxxxx
+
+const nomorWhatsAppLowongan = '6285185297662';
+
 const dataLowongan = [
     {
         id: 'consultant-staff',
         title: 'Consultant Staff',
-        label: 'LOWONGAN PEKERJAAN',
-        education: 'D3/S1 Semua Jurusan',
-        location: 'Semarang'
+        label: 'FULL TIME',
+        location: 'Semarang, Jawa Tengah',
+        date: 'Lowongan Tersedia',
+
+        intro: 'PT Rifan Financindo Berjangka merupakan perusahaan yang bergerak di bidang perdagangan berjangka komoditi. Consultant Staff bertugas mencari dan melayani calon nasabah serta memberikan informasi mengenai perusahaan dan layanan yang tersedia.',
+
+        description: 'Bertanggung jawab dalam mencari, menjalin komunikasi, dan melayani calon nasabah. Posisi ini juga membantu memperkenalkan profil perusahaan serta memberikan informasi terkait layanan perusahaan.',
+
+        requirements: [
+            'Pendidikan minimal D3/S1 semua jurusan.',
+            'Pria dan wanita.',
+            'Usia minimal 18 tahun dan maksimal 45 tahun.',
+            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
+            'Memiliki kemampuan komunikasi yang baik.',
+            'Percaya diri dan memiliki kemauan untuk belajar.',
+            'Mampu bekerja secara individu maupun dalam tim.',
+            'Bersedia ditempatkan di Semarang.'
+        ],
+
+        responsibilities: [
+            'Mencari dan menjalin komunikasi dengan calon nasabah.',
+            'Memperkenalkan profil perusahaan dan layanan yang tersedia.',
+            'Memberikan informasi kepada calon nasabah.',
+            'Menjalin dan menjaga hubungan baik dengan nasabah.',
+            'Melakukan tindak lanjut komunikasi dengan calon nasabah.'
+        ]
     },
+
     {
         id: 'administration-staff',
         title: 'Administration Staff',
-        label: 'LOWONGAN PEKERJAAN',
-        education: 'SMA/K',
-        location: 'Semarang'
+        label: 'FULL TIME',
+        location: 'Semarang, Jawa Tengah',
+        date: 'Lowongan Tersedia',
+
+        intro: 'Administration Staff berperan dalam mendukung kegiatan operasional kantor melalui pengelolaan data, dokumen, dan administrasi perusahaan.',
+
+        description: 'Bertanggung jawab membantu proses administrasi agar kegiatan operasional kantor berjalan dengan tertib dan terorganisir.',
+
+        requirements: [
+            'Pendidikan minimal SMA/SMK.',
+            'Pria dan wanita.',
+            'Usia minimal 18 tahun dan maksimal 45 tahun.',
+            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
+            'Mampu mengoperasikan komputer.',
+            'Memahami dasar Microsoft Word dan Excel menjadi nilai tambah.',
+            'Teliti, rapi, dan bertanggung jawab.',
+            'Mampu bekerja secara individu maupun dalam tim.',
+            'Bersedia ditempatkan di Semarang.'
+        ],
+
+        responsibilities: [
+            'Melakukan input dan pembaruan data.',
+            'Mengelola dokumen dan arsip administrasi.',
+            'Membantu menyiapkan laporan administrasi.',
+            'Menyiapkan dokumen yang dibutuhkan oleh tim terkait.',
+            'Mendukung kelancaran kegiatan operasional kantor.'
+        ]
     },
+
     {
         id: 'call-center-officer',
         title: 'Call Center Officer',
-        label: 'LOWONGAN PEKERJAAN',
-        education: 'SMA/K',
-        location: 'Semarang'
+        label: 'FULL TIME',
+        location: 'Semarang, Jawa Tengah',
+        date: 'Lowongan Tersedia',
+
+        intro: 'Call Center Officer berperan dalam menjalin komunikasi melalui telepon dengan calon nasabah serta memberikan informasi mengenai profil dan layanan perusahaan.',
+
+        description: 'Bertanggung jawab melakukan komunikasi melalui telepon, menjawab pertanyaan, dan membantu penyampaian informasi kepada calon nasabah.',
+
+        requirements: [
+            'Pendidikan minimal SMA/SMK.',
+            'Pria dan wanita.',
+            'Usia minimal 18 tahun dan maksimal 45 tahun.',
+            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
+            'Memiliki kemampuan komunikasi verbal yang baik.',
+            'Sopan, ramah, dan percaya diri.',
+            'Mampu mengoperasikan telepon dan komputer.',
+            'Teliti dan mampu bekerja dalam tim.',
+            'Bersedia ditempatkan di Semarang.'
+        ],
+
+        responsibilities: [
+            'Menghubungi calon nasabah melalui telepon.',
+            'Menyampaikan informasi mengenai profil dan layanan perusahaan.',
+            'Menjawab pertanyaan dari calon nasabah.',
+            'Membantu mengonfirmasi jadwal komunikasi atau pertemuan.',
+            'Mencatat hasil komunikasi dan tindak lanjut.',
+            'Menjaga komunikasi yang ramah dan profesional.'
+        ]
     },
+
     {
         id: 'schedule-maker',
         title: 'Schedule Maker',
-        label: 'LOWONGAN PEKERJAAN',
-        education: 'D3/S1',
-        location: 'Semarang'
+        label: 'FULL TIME',
+        location: 'Semarang, Jawa Tengah',
+        date: 'Lowongan Tersedia',
+
+        intro: 'Schedule Maker berperan dalam mengatur dan mengoordinasikan jadwal pertemuan antara calon nasabah dengan pihak perusahaan.',
+
+        description: 'Bertanggung jawab menyusun, mengatur, dan memastikan jadwal pertemuan tersampaikan dengan baik kepada pihak-pihak yang berkaitan.',
+
+        requirements: [
+            'Pendidikan minimal D3/S1 semua jurusan.',
+            'Pria dan wanita.',
+            'Usia minimal 18 tahun dan maksimal 45 tahun.',
+            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
+            'Memiliki kemampuan komunikasi yang baik.',
+            'Mampu mengatur waktu dan menyusun jadwal.',
+            'Teliti, disiplin, dan bertanggung jawab.',
+            'Mampu mengoperasikan komputer.',
+            'Bersedia ditempatkan di Semarang.'
+        ],
+
+        responsibilities: [
+            'Menghubungi calon nasabah untuk mengatur jadwal pertemuan.',
+            'Menyusun dan memperbarui jadwal pertemuan.',
+            'Mengonfirmasi jadwal yang telah disepakati.',
+            'Berkoordinasi dengan konsultan dan pihak terkait.',
+            'Mengingatkan pihak terkait mengenai jadwal pertemuan.',
+            'Menyesuaikan jadwal apabila terdapat perubahan.'
+        ]
     }
 ];
+
 let lowonganAktif = null;
+
+
+// =========================================================
+// MENAMPILKAN DAFTAR LOWONGAN
+// =========================================================
 
 function renderDaftarLowongan() {
     const list = document.getElementById('lowonganList');
-    if (!list) return;
 
-    if (!dataLowongan.length) {
-        list.innerHTML = `
-            <div class="lowongan-empty">
-                <div class="lowongan-empty-icon"><i class="bi bi-briefcase"></i></div>
-                <h3>Belum Ada Lowongan Tersedia</h3>
-                <p>Informasi lowongan pekerjaan akan ditampilkan di halaman ini ketika sudah tersedia.</p>
-            </div>`;
-        return;
-    }
+    if (!list) return;
 
     list.innerHTML = dataLowongan.map(function(item) {
         return `
             <article class="lowongan-card">
                 <div class="lowongan-card-content">
-                    <span class="lowongan-card-label">${item.label || 'LOWONGAN PEKERJAAN'}</span>
+                    <span class="lowongan-card-label">
+                        ${item.label}
+                    </span>
+
                     <h3>${item.title}</h3>
-                    <div class="lowongan-card-highlights">
-                        <span><i class="bi bi-mortarboard"></i><strong>Minimal Pendidikan</strong>${item.education || 'Belum ditentukan'}</span>
-                        <span><i class="bi bi-geo-alt"></i><strong>Lokasi Penempatan</strong>${item.location || 'Belum ditentukan'}</span>
-                    </div>
-                    <span class="lowongan-card-date">${item.date || ''}</span>
+
+                    <p>${item.location}</p>
+
+                    <span class="lowongan-card-date">
+                        ${item.date}
+                    </span>
                 </div>
-                <button type="button" onclick="bukaDetailLowongan('${item.id}')">Lihat Detail <i class="bi bi-arrow-right"></i></button>
-            </article>`;
+
+                <button
+                    type="button"
+                    onclick="bukaDetailLowongan('${item.id}')"
+                >
+                    Lihat Detail
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </article>
+        `;
     }).join('');
 }
 
+
+// =========================================================
+// MEMBUKA DETAIL LOWONGAN
+// =========================================================
+
+
 function bukaDetailLowongan(id) {
-    const item = dataLowongan.find(function(row) { return row.id === id; });
+    const item = dataLowongan.find(function(row) {
+        return row.id === id;
+    });
+
     if (!item) return;
+
     lowonganAktif = item;
-    document.getElementById('lowonganDetailTitle').textContent = item.title || '';
-    document.getElementById('lowonganDetailLabel').textContent = item.label || 'LOWONGAN PEKERJAAN';
-    document.getElementById('lowonganDetailMeta').textContent = [item.location, item.date].filter(Boolean).join(' • ');
+
+    document.getElementById('lowonganDetailTitle').textContent =
+        item.title;
+
+    document.getElementById('lowonganDetailLabel').textContent =
+        item.label;
+
+    document.getElementById('lowonganDetailMeta').textContent =
+        [item.location, item.date].filter(Boolean).join(' • ');
+
     document.getElementById('lowonganDetailBody').innerHTML = `
-        ${item.intro ? `<p>${item.intro}</p>` : ''}
-        ${item.description ? `<h3>Deskripsi Pekerjaan</h3><p>${item.description}</p>` : ''}
-        ${item.requirements?.length ? `<h3>Kualifikasi</h3><ul>${item.requirements.map(value => `<li>${value}</li>`).join('')}</ul>` : ''}
-        ${item.responsibilities?.length ? `<h3>Tanggung Jawab</h3><ul>${item.responsibilities.map(value => `<li>${value}</li>`).join('')}</ul>` : ''}`;
-    document.getElementById('lowonganList').hidden = true;
+        <h3>Informasi Perusahaan</h3>
+        <p>${item.intro}</p>
+
+        <h3>Deskripsi Pekerjaan</h3>
+        <p>${item.description}</p>
+
+        <h3>Kualifikasi</h3>
+        <ul>
+            ${item.requirements.map(value => `<li>${value}</li>`).join('')}
+        </ul>
+
+        <h3>Tanggung Jawab Pekerjaan</h3>
+        <ul>
+            ${item.responsibilities.map(value => `<li>${value}</li>`).join('')}
+        </ul>
+    `;
+
+    // Sembunyikan seluruh bagian halaman depan
+    document.getElementById('lowonganHeader').hidden = true;
+
+    // Tampilkan halaman detail
     document.getElementById('lowonganDetail').hidden = false;
+
     perbaruiTombolSimpanLowongan();
 }
 
+
+// =========================================================
+// KEMBALI KE DAFTAR LOWONGAN
+// =========================================================
+
+
 function kembaliKeDaftarLowongan() {
     document.getElementById('lowonganDetail').hidden = true;
-    document.getElementById('lowonganList').hidden = false;
+
+    // Tampilkan kembali halaman depan
+    document.getElementById('lowonganHeader').hidden = false;
+
     lowonganAktif = null;
 }
 
+
+// =========================================================
+// BAGIKAN LOWONGAN
+// =========================================================
+
 function bagikanLowongan() {
     if (!lowonganAktif) return;
+
     const url = window.location.href;
     const text = `${lowonganAktif.title} - ${url}`;
+
     if (navigator.share) {
-        navigator.share({ title: lowonganAktif.title, text: text, url: url }).catch(() => {});
+        navigator.share({
+            title: lowonganAktif.title,
+            text: text,
+            url: url
+        }).catch(() => {});
     } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(text).then(() => alert('Informasi lowongan berhasil disalin.'));
+        navigator.clipboard.writeText(text).then(function() {
+            alert('Informasi lowongan berhasil disalin.');
+        });
     } else {
         alert(text);
     }
 }
 
+
+// =========================================================
+// SIMPAN LOWONGAN
+// =========================================================
+
 function simpanLowonganAktif() {
     if (!lowonganAktif) return;
+
     const key = 'avengers_lowongan_tersimpan';
+
     let saved = [];
-    try { saved = JSON.parse(localStorage.getItem(key) || '[]'); } catch (error) { saved = []; }
+
+    try {
+        saved = JSON.parse(localStorage.getItem(key) || '[]');
+    } catch (error) {
+        saved = [];
+    }
+
     const index = saved.indexOf(lowonganAktif.id);
-    if (index >= 0) saved.splice(index, 1); else saved.push(lowonganAktif.id);
+
+    if (index >= 0) {
+        saved.splice(index, 1);
+    } else {
+        saved.push(lowonganAktif.id);
+    }
+
     localStorage.setItem(key, JSON.stringify(saved));
+
     perbaruiTombolSimpanLowongan();
 }
 
+
 function perbaruiTombolSimpanLowongan() {
     const button = document.getElementById('lowonganSaveButton');
+
     if (!button || !lowonganAktif) return;
+
     let saved = [];
-    try { saved = JSON.parse(localStorage.getItem('avengers_lowongan_tersimpan') || '[]'); } catch (error) { saved = []; }
+
+    try {
+        saved = JSON.parse(
+            localStorage.getItem('avengers_lowongan_tersimpan') || '[]'
+        );
+    } catch (error) {
+        saved = [];
+    }
+
     const isSaved = saved.includes(lowonganAktif.id);
-    button.innerHTML = isSaved ? '<i class="bi bi-bookmark-check-fill"></i> Tersimpan' : '<i class="bi bi-bookmark"></i> Simpan';
+
+    button.innerHTML = isSaved
+        ? '<i class="bi bi-bookmark-check-fill"></i> Tersimpan'
+        : '<i class="bi bi-bookmark"></i> Simpan';
 }
 
+
+// =========================================================
+// MEMBUKA DAN MENUTUP FORM LAMARAN
+// =========================================================
+
 function bukaFormLamaran() {
+    if (!lowonganAktif) return;
+
     const modal = document.getElementById('lowonganApplyModal');
+
     if (!modal) return;
+
     modal.classList.add('active');
     modal.setAttribute('aria-hidden', 'false');
 }
 
+
 function tutupFormLamaran() {
     const modal = document.getElementById('lowonganApplyModal');
+
     if (!modal) return;
+
     modal.classList.remove('active');
     modal.setAttribute('aria-hidden', 'true');
 }
 
+
 function kirimLamaranWhatsApp(event) {
     event.preventDefault();
-    if (!nomorWhatsAppLowongan.trim()) {
-        alert('Nomor WhatsApp tujuan belum diisi. Silakan isi variabel nomorWhatsAppLowongan pada JavaScript.');
+
+    if (!lowonganAktif) {
+        alert('Silakan pilih posisi lowongan terlebih dahulu.');
         return;
     }
-    if (!lowonganAktif) return;
+
     const form = event.currentTarget;
     const data = new FormData(form);
-    const message = [
-        'Halo, saya ingin melamar posisi ' + lowonganAktif.title + '.',
+
+    const nama = data.get('nama');
+    const pendidikan = data.get('pendidikan');
+    const domisili = data.get('domisili');
+
+    if (!nama || !pendidikan || !domisili) {
+        alert('Mohon lengkapi semua data terlebih dahulu.');
+        return;
+    }
+
+    const nomorTujuan = nomorWhatsAppLowongan.replace(/\D/g, '');
+
+    if (!nomorTujuan) {
+        alert('Nomor WhatsApp recruitment belum diatur.');
+        return;
+    }
+
+    const isiPesan = [
+        'Halo, saya ingin melamar pekerjaan di PT Rifan Financindo Berjangka.',
         '',
-        'Nama: ' + data.get('nama'),
-        'Email: ' + data.get('email'),
-        'Nomor WhatsApp: ' + data.get('telepon'),
-        'Pesan: ' + (data.get('pesan') || '-') ,
+        'Posisi: ' + lowonganAktif.title,
         '',
-        'Saya akan melampirkan CV dalam format PDF melalui chat ini.'
+        'Data Diri:',
+        'Nama Lengkap: ' + nama,
+        'Pendidikan Terakhir: ' + pendidikan,
+        'Domisili: ' + domisili,
+        '',
+        'Saya akan melampirkan CV dalam format PDF melalui WhatsApp ini.',
+        '',
+        'Terima kasih.'
     ].join('\n');
-    window.open('https://wa.me/' + nomorWhatsAppLowongan.replace(/\D/g, '') + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+
+    const linkWhatsApp =
+        'https://wa.me/' + nomorTujuan +
+        '?text=' + encodeURIComponent(isiPesan);
+
+    window.open(linkWhatsApp, '_blank');
+
     tutupFormLamaran();
+    form.reset();
 }
 
+
+// =========================================================
+// MENAMPILKAN LOWONGAN SAAT HALAMAN DIBUKA
+// =========================================================
+
 renderDaftarLowongan();
+;
 
 // =========================================================
 // KINDSHIP TEAM - KONSEP ZIGZAG DALAM SATU HALAMAN

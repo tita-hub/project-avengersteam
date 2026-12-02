@@ -130,7 +130,7 @@
 
     gap: 8px;
 
-    font-family: inherit;
+    font-family: arial, sans-serif;
 
     font-size: 11px;
     font-weight: 600;
@@ -228,7 +228,7 @@
     align-items: center;
     justify-content: space-between;
 
-    font-family: inherit;
+    font-family: arial, sans-serif;
 
     font-size: 11px;
     font-weight: 500;
@@ -3196,7 +3196,7 @@ body.modal-open {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    font-family: inherit;
+    font-family: arial, sans-serif;
     font-size: 13px;
     font-weight: 600;
     white-space: nowrap;
@@ -3378,7 +3378,7 @@ body.modal-open {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    font-family: inherit;
+    font-family: arial, sans-serif;
     transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
@@ -3632,7 +3632,7 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
         justify-content: space-between;
         gap: 10px;
         text-decoration: none;
-        font-family: inherit;
+        font-family: arial, sans-serif;
         font-size: 13px;
         font-weight: 600;
         text-align: left;
@@ -12335,7 +12335,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border: 2px solid transparent;
     border-radius: 50px;
 
-    font-family: inherit;
+    font-family: arial, sans-serif;
     font-size: 14px;
     font-weight: 800;
     line-height: 1.4;
@@ -14942,9 +14942,9 @@ body {
 ========================================= */
 
 .literasi-header .literasi-label {
-    font-family: inherit;
-    font-size: inherit;
-    font-weight: inherit;
+    font-family: arial, sans-serif;
+    font-size: arial, sans-serif;
+    font-weight: arial, sans-serif;
     color: #fff;
 }
 
@@ -15935,7 +15935,7 @@ body:has(.edu-page) {
     border-radius: 7px;
     background: #ffffff;
     color: #28794a;
-    font-family: inherit;
+    font-family: arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -15972,7 +15972,7 @@ body:has(.edu-page) {
     border-radius: 7px;
     background: #ffffff;
     color: #28794a;
-    font-family: inherit;
+    font-family: arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -16542,4 +16542,543 @@ body:has(.edu-page) {
 
 #detail-literasi .literasi-detail-gallery .literasi-gallery-item img:hover {
     transform: none;
+}
+
+
+/* =========================================
+   BANNER DETAIL KEGIATAN LITERASI
+   Langsung tampil saat detail dibuka
+========================================= */
+
+#detail-literasi .literasi-detail-page {
+    padding-top: 0 !important;
+}
+
+#detail-literasi .literasi-detail-banner {
+    position: relative;
+    display: block;
+    width: 100vw;
+    height: 420px;
+    min-height: 420px;
+    margin: 0 0 35px calc(50% - 50vw);
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #e7efe9;
+    opacity: 1;
+    visibility: visible;
+    animation: none !important;
+    transition: none !important;
+}
+
+#detail-literasi .literasi-detail-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    opacity: 1;
+    visibility: visible;
+    animation: none !important;
+    transition: none !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #detail-literasi .literasi-detail-banner {
+        height: 340px;
+        min-height: 340px;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    #detail-literasi .literasi-detail-banner {
+        height: 240px;
+        min-height: 240px;
+        margin-bottom: 24px;
+    }
+}
+
+/* =========================================
+   POSISI JUDUL SEMUA KEGIATAN
+   Sejajar dengan kotak pilihan kegiatan
+========================================= */
+
+#detail-literasi .literasi-list-heading {
+    width: min(calc(100% - 48px), 1080px);
+    max-width: 1080px;
+    margin: 0 auto 22px;
+    padding: 0;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-list-heading h3,
+#detail-literasi .literasi-list-heading p {
+    text-align: left;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #detail-literasi .literasi-list-heading {
+        width: min(calc(100% - 40px), 720px);
+        max-width: 720px;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    #detail-literasi .literasi-list-heading {
+        width: calc(100% - 32px);
+        max-width: 440px;
+    }
+}
+
+
+/* =========================================================
+   FORMULIR LAMARAN LOWONGAN PEKERJAAN
+========================================================= */
+
+/* Panel ajakan melamar */
+.lowongan-apply-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 25px 28px;
+    margin-top: 30px;
+    background: #f8f9fb;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+}
+
+.lowongan-apply-panel h3 {
+    margin: 0 0 8px;
+    color: #222;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.lowongan-apply-panel p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Tombol lamaran */
+.lowongan-apply-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #b5121b;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.lowongan-apply-button:hover {
+    background: #8f0d15;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(181, 18, 27, 0.2);
+}
+
+/* Latar belakang modal */
+.lowongan-apply-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Modal ketika aktif */
+.lowongan-apply-modal.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* Lapisan gelap */
+.lowongan-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(3px);
+}
+
+/* Kotak formulir */
+.lowongan-modal-box {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    transform: translateY(20px);
+    transition: transform 0.25s ease;
+}
+
+.lowongan-apply-modal.active .lowongan-modal-box {
+    transform: translateY(0);
+}
+
+/* Tombol tutup */
+.lowongan-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: #f1f1f1;
+    color: #555;
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lowongan-modal-close:hover {
+    background: #b5121b;
+    color: #fff;
+}
+
+/* Judul formulir */
+.lowongan-eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #b5121b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.lowongan-modal-box h3 {
+    margin: 0 0 10px;
+    color: #222;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.lowongan-modal-box > p {
+    margin: 0 0 25px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Formulir */
+#lowonganApplyForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#lowonganApplyForm label {
+    margin-top: 8px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#lowonganApplyForm input,
+#lowonganApplyForm select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#lowonganApplyForm input:focus,
+#lowonganApplyForm select:focus {
+    border-color: #b5121b;
+    box-shadow: 0 0 0 3px rgba(181, 18, 27, 0.09);
+}
+
+#lowonganApplyForm input::placeholder {
+    color: #aaa;
+}
+
+/* Tombol kirim */
+#lowonganApplyForm .lowongan-apply-button {
+    width: 100%;
+    margin-top: 18px;
+    min-height: 48px;
+}
+
+/* Keterangan di bawah tombol */
+#lowonganApplyForm small {
+    display: block;
+    margin-top: 3px;
+    color: #888;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .lowongan-apply-panel {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .lowongan-apply-button {
+        width: 100%;
+    }
+
+    .lowongan-modal-box {
+        padding: 27px 22px;
+    }
+
+    .lowongan-modal-box h3 {
+        font-size: 21px;
+    }
+}
+
+
+/* TEST CSS LOWONGAN */
+.lowongan-apply-panel {
+    background: #eeeeee !important;
+    padding: 30px !important;
+    border: 2px solid red !important;
+    border-radius: 15px !important;
+}
+
+.lowongan-apply-button {
+    background: #b5121b !important;
+    color: white !important;
+    padding: 14px 22px !important;
+    border-radius: 8px !important;
+}
+
+
+
+/* =========================================================
+   LOWONGAN PEKERJAAN - DAFTAR
+========================================================= */
+
+#lowonganList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.lowongan-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+    padding: 25px;
+    margin: 0;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lowongan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.lowongan-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lowongan-card-label {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 6px 11px;
+    border-radius: 5px;
+    background: #fff0f0;
+    color: #b5121b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.lowongan-card h3 {
+    margin: 5px 0 0;
+    color: #222;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.lowongan-card p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+}
+
+.lowongan-card-date {
+    color: #27834a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.lowongan-card button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #b5121b;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.lowongan-card button:hover {
+    background: #8f0d15;
+}
+
+
+/* =========================================================
+   LOWONGAN PEKERJAAN - DETAIL
+========================================================= */
+
+#lowonganDetail {
+    width: 100%;
+    margin-top: 28px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+#lowonganDetail[hidden],
+#lowonganList[hidden] {
+    display: none !important;
+}
+
+#lowonganDetailTitle {
+    margin: 0 0 12px;
+    color: #222;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+#lowonganDetailLabel {
+    display: inline-block;
+    padding: 7px 13px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    background: #fff0f0;
+    color: #b5121b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#lowonganDetailMeta {
+    margin-bottom: 25px;
+    color: #777;
+    font-size: 13px;
+}
+
+#lowonganDetailBody {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#lowonganDetailBody h3 {
+    margin: 27px 0 10px;
+    padding-left: 12px;
+    border-left: 3px solid #b5121b;
+    color: #292929;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+#lowonganDetailBody p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+#lowonganDetailBody ul {
+    margin: 10px 0 0;
+    padding-left: 23px;
+}
+
+#lowonganDetailBody li {
+    padding-left: 4px;
+    margin-bottom: 7px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+    #lowonganList {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .lowongan-card {
+        padding: 21px;
+    }
+
+    #lowonganDetail {
+        padding: 23px 19px;
+    }
+
+    #lowonganDetailTitle {
+        font-size: 24px;
+    }
+
+    #lowonganDetailBody h3 {
+        font-size: 16px;
+    }
+}
+
+
+#lowonganHeader[hidden],
+#lowonganDetail[hidden] {
+    display: none !important;
 }
