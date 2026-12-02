@@ -261,7 +261,7 @@
                     <h2>Kindship Team</h2>
                     <p>Galeri momen kebersamaan dan aktivitas internal Avengers Team.</p>
                 </div>
-                <div class="kindship-gallery" id="kindshipGallery"></div>
+                <div class="kindship-zigzag" id="kindshipGallery"></div>
                 <p class="kindship-empty" id="kindshipEmpty">Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.</p>
             </div>
         </div>
@@ -2120,13 +2120,20 @@ const dataLiterasi = [
         title: 'Sosialisasi ke Sekolah & Kampus',
         excerpt: 'Avengers Team berbagi wawasan kepada siswa dan mahasiswa mengenai dunia kerja, pengenalan industri, serta pengetahuan dasar perdagangan berjangka.',
         meta: '',
+        coverImage: 'cover-sosialisasi.jpg',
+        bannerImage: 'banner-sosialisasi.jpg',
+        gallery: [
+            'sosialisasi-galeri-01.jpg',
+            'sosialisasi-galeri-02.jpg',
+            'sosialisasi-galeri-03.jpg'
+        ],
         sections: [
             {
                 heading: '',
                 paragraphs: [
                     'Kegiatan sosialisasi ke sekolah dan kampus menjadi salah satu bentuk kegiatan literasi yang dilakukan Avengers Team untuk berbagi wawasan dan pengalaman kepada siswa maupun mahasiswa. Melalui kegiatan ini, peserta diajak mengenal lebih dekat dunia kerja dan lingkungan profesional.'
                 ],
-                imageSlot: true
+                image: 'sosialisasi-01.jpg'
             },
             {
                 heading: 'Mengenal Dunia Industri',
@@ -2134,7 +2141,7 @@ const dataLiterasi = [
                     'Dalam kegiatan tersebut, peserta mendapatkan pengenalan mengenai dunia industri serta pengetahuan dasar perdagangan berjangka. Penyampaian materi dilakukan sebagai sarana untuk menambah wawasan dan memberikan gambaran mengenai bidang industri yang diperkenalkan.',
                     'Kegiatan ini juga menjadi kesempatan bagi peserta untuk berinteraksi secara langsung, menyampaikan pertanyaan, dan berdiskusi mengenai materi yang disampaikan.'
                 ],
-                imageSlot: true
+                image: 'sosialisasi-02.jpg'
             }
         ]
     },
@@ -2144,13 +2151,20 @@ const dataLiterasi = [
         title: 'Kunjungan Industri',
         excerpt: 'Kegiatan kunjungan untuk mengenalkan lingkungan kerja, aktivitas profesional, dan gambaran dunia industri secara langsung kepada peserta.',
         meta: '',
+        coverImage: 'cover-kunjungan-industri.jpg',
+        bannerImage: 'banner-kunjungan-industri.jpg',
+        gallery: [
+            'kunjungan-industri-galeri-01.jpg',
+            'kunjungan-industri-galeri-02.jpg',
+            'kunjungan-industri-galeri-03.jpg'
+        ],
         sections: [
             {
                 heading: '',
                 paragraphs: [
                     'Kunjungan industri merupakan kegiatan yang memberikan kesempatan kepada peserta untuk mengenal lingkungan kerja secara lebih dekat. Melalui kunjungan ini, peserta dapat memperoleh gambaran mengenai suasana dan aktivitas yang berlangsung di lingkungan industri.'
                 ],
-                imageSlot: true
+                image: 'kunjungan-industri-01.jpg'
             },
             {
                 heading: 'Mengenal Lingkungan Kerja Secara Langsung',
@@ -2158,7 +2172,7 @@ const dataLiterasi = [
                     'Selain memperkenalkan lingkungan kerja, kegiatan ini menjadi sarana untuk melihat keterkaitan antara pengetahuan yang diperoleh dengan penerapannya dalam dunia profesional. Peserta juga dapat mengenal aktivitas kerja serta budaya profesional secara langsung.',
                     'Dengan adanya kegiatan kunjungan industri, diharapkan peserta memperoleh pengalaman dan wawasan tambahan sebagai bekal untuk mengenal dunia kerja.'
                 ],
-                imageSlot: true
+                image: 'kunjungan-industri-02.jpg'
             }
         ]
     }
@@ -2180,7 +2194,9 @@ function renderArtikelLiterasi() {
             <article class="literasi-activity-card" role="button" tabindex="0"
                 onclick="bukaLiterasiDetail('${data.id}')"
                 onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaLiterasiDetail('${data.id}'); }">
-                <div class="literasi-activity-image" aria-label="Slot foto kegiatan"></div>
+                <div class="literasi-activity-image" aria-label="Foto kegiatan">
+                    <img src="{{ asset('images/literasi') }}/${data.coverImage}" alt="${data.title}" loading="lazy">
+                </div>
                 <div class="literasi-activity-content">
                     <span class="literasi-activity-date">${data.label}</span>
                     <h3>${data.title}</h3>
@@ -2217,9 +2233,14 @@ function bukaLiterasiDetail(id) {
     document.getElementById('literasiDetailTitle').textContent = data.title;
     document.getElementById('literasiDetailMeta').textContent = data.meta || '';
 
-    // Slot banner dan foto artikel sengaja dikosongkan agar foto dapat diisi sendiri.
+    // Nama file banner diatur pada properti bannerImage di dataLiterasi.
     const bannerImage = document.getElementById('literasiDetailBannerImage');
-    if (bannerImage) bannerImage.removeAttribute('src');
+    if (bannerImage && data.bannerImage) {
+        bannerImage.src = `{{ asset('images/literasi') }}/${data.bannerImage}`;
+        bannerImage.alt = `Banner ${data.title}`;
+    } else if (bannerImage) {
+        bannerImage.removeAttribute('src');
+    }
 
     const articleBody = document.getElementById('literasiArticleBody');
     articleBody.innerHTML = data.sections.map(function(section) {
@@ -2227,15 +2248,21 @@ function bukaLiterasiDetail(id) {
         const paragraphs = section.paragraphs.map(function(paragraph) {
             return `<p>${paragraph}</p>`;
         }).join('');
-        const photoSlot = section.imageSlot
-            ? '<div class="literasi-article-photo-slot" aria-label="Slot foto artikel"></div>'
+        const photoSlot = section.image
+            ? `<figure class="literasi-article-photo-slot">
+                    <img src="{{ asset('images/literasi') }}/${section.image}" alt="Dokumentasi ${data.title}" loading="lazy">
+               </figure>`
             : '';
         return `${heading}${paragraphs}${photoSlot}`;
     }).join('');
 
-    // Area dokumentasi dibiarkan kosong sampai foto dokumentasi ditambahkan.
+    // Foto galeri diatur melalui array gallery pada masing-masing artikel.
     const gallery = document.getElementById('literasiDetailGallery');
-    gallery.innerHTML = '';
+    gallery.innerHTML = (data.gallery || []).map(function(file, index) {
+        return `<figure class="literasi-gallery-item">
+                    <img src="{{ asset('images/literasi') }}/${file}" alt="Dokumentasi ${data.title} ${index + 1}" loading="lazy">
+                </figure>`;
+    }).join('');
 
     listPage.style.display = 'none';
     detailPage.classList.add('active');
@@ -2252,18 +2279,34 @@ function bukaLiterasiDetail(id) {
 // =========================================================
 const nomorWhatsAppLowongan = ''; // CONTOH FORMAT: 62812xxxxxxxx
 const dataLowongan = [
-    // Contoh format data (hapus tanda komentar saat ingin menambahkan lowongan):
-    // {
-    //     id: 'nama-posisi',
-    //     title: 'Nama Posisi',
-    //     label: 'FULL TIME',
-    //     location: 'Semarang',
-    //     date: 'Dipublikasikan: 2 Desember 2026',
-    //     intro: 'Pengantar singkat mengenai posisi yang dibuka.',
-    //     description: 'Penjelasan pekerjaan dan gambaran posisi.',
-    //     requirements: ['Kualifikasi pertama', 'Kualifikasi kedua'],
-    //     responsibilities: ['Tanggung jawab pertama', 'Tanggung jawab kedua']
-    // }
+    {
+        id: 'consultant-staff',
+        title: 'Consultant Staff',
+        label: 'LOWONGAN PEKERJAAN',
+        education: 'D3/S1 Semua Jurusan',
+        location: 'Semarang'
+    },
+    {
+        id: 'administration-staff',
+        title: 'Administration Staff',
+        label: 'LOWONGAN PEKERJAAN',
+        education: 'SMA/K',
+        location: 'Semarang'
+    },
+    {
+        id: 'call-center-officer',
+        title: 'Call Center Officer',
+        label: 'LOWONGAN PEKERJAAN',
+        education: 'SMA/K',
+        location: 'Semarang'
+    },
+    {
+        id: 'schedule-maker',
+        title: 'Schedule Maker',
+        label: 'LOWONGAN PEKERJAAN',
+        education: 'D3/S1',
+        location: 'Semarang'
+    }
 ];
 let lowonganAktif = null;
 
@@ -2287,7 +2330,10 @@ function renderDaftarLowongan() {
                 <div class="lowongan-card-content">
                     <span class="lowongan-card-label">${item.label || 'LOWONGAN PEKERJAAN'}</span>
                     <h3>${item.title}</h3>
-                    <p>${item.location || 'Lokasi belum ditentukan'}</p>
+                    <div class="lowongan-card-highlights">
+                        <span><i class="bi bi-mortarboard"></i><strong>Minimal Pendidikan</strong>${item.education || 'Belum ditentukan'}</span>
+                        <span><i class="bi bi-geo-alt"></i><strong>Lokasi Penempatan</strong>${item.location || 'Belum ditentukan'}</span>
+                    </div>
                     <span class="lowongan-card-date">${item.date || ''}</span>
                 </div>
                 <button type="button" onclick="bukaDetailLowongan('${item.id}')">Lihat Detail <i class="bi bi-arrow-right"></i></button>
@@ -2391,18 +2437,44 @@ function kirimLamaranWhatsApp(event) {
 renderDaftarLowongan();
 
 // =========================================================
-// GALERI KINDSHIP TEAM
-// Isi array dengan nama file foto setelah foto disiapkan.
+// KINDSHIP TEAM - KONSEP ZIGZAG DALAM SATU HALAMAN
 // Simpan foto di public/images/kindship/
+// Isi satu objek untuk setiap momen/kegiatan.
+// image = nama file foto, title = judul, description = deskripsi.
+// Posisi gambar otomatis bergantian: kanan, kiri, kanan, kiri.
 // =========================================================
-const fotoKindship = [];
+const dataKindship = [
+    // Contoh pengisian:
+    // {
+    //     image: 'kindship-01.jpg',
+    //     title: 'Momen Kebersamaan Avengers Team',
+    //     description: 'Tuliskan cerita singkat mengenai momen kebersamaan ini.'
+    // },
+    // {
+    //     image: 'kindship-02.jpg',
+    //     title: 'Aktivitas Bersama Tim',
+    //     description: 'Tuliskan deskripsi kegiatan atau cerita pada foto ini.'
+    // }
+];
+
 const kindshipGallery = document.getElementById('kindshipGallery');
 const kindshipEmpty = document.getElementById('kindshipEmpty');
 if (kindshipGallery) {
-    kindshipGallery.innerHTML = fotoKindship.map(function(file, index) {
-        return `<figure class="kindship-gallery-item"><img src="{{ asset('images/kindship') }}/${file}" alt="Dokumentasi Kindship Team ${index + 1}" loading="lazy"></figure>`;
+    kindshipGallery.innerHTML = dataKindship.map(function(item, index) {
+        const imageOnRight = index % 2 === 0;
+        return `
+            <article class="kindship-zigzag-item ${imageOnRight ? 'image-right' : 'image-left'}">
+                <div class="kindship-zigzag-copy">
+                    <span class="kindship-zigzag-number">${String(index + 1).padStart(2, '0')}</span>
+                    <h3>${item.title || 'Momen Kebersamaan'}</h3>
+                    <p>${item.description || ''}</p>
+                </div>
+                <div class="kindship-zigzag-photo">
+                    <img src="{{ asset('images/kindship') }}/${item.image}" alt="${item.title || 'Dokumentasi Kindship Team'}" loading="lazy">
+                </div>
+            </article>`;
     }).join('');
-    if (kindshipEmpty) kindshipEmpty.hidden = fotoKindship.length > 0;
+    if (kindshipEmpty) kindshipEmpty.hidden = dataKindship.length > 0;
 }
 
 renderArtikelLiterasi();
