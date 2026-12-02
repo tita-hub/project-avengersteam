@@ -15729,3 +15729,536 @@ body:has(.edu-page) {
     max-width: 100vw;
     overflow: hidden;
 }
+
+/* ============================================================
+   REDESAIN KEGIATAN LITERASI - ARTIKEL
+   Penyesuaian ini hanya berlaku untuk halaman Kegiatan Literasi.
+   Banner tetap berada di halaman daftar, bukan halaman detail.
+   ============================================================ */
+
+#detail-literasi .literasi-list-page,
+#detail-literasi .literasi-detail-page {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-list-page {
+    display: block;
+}
+
+#detail-literasi .literasi-detail-page {
+    display: none;
+    padding: 34px 20px 60px;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+#detail-literasi .literasi-detail-page.active {
+    display: block;
+}
+
+/* Area pengenalan dan daftar artikel dibuat lebih ringkas */
+#detail-literasi .literasi-intro {
+    max-width: 760px;
+    margin: 54px auto 42px;
+    padding: 0 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-intro-label,
+#detail-literasi .literasi-detail-page-label {
+    display: inline-block;
+    color: #27834f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 10px;
+}
+
+#detail-literasi .literasi-intro h2 {
+    margin: 0 0 12px;
+    color: #183d2b;
+    font-size: clamp(23px, 3vw, 32px);
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+#detail-literasi .literasi-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #69766e;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#detail-literasi .literasi-list-heading {
+    width: min(100% - 40px, 960px);
+    margin: 0 auto 22px;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-list-heading h3 {
+    margin: 0 0 5px;
+    color: #183d2b;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+#detail-literasi .literasi-list-heading p {
+    margin: 0;
+    color: #7a857e;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Desktop: tiga card, tetapi area tidak melebar memenuhi layar */
+#detail-literasi .literasi-activity-grid {
+    width: min(100% - 40px, 960px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-activity-card {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e5eee8;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(25, 68, 44, .06);
+    cursor: pointer;
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+
+#detail-literasi .literasi-activity-card:hover {
+    transform: translateY(-4px);
+    border-color: #c8dfd0;
+    box-shadow: 0 11px 25px rgba(25, 68, 44, .11);
+}
+
+#detail-literasi .literasi-activity-card:focus-visible,
+#detail-literasi .literasi-back-button:focus-visible,
+#detail-literasi .literasi-pagination button:focus-visible {
+    outline: 3px solid rgba(43, 139, 83, .3);
+    outline-offset: 3px;
+}
+
+#detail-literasi .literasi-activity-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #e8f0eb;
+}
+
+#detail-literasi .literasi-activity-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+
+#detail-literasi .literasi-activity-card:hover .literasi-activity-image img {
+    transform: scale(1.045);
+}
+
+#detail-literasi .literasi-activity-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 17px 17px 18px;
+}
+
+#detail-literasi .literasi-activity-date {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #39865a;
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#detail-literasi .literasi-activity-content h3 {
+    margin: 0 0 9px;
+    color: #203d2c;
+    font-size: 16px;
+    line-height: 1.45;
+    font-weight: 800;
+}
+
+#detail-literasi .literasi-activity-content p {
+    margin: 0 0 16px;
+    color: #6f7972;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+#detail-literasi .literasi-activity-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: auto;
+    color: #27834f;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Pagination */
+#detail-literasi .literasi-pagination {
+    width: min(100% - 40px, 960px);
+    margin: 36px auto 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    box-sizing: border-box;
+}
+
+#detail-literasi .literasi-pagination button {
+    min-height: 39px;
+    padding: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #cfe0d4;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #28794a;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+#detail-literasi .literasi-pagination button:hover:not(:disabled) {
+    border-color: #28794a;
+    background: #28794a;
+    color: #ffffff;
+}
+
+#detail-literasi .literasi-pagination button:disabled {
+    opacity: .42;
+    cursor: not-allowed;
+}
+
+#detail-literasi .literasi-pagination span {
+    color: #69766e;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Detail artikel: tanpa banner utama dan tanpa format tujuan/hasil */
+#detail-literasi .literasi-back-button {
+    min-height: 38px;
+    margin: 0 0 25px;
+    padding: 0 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #d7e5db;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #28794a;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#detail-literasi .literasi-back-button:hover {
+    background: #edf6f0;
+}
+
+#detail-literasi .literasi-detail-page-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+#detail-literasi .literasi-detail-page-content h2 {
+    margin: 0 0 22px;
+    color: #193e2b;
+    font-size: clamp(25px, 3.5vw, 36px);
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+#detail-literasi .literasi-detail-main-image {
+    width: 100%;
+    max-height: 470px;
+    margin-bottom: 27px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e8f0eb;
+}
+
+#detail-literasi .literasi-detail-main-image img {
+    display: block;
+    width: 100%;
+    max-height: 470px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+#detail-literasi .literasi-article-body {
+    color: #424e46;
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+#detail-literasi .literasi-article-body p {
+    margin: 0 0 18px;
+}
+
+#detail-literasi .literasi-documentation {
+    margin-top: 38px;
+}
+
+#detail-literasi .literasi-documentation h3 {
+    margin: 0 0 17px;
+    color: #193e2b;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+#detail-literasi .literasi-detail-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+}
+
+#detail-literasi .literasi-detail-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: transform .2s ease;
+}
+
+#detail-literasi .literasi-detail-gallery img:hover {
+    transform: translateY(-2px);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #detail-literasi .literasi-activity-grid {
+        max-width: 680px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #detail-literasi .literasi-list-heading,
+    #detail-literasi .literasi-pagination {
+        max-width: 680px;
+    }
+
+    #detail-literasi .literasi-detail-page {
+        padding-top: 28px;
+    }
+}
+
+/* Handphone */
+@media (max-width: 600px) {
+    #detail-literasi .literasi-intro {
+        margin: 38px auto 32px;
+        padding: 0 18px;
+    }
+
+    #detail-literasi .literasi-intro p {
+        font-size: 13px;
+    }
+
+    #detail-literasi .literasi-list-heading,
+    #detail-literasi .literasi-activity-grid,
+    #detail-literasi .literasi-pagination {
+        width: calc(100% - 36px);
+    }
+
+    #detail-literasi .literasi-list-heading h3 {
+        font-size: 20px;
+    }
+
+    #detail-literasi .literasi-activity-grid {
+        max-width: 390px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 17px;
+    }
+
+    #detail-literasi .literasi-activity-card {
+        max-width: 390px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    #detail-literasi .literasi-activity-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    #detail-literasi .literasi-activity-content {
+        padding: 15px 16px 16px;
+    }
+
+    #detail-literasi .literasi-activity-content h3 {
+        font-size: 15px;
+    }
+
+    #detail-literasi .literasi-pagination {
+        gap: 9px;
+        margin-top: 28px;
+    }
+
+    #detail-literasi .literasi-pagination button {
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-pagination span {
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-detail-page {
+        padding: 22px 18px 42px;
+    }
+
+    #detail-literasi .literasi-detail-page-content h2 {
+        font-size: 25px;
+    }
+
+    #detail-literasi .literasi-article-body {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    #detail-literasi .literasi-detail-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+}
+
+@media (max-width: 360px) {
+    #detail-literasi .literasi-pagination {
+        flex-wrap: wrap;
+    }
+
+    #detail-literasi .literasi-pagination span {
+        order: -1;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* ============================================================
+   KEGIATAN LITERASI - DETAIL ARTIKEL BERGAYA PUBLIKASI
+   Slot foto sengaja kosong dan siap diisi oleh pemilik website.
+   Seluruh selector dibatasi pada #detail-literasi.
+   ============================================================ */
+#detail-literasi .literasi-detail-page {
+    max-width: 100%;
+    padding: 0 0 64px;
+}
+/* Banner detail dibuat sama ukuran dan lebar dengan banner halaman utama. */
+#detail-literasi .literasi-detail-banner {
+    position: relative;
+    isolation: isolate;
+    width: 100vw;
+    max-width: none;
+    min-height: 420px;
+    margin: 0 0 35px calc(50% - 50vw);
+    padding: 90px 24px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #e7efe9;
+}
+#detail-literasi .literasi-detail-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    object-fit: cover;
+}
+#detail-literasi .literasi-detail-page-content {
+    max-width: 820px;
+    padding: 0 22px;
+    margin: 0 auto;
+}
+#detail-literasi .literasi-detail-page-content h2 {
+    margin-bottom: 12px;
+    font-size: clamp(27px, 4vw, 40px);
+    line-height: 1.22;
+    letter-spacing: -.5px;
+}
+#detail-literasi .literasi-detail-meta {
+    min-height: 8px;
+    margin: 0 0 24px;
+    color: #7b877f;
+    font-size: 12px;
+}
+#detail-literasi .literasi-article-body {
+    color: #414b44;
+    font-size: 15px;
+    line-height: 1.95;
+}
+#detail-literasi .literasi-article-body h3 {
+    margin: 30px 0 12px;
+    color: #203d2c;
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 800;
+}
+#detail-literasi .literasi-article-body p {
+    margin: 0 0 18px;
+}
+#detail-literasi .literasi-article-photo-slot {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 26px 0 30px;
+    border-radius: 9px;
+    background: #edf2ee;
+}
+#detail-literasi .literasi-documentation {
+    margin-top: 44px;
+}
+#detail-literasi .literasi-detail-gallery:empty {
+    display: none;
+}
+#detail-literasi .literasi-activity-image {
+    background: #edf2ee;
+}
+@media (max-width: 600px) {
+    #detail-literasi .literasi-detail-page {
+        padding-bottom: 42px;
+    }
+    #detail-literasi .literasi-detail-banner {
+        min-height: 320px;
+        margin-bottom: 24px;
+        padding: 55px 20px;
+    }
+    #detail-literasi .literasi-detail-banner img {
+        min-height: 320px;
+    }
+    #detail-literasi .literasi-detail-page-content {
+        padding: 0 18px;
+    }
+    #detail-literasi .literasi-article-body {
+        font-size: 14px;
+    }
+    #detail-literasi .literasi-article-body h3 {
+        font-size: 19px;
+    }
+}

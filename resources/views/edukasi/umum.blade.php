@@ -4,9 +4,6 @@
 
 
 
-
-
-
 <div class="edu-page">
 
     {{-- =====================================================
@@ -155,223 +152,61 @@
 
 
 
-            {{-- =================================================
-                HEADER
-            ================================================== --}}
-
+            {{-- BANNER KEGIATAN LITERASI DIPERTAHANKAN --}}
             <div class="literasi-section">
 
-                <div class="literasi-header">
+                {{-- BANNER HANYA TAMPIL PADA HALAMAN DAFTAR ARTIKEL --}}
+                <div class="literasi-list-page" id="literasiListPage">
+                    <div class="literasi-header">
+                        <span class="literasi-label">KEGIATAN LITERASI</span>
+                        <h2>Belajar dari Dunia Nyata</h2>
+                        <p>
+                            Kegiatan edukasi yang dilakukan Avengers Team melalui
+                            interaksi langsung dengan sekolah, kampus, dan lingkungan industri.
+                        </p>
+                    </div>
 
-                    <span class="literasi-label">
-                        KEGIATAN LITERASI
-                    </span>
+                    <div class="literasi-list-heading">
+                        <h3>Semua Kegiatan</h3>
+                        <p>Berita, cerita, dan dokumentasi kegiatan literasi.</p>
+                    </div>
 
+                    <div class="literasi-activity-grid" id="literasiActivityGrid"></div>
 
-                    <h2>
-                        Belajar dari Dunia Nyata
-                    </h2>
-
-
-                    <p>
-                        Kegiatan edukasi yang dilakukan Avengers Team melalui
-                        interaksi langsung dengan sekolah, kampus, dan lingkungan industri.
-                    </p>
-
-                </div>
-
-
-                {{-- =================================================
-                    CARD KEGIATAN
-                ================================================== --}}
-
-                <div class="literasi-grid">
-
-
-                    {{-- =================================================
-                        SOSIALISASI SEKOLAH / KAMPUS
-                    ================================================== --}}
-
-                    <article
-                        class="literasi-card"
-                        onclick="bukaLiterasiDetail('sosialisasi')"
-                        role="button"
-                        tabindex="0"
-                        onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaLiterasiDetail('sosialisasi'); }"
-                    >
-                        <div class="literasi-card-image">
-                            <img
-                                src="{{ asset('images/literasi-sekolah.jpg') }}"
-                                alt="Sosialisasi ke Sekolah dan Kampus"
-                                loading="lazy"
-                            >
-                        </div>
-
-                        <div class="literasi-card-content">
-                            <span class="literasi-card-category">
-                                SOSIALISASI
-                            </span>
-
-                            <h3>Sosialisasi ke Sekolah & Kampus</h3>
-
-                            <p>
-                                Kegiatan berbagi wawasan kepada siswa dan mahasiswa
-                                mengenai dunia kerja, pengenalan industri, serta
-                                pengetahuan dasar perdagangan berjangka.
-                            </p>
-                        </div>
-                    </article>
-
-
-                    {{-- =================================================
-                        KUNJUNGAN INDUSTRI
-                    ================================================== --}}
-
-                    <article
-                        class="literasi-card"
-                        onclick="bukaLiterasiDetail('industri')"
-                        role="button"
-                        tabindex="0"
-                        onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaLiterasiDetail('industri'); }"
-                    >
-                        <div class="literasi-card-image">
-                            <img
-                                src="{{ asset('images/kunjungan-industri.jpg') }}"
-                                alt="Kunjungan Industri"
-                                loading="lazy"
-                            >
-                        </div>
-
-                        <div class="literasi-card-content">
-                            <span class="literasi-card-category">
-                                KUNJUNGAN INDUSTRI
-                            </span>
-
-                            <h3>Kunjungan Industri</h3>
-
-                            <p>
-                                Kegiatan kunjungan untuk mengenalkan secara langsung
-                                lingkungan kerja, aktivitas profesional, serta gambaran
-                                dunia industri kepada peserta.
-                            </p>
-                        </div>
-                    </article>
-
-
-                </div>
-
-
-                {{-- =================================================
-                    MODAL DETAIL SOSIALISASI & KUNJUNGAN INDUSTRI
-                ================================================== --}}
-
-                <div
-                    class="literasi-modal"
-                    id="literasiModal"
-                    aria-hidden="true"
-                >
-
-                    <div
-                        class="literasi-modal-overlay"
-                        onclick="tutupLiterasiModal()"
-                    ></div>
-
-                    <div
-                        class="literasi-modal-box"
-                        role="dialog"
-                        aria-modal="true"
-                    >
-
-                        <button
-                            type="button"
-                            class="literasi-modal-close"
-                            onclick="tutupLiterasiModal()"
-                            aria-label="Tutup detail kegiatan"
-                        >
-                            <i class="bi bi-x-lg"></i>
+                    <nav class="literasi-pagination" aria-label="Navigasi halaman artikel">
+                        <button type="button" id="literasiPrevPage" onclick="ubahHalamanLiterasi(-1)" disabled>
+                            <i class="bi bi-chevron-left"></i> Sebelumnya
                         </button>
-
-
-            {{-- LAYOUT DETAIL: FOTO KIRI, INFORMASI KANAN --}}
-            <div class="literasi-detail-layout">
-
-                {{-- KOLOM KIRI: FOTO UTAMA DAN GALERI --}}
-                <div class="literasi-detail-media">
-
-                    <div class="literasi-modal-image-wrap">
-                        <img
-                            id="literasiModalImage"
-                            src="{{ asset('images/literasi-industri-utama.jpg') }}"
-                            alt="Dokumentasi kegiatan literasi"
-                            onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');"
-                        >
-
-                        <div class="literasi-modal-image-fallback">
-                            <i class="bi bi-camera-fill"></i>
-                            <span>Dokumentasi kegiatan</span>
-                        </div>
-                    </div>
-
-
-                    <div class="literasi-detail-gallery" id="literasiDetailGallery">
-
-                    </div>
-
-
-
+                        <span id="literasiPageInfo" aria-live="polite">Halaman 1</span>
+                        <button type="button" id="literasiNextPage" onclick="ubahHalamanLiterasi(1)" disabled>
+                            Selanjutnya <i class="bi bi-chevron-right"></i>
+                        </button>
+                    </nav>
                 </div>
 
-                {{-- KOLOM KANAN: INFORMASI KEGIATAN --}}
-                <div class="literasi-modal-content">
-
-                    <span class="literasi-modal-label" id="literasiModalLabelText">
-                        KUNJUNGAN INDUSTRI
-                    </span>
-
-                    <h3 id="literasiModalTitle">Kunjungan Industri</h3>
-
-
-
-                    {{-- DESKRIPSI KEGIATAN --}}
-                    <h4>Deskripsi Kegiatan</h4>
-                    <p id="literasiModalDescription">
-                        Kegiatan kunjungan industri memberikan kesempatan kepada
-                        peserta untuk mengenal lingkungan kerja, proses produksi,
-                        manajemen, dan aktivitas profesional secara langsung.
-                    </p>
-
-                    {{-- TUJUAN --}}
-                    <h4>Tujuan</h4>
-                    <div id="literasiModalPoints" class="literasi-detail-points">
-                        <ul>
-                            <li>Memberikan gambaran nyata tentang dunia industri.</li>
-                            <li>Menambah wawasan dan pengetahuan peserta.</li>
-                            <li>Meningkatkan motivasi untuk terus belajar.</li>
-                        </ul>
+                {{-- HALAMAN DETAIL KEGIATAN --}}
+                <div class="literasi-detail-page" id="literasiDetailPage" aria-hidden="true">
+                    {{-- Banner detail memiliki slot foto sendiri, terpisah dari banner halaman daftar. --}}
+                    <div class="literasi-detail-banner">
+                        <img id="literasiDetailBannerImage" alt="Banner kegiatan literasi">
                     </div>
 
-                    {{-- HASIL KEGIATAN --}}
-                    <h4>Hasil Kegiatan</h4>
-                    <p id="literasiModalHighlight">
-                        Peserta memperoleh wawasan baru dan pengalaman langsung
-                        yang dapat mendukung proses pembelajaran.
-                    </p>
 
-                    {{-- JUDUL KETERANGAN YANG DIPERTAHANKAN UNTUK KOMPATIBILITAS --}}
-                    <div hidden>
-                        <span id="literasiModalLabel">KEGIATAN LITERASI</span>
-                        <strong id="literasiModalTitleImage">Kegiatan Literasi</strong>
-                        <strong id="literasiModalConceptTitle">Deskripsi Kegiatan</strong>
-                        <p id="literasiModalConcept"></p>
-                        <div class="literasi-modal-meta" id="literasiModalMeta"></div>
-                    </div>
-
+                    <article class="literasi-detail-page-content">
+                        <span class="literasi-detail-page-label" id="literasiDetailLabel">KEGIATAN LITERASI</span>
+                        <h2 id="literasiDetailTitle">Judul Artikel</h2>
+                        <div class="literasi-detail-meta" id="literasiDetailMeta"></div>
+                        <div class="literasi-article-body" id="literasiArticleBody"></div>
+                        <section class="literasi-documentation" id="literasiDocumentation">
+                            <h3>Dokumentasi Kegiatan</h3>
+                            <div class="literasi-detail-gallery" id="literasiDetailGallery"></div>
+                        </section>
+                    </article>
                 </div>
 
             </div>
 
-
-            {{-- POP-UP FOTO GALERI LITERASI --}}
+            {{-- POP-UP FOTO DOKUMENTASI LITERASI --}}
             <div id="literasiFotoPopup"
                 class="literasi-foto-popup"
                 onclick="tutupFotoLiterasi()">
@@ -394,8 +229,10 @@
                     <p id="literasiFotoPopupHint">
                         Klik foto untuk memperbesar
                     </p>
-
                 </div>
+            </div>
+
+            </div>
             </div>
 
     </section>
@@ -1606,6 +1443,9 @@
 
             </div>
 
+        </div>
+    </div>
+</section>
 
 
             {{-- ============================================================
@@ -2161,172 +2001,140 @@ function tutupPengalaman() {
 
 
 /* =========================================================
-   DETAIL KEGIATAN LITERASI
+   ARTIKEL DAN PAGINATION KEGIATAN LITERASI
 ========================================================= */
-
-const dataLiterasi = {
-
-    sosialisasi: {
-        label: 'SOSIALISASI SEKOLAH & KAMPUS',
+const dataLiterasi = [
+    {
+        id: 'sosialisasi',
+        label: 'SOSIALISASI',
         title: 'Sosialisasi ke Sekolah & Kampus',
-        image: '{{ asset('images/literasi-sekolah.jpg') }}',
-        description: 'Kegiatan berbagi wawasan kepada siswa dan mahasiswa melalui interaksi langsung. Materi diarahkan pada pengenalan dunia kerja, lingkungan profesional, industri, serta pengetahuan dasar perdagangan berjangka.',
-        meta: [
-            ['bi-mortarboard-fill', 'Sekolah & Kampus'],
-            ['bi-people-fill', 'Interaksi langsung'],
-            ['bi-book-half', 'Edukasi & Wawasan']
-        ],
-        conceptTitle: 'Belajar melalui interaksi langsung',
-        concept: 'Avengers Team hadir sebagai ruang berbagi pengalaman dan pengetahuan. Peserta tidak hanya menerima materi, tetapi juga dapat mengenal gambaran dunia kerja dan berdiskusi secara langsung.',
-        points: [
-            'Mengenalkan dunia kerja kepada peserta.',
-            'Membuka wawasan tentang lingkungan profesional.',
-            'Mendorong peserta untuk aktif bertanya dan berdiskusi.'
-        ],
-        highlight: 'Membawa edukasi lebih dekat dengan peserta melalui komunikasi dua arah.'
+        excerpt: 'Avengers Team berbagi wawasan kepada siswa dan mahasiswa mengenai dunia kerja, pengenalan industri, serta pengetahuan dasar perdagangan berjangka.',
+        meta: '',
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Kegiatan sosialisasi ke sekolah dan kampus menjadi salah satu bentuk kegiatan literasi yang dilakukan Avengers Team untuk berbagi wawasan dan pengalaman kepada siswa maupun mahasiswa. Melalui kegiatan ini, peserta diajak mengenal lebih dekat dunia kerja dan lingkungan profesional.'
+                ],
+                imageSlot: true
+            },
+            {
+                heading: 'Mengenal Dunia Industri',
+                paragraphs: [
+                    'Dalam kegiatan tersebut, peserta mendapatkan pengenalan mengenai dunia industri serta pengetahuan dasar perdagangan berjangka. Penyampaian materi dilakukan sebagai sarana untuk menambah wawasan dan memberikan gambaran mengenai bidang industri yang diperkenalkan.',
+                    'Kegiatan ini juga menjadi kesempatan bagi peserta untuk berinteraksi secara langsung, menyampaikan pertanyaan, dan berdiskusi mengenai materi yang disampaikan.'
+                ],
+                imageSlot: true
+            }
+        ]
     },
-
-    industri: {
+    {
+        id: 'industri',
         label: 'KUNJUNGAN INDUSTRI',
         title: 'Kunjungan Industri',
-        image: '{{ asset('images/kunjungan-industri.jpg') }}',
-        description: 'Kegiatan kunjungan yang memberikan kesempatan kepada peserta untuk mengenal lingkungan kerja secara lebih dekat, melihat aktivitas profesional, serta mendapatkan gambaran mengenai dunia industri secara langsung.',
-        meta: [
-            ['bi-buildings-fill', 'Lingkungan Industri'],
-            ['bi-briefcase-fill', 'Dunia Profesional'],
-            ['bi-people-fill', 'Pengalaman Langsung']
-        ],
-        conceptTitle: 'Mengenal dunia industri dari dekat',
-        concept: 'Kunjungan industri dikemas sebagai pengalaman belajar di luar ruang kelas. Peserta diajak melihat bagaimana lingkungan profesional berjalan dan memahami aktivitas yang ada di dalamnya.',
-        points: [
-            'Memberikan gambaran nyata tentang lingkungan industri.',
-            'Mengenalkan aktivitas dan budaya kerja profesional.',
-            'Menghubungkan pengetahuan dengan pengalaman langsung.'
-        ],
-        highlight: 'Mengubah pengalaman kunjungan menjadi pembelajaran yang lebih nyata dan mudah dipahami.'
+        excerpt: 'Kegiatan kunjungan untuk mengenalkan lingkungan kerja, aktivitas profesional, dan gambaran dunia industri secara langsung kepada peserta.',
+        meta: '',
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Kunjungan industri merupakan kegiatan yang memberikan kesempatan kepada peserta untuk mengenal lingkungan kerja secara lebih dekat. Melalui kunjungan ini, peserta dapat memperoleh gambaran mengenai suasana dan aktivitas yang berlangsung di lingkungan industri.'
+                ],
+                imageSlot: true
+            },
+            {
+                heading: 'Mengenal Lingkungan Kerja Secara Langsung',
+                paragraphs: [
+                    'Selain memperkenalkan lingkungan kerja, kegiatan ini menjadi sarana untuk melihat keterkaitan antara pengetahuan yang diperoleh dengan penerapannya dalam dunia profesional. Peserta juga dapat mengenal aktivitas kerja serta budaya profesional secara langsung.',
+                    'Dengan adanya kegiatan kunjungan industri, diharapkan peserta memperoleh pengalaman dan wawasan tambahan sebagai bekal untuk mengenal dunia kerja.'
+                ],
+                imageSlot: true
+            }
+        ]
     }
-};
+];
+const jumlahArtikelPerHalaman = 6;
+let halamanLiterasiAktif = 1;
 
-function bukaLiterasiDetail(jenis) {
+function renderArtikelLiterasi() {
+    const grid = document.getElementById('literasiActivityGrid');
+    if (!grid) return;
 
-    const data = dataLiterasi[jenis];
-    const modal = document.getElementById('literasiModal');
+    const totalHalaman = Math.max(1, Math.ceil(dataLiterasi.length / jumlahArtikelPerHalaman));
+    halamanLiterasiAktif = Math.min(Math.max(1, halamanLiterasiAktif), totalHalaman);
+    const awal = (halamanLiterasiAktif - 1) * jumlahArtikelPerHalaman;
+    const artikelHalaman = dataLiterasi.slice(awal, awal + jumlahArtikelPerHalaman);
 
-    if (!data || !modal) {
-        return;
-    }
-
-    const image = document.getElementById('literasiModalImage');
-    const label = document.getElementById('literasiModalLabel');
-    const imageTitle = document.getElementById('literasiModalTitleImage');
-    const labelText = document.getElementById('literasiModalLabelText');
-    const title = document.getElementById('literasiModalTitle');
-    const description = document.getElementById('literasiModalDescription');
-    const meta = document.getElementById('literasiModalMeta');
-    const conceptTitle = document.getElementById('literasiModalConceptTitle');
-    const concept = document.getElementById('literasiModalConcept');
-    const points = document.getElementById('literasiModalPoints');
-    const highlight = document.getElementById('literasiModalHighlight');
-    const imageWrap = document.querySelector('.literasi-modal-image-wrap');
-
-    if (imageWrap) {
-        imageWrap.classList.remove('image-fallback');
-    }
-
-    if (image) {
-        image.style.display = 'block';
-        image.src = data.image;
-        image.alt = data.title;
-    }
-
-
-    const gallery = document.getElementById('literasiDetailGallery');
-
-    if (gallery) {
-        gallery.innerHTML = '';
-
-        const namaFoto = jenis === 'sosialisasi'
-            ? 'literasi-sekolah'
-            : 'literasi-industri';
-
-        const folderFoto = "{{ asset('images') }}/";
-
-        for (let i = 1; i <= 6; i++) {
-            const foto = document.createElement('img');
-
-            foto.src = `${folderFoto}${namaFoto}-${i}.jpg`;
-            foto.alt = `Dokumentasi ${data.title} ${i}`;
-            foto.onerror = function () {
-                this.style.display = 'none';
-            };
-            foto.onclick = function () {
-                bukaFotoLiterasi(this);
-            };
-            gallery.appendChild(foto);
-        }
-    }
-
-
-    if (label) label.textContent = data.label;
-    if (imageTitle) imageTitle.textContent = data.title;
-    if (labelText) labelText.textContent = data.label;
-    if (title) title.textContent = data.title;
-    if (description) description.textContent = data.description;
-    if (conceptTitle) conceptTitle.textContent = data.conceptTitle;
-    if (concept) concept.textContent = data.concept;
-    if (highlight) highlight.textContent = data.highlight;
-
-    if (meta) {
-        meta.innerHTML = data.meta.map(function(item) {
-            return `
-                <span>
-                    <i class="bi ${item[0]}"></i>
-                    ${item[1]}
-                </span>
-            `;
-        }).join('');
-    }
-
-    if (points) {
-        points.innerHTML = data.points.map(function(item) {
-            return `
-                <div>
-                    <i class="bi bi-check2"></i>
-                    <span>${item}</span>
+    grid.innerHTML = artikelHalaman.map(function(data) {
+        return `
+            <article class="literasi-activity-card" role="button" tabindex="0"
+                onclick="bukaLiterasiDetail('${data.id}')"
+                onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); bukaLiterasiDetail('${data.id}'); }">
+                <div class="literasi-activity-image" aria-label="Slot foto kegiatan"></div>
+                <div class="literasi-activity-content">
+                    <span class="literasi-activity-date">${data.label}</span>
+                    <h3>${data.title}</h3>
+                    <p>${data.excerpt}</p>
+                    <span class="literasi-activity-link">Baca Artikel <i class="bi bi-arrow-right"></i></span>
                 </div>
-            `;
+            </article>`;
+    }).join('');
+
+    const prev = document.getElementById('literasiPrevPage');
+    const next = document.getElementById('literasiNextPage');
+    const info = document.getElementById('literasiPageInfo');
+    if (prev) prev.disabled = halamanLiterasiAktif === 1;
+    if (next) next.disabled = halamanLiterasiAktif === totalHalaman;
+    if (info) info.textContent = `Halaman ${halamanLiterasiAktif} dari ${totalHalaman}`;
+}
+
+function ubahHalamanLiterasi(arah) {
+    const totalHalaman = Math.max(1, Math.ceil(dataLiterasi.length / jumlahArtikelPerHalaman));
+    const halamanBaru = halamanLiterasiAktif + arah;
+    if (halamanBaru < 1 || halamanBaru > totalHalaman) return;
+    halamanLiterasiAktif = halamanBaru;
+    renderArtikelLiterasi();
+    document.getElementById('literasiListPage')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function bukaLiterasiDetail(id) {
+    const data = dataLiterasi.find(function(item) { return item.id === id; });
+    const listPage = document.getElementById('literasiListPage');
+    const detailPage = document.getElementById('literasiDetailPage');
+    if (!data || !listPage || !detailPage) return;
+
+    document.getElementById('literasiDetailLabel').textContent = data.label;
+    document.getElementById('literasiDetailTitle').textContent = data.title;
+    document.getElementById('literasiDetailMeta').textContent = data.meta || '';
+
+    // Slot banner dan foto artikel sengaja dikosongkan agar foto dapat diisi sendiri.
+    const bannerImage = document.getElementById('literasiDetailBannerImage');
+    if (bannerImage) bannerImage.removeAttribute('src');
+
+    const articleBody = document.getElementById('literasiArticleBody');
+    articleBody.innerHTML = data.sections.map(function(section) {
+        const heading = section.heading ? `<h3>${section.heading}</h3>` : '';
+        const paragraphs = section.paragraphs.map(function(paragraph) {
+            return `<p>${paragraph}</p>`;
         }).join('');
-    }
+        const photoSlot = section.imageSlot
+            ? '<div class="literasi-article-photo-slot" aria-label="Slot foto artikel"></div>'
+            : '';
+        return `${heading}${paragraphs}${photoSlot}`;
+    }).join('');
 
-    modal.classList.add('active');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('literasi-modal-open');
-}
+    // Area dokumentasi dibiarkan kosong sampai foto dokumentasi ditambahkan.
+    const gallery = document.getElementById('literasiDetailGallery');
+    gallery.innerHTML = '';
 
-function tutupLiterasiModal() {
-
-    const modal = document.getElementById('literasiModal');
-
-    if (!modal) {
-        return;
-    }
-
-    modal.classList.remove('active');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('literasi-modal-open');
+    listPage.style.display = 'none';
+    detailPage.classList.add('active');
+    detailPage.setAttribute('aria-hidden', 'false');
+    document.getElementById('detail-literasi').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 
-
-function gantiFotoLiterasi(foto) {
-    const fotoUtama = document.getElementById('literasiModalImage');
-
-    if (!fotoUtama || !foto) return;
-
-    fotoUtama.src = foto.src;
-    fotoUtama.alt = foto.alt;
-}
-
+renderArtikelLiterasi();
 
 /* =========================================================
    POPUP FOTO DOKUMENTASI LITERASI
@@ -2388,7 +2196,6 @@ document.addEventListener(
         tutupFormPengalaman();
 
         tutupPengalaman();
-        tutupLiterasiModal();
         tutupFotoLiterasi();
     }
 );
