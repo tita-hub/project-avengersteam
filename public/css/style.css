@@ -410,6 +410,7 @@
     margin: 0;
     font-family: 'arial', sans-serif;
     color: #6b7280;
+    font-size: 17px;
 }
 
 
@@ -433,7 +434,7 @@
     margin-bottom: 18px;
     color: #4b5563;
     font-family: 'arial', sans-serif;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.8;
     text-align: justify;
 }
@@ -449,7 +450,7 @@
 .legalitas-list {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 5px;
     width: 100%;
     box-sizing: border-box;
     margin: 0 auto ;
@@ -460,8 +461,8 @@
 .legalitas-item {
     display: flex;
     gap: 15px;
-    align-items: flex-start;
-    padding: 20px;
+    align-items: center;
+    padding: 15px;
     background: #ffffff;
     border: 1px solid #e5e7eb;
     border-radius: 14px;
@@ -488,7 +489,7 @@
     background: #f0fdf4;
     color: #16a34a;
     font-family: 'arial', sans-serif;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
 }
 
@@ -499,7 +500,7 @@
     margin: 0;
     color: #4b5563;
     font-family: 'arial', sans-serif;
-    font-size: 13px;
+    font-size: 17px;
     line-height: 1.6;
     text-align: justify;
 }
@@ -660,7 +661,7 @@
     display: grid;
     grid-template-columns: 1fr 3fr;
     width: 100%;
-    max-width: 1100px;
+    max-width: 1250px;
     min-height: 330px;
     margin: 0 auto;
     overflow: hidden;
@@ -763,8 +764,8 @@
     margin: 0;
     color: #4b5563;
     font-family: 'arial', sans-serif;
-    font-size: 13px;
-    line-height: 1.8;
+    font-size: 17px;
+    line-height: 1.5;
     text-align: justify;
 }
 
@@ -812,7 +813,7 @@
     display: flex;
     align-items: center;
     width: 100%;
-    max-width: 950px;
+    max-width: 100%;
     min-height: 200px;
     box-sizing: border-box;
     margin: 0 auto;
@@ -1367,562 +1368,6 @@ body.modal-open {
 .copy-email-btn:active {
     transform: scale(0.92);
 }
-
-/* ============================================================   RESPONSIVE — AVENGERS TEAM   ============================================================ */
-
-@media (max-width: 900px) {
-
-    .legalitas-list {
-        grid-template-columns: 1fr;
-    }
-
-
-    /* HISTORY */
-
-    .avengers-team-page .history-box {
-        width: calc(100% - 30px);
-        grid-template-columns: 2fr 3fr;
-        min-height: 300px;
-    }
-
-    .avengers-team-page .history-photo {
-        min-height: 300px;
-    }
-
-    .avengers-team-page .history-content {
-        padding: 30px;
-    }
-
-    .avengers-team-page .history-content h3 {
-        font-size: 22px;
-    }
-
-    .avengers-team-page .history-content p {
-        font-size: 12.5px;
-        line-height: 1.7;
-    }
-
-
-
-
-    .avengers-team-page .video-box,
-    .avengers-team-page .member-list {
-        width: calc(100% - 30px);
-    }
-
-
-    /* MODAL */
-
-    .member-modal-content {
-        max-width: 700px;
-        grid-template-columns: 230px 1fr;
-    }
-
-    .member-modal .modal-info {
-        padding: 35px;
-    }
-
-
-    /* WAKIL PIALANG */
-
-    .wakil-pialang-card {
-        flex: 1 1 300px;
-    }
-}
-
-
-/* ============================================================   MOBILE   ============================================================ */
-
-@media (max-width: 600px) {
-
-    /* --------------------------------------------------------       PROFIL       -------------------------------------------------------- */
-
-    .profile-content {
-        padding: 22px;
-    }
-
-    .section-title h2 {
-        font-size: 23px;
-    }
-
-    .section-title p {
-        font-size: 13px;
-    }
-
-
-    /* --------------------------------------------------------       SERTIFIKAT       -------------------------------------------------------- */
-
-    .certificate-card {
-        flex-basis: 220px;
-    }
-
-    .certificate-image {
-        height: 235px;
-    }
-
-
-    /* --------------------------------------------------------       AVENGERS TITLE       -------------------------------------------------------- */
-
-    .avengers-team-page .team-section-title {
-        width: calc(100% - 20px);
-        margin-bottom: 16px;
-    }
-
-    .avengers-team-page .team-section-title h2 {
-        font-size: 20px;
-    }
-
-
-    /* --------------------------------------------------------      THE BEGINNING       -------------------------------------------------------- */
-
-    .avengers-team-page .history-box {
-        display: flex;
-        flex-direction: column;
-        width: calc(100% - 20px);
-        min-height: 0;
-        border-radius: 18px;
-        overflow: hidden;
-    }
-
-    .avengers-team-page .history-photo {
-        width: 100%;
-        height: 220px;
-        min-height: 220px;
-        flex-shrink: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        overflow: hidden;
-    }
-
-    .avengers-team-page .history-photo img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        object-position: center;
-    }
-
-    .avengers-team-page .history-content {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 25px 22px;
-        background: #ffffff;
-    }
-
-    .avengers-team-page .history-content::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 22px;
-        right: 22px;
-        bottom: auto;
-        width: auto;
-        height: 3px;
-        border-radius: 10px;
-        background: #c62828;
-    }
-
-
-    .avengers-team-page .history-icon {
-        width: 44px;
-        height: 44px;
-        margin-bottom: 11px;
-        border-radius: 11px;
-        font-size: 18px;
-    }
-
-    .avengers-team-page .history-label {
-        font-size: 10px;
-    }
-
-    .avengers-team-page .history-content h3 {
-        font-size: 20px;
-        line-height: 1.4;
-    }
-
-    .avengers-team-page .history-divider {
-        width: 42px;
-        height: 2px;
-        margin: 13px 0;
-    }
-
-    .avengers-team-page .history-content p {
-        font-size: 12px;
-        line-height: 1.7;
-        text-align: justify;
-    }
-
-
-    /* --------------------------------------------------------       VIDEO       -------------------------------------------------------- */
-
-    .avengers-team-page .video-box {
-        width: calc(100% - 20px);
-        border-radius: 18px;
-    }
-
-
-    /* --------------------------------------------------------       MEMBER       -------------------------------------------------------- */
-
-    .avengers-team-page .member-list {
-        width: calc(100% - 20px);
-    }
-
-    .avengers-team-page .member-item {
-        min-height: 125px;
-        padding: 12px;
-    }
-
-    .avengers-team-page .member-photo {
-        width: 90px;
-        height: 90px;
-        border-radius: 12px;
-    }
-
-    .avengers-team-page .member-info {
-        padding: 0 12px;
-    }
-
-    .avengers-team-page .member-info h3 {
-        font-size: 17px;
-    }
-
-    .avengers-team-page .member-position {
-        font-size: 10px;
-    }
-
-    .avengers-team-page .member-info p {
-        padding-bottom: 20px;
-        font-size: 11px;
-        line-height: 1.5;
-    }
-
-    .avengers-team-page .member-detail-btn {
-        right: 13px;
-        bottom: 11px;
-        font-size: 9px;
-    }
-
-
-    /* --------------------------------------------------------      MODAL       -------------------------------------------------------- */
-
-    .member-modal {
-        padding: 15px;
-    }
-
-    .member-modal-content {
-        display: flex;
-        flex-direction: column;
-        max-height: 90vh;
-        border-radius: 18px;
-    }
-
-    .member-modal .modal-photo {
-        width: 100%;
-        height: 230px;
-        min-height: 230px;
-        flex-shrink: 0;
-    }
-
-    .member-modal .modal-info {
-        padding: 25px 22px 30px;
-    }
-
-    .member-modal .modal-info h2 {
-        font-size: 22px;
-    }
-
-    .member-modal .modal-description {
-        font-size: 12px;
-        line-height: 1.7;
-    }
-
-
-    /* --------------------------------------------------------       WAKIL PIALANG       -------------------------------------------------------- */
-
-    .wakil-pialang-container {
-        gap: 20px;
-    }
-
-    .wakil-pialang-card {
-        flex: 1 1 100%;
-        max-width: 100%;
-        min-width: 0;
-    }
-}
-
-
-/* ============================================================
-   ✨ ENHANCEMENT — TENTANG KAMI   Membuat tampilan lebih hidup tanpa menambah library   ============================================================ */
-
-
-.section-title {
-    position: relative;
-    padding-bottom: 12px;
-}
-
-.section-title::after {
-    content: "";
-    display: block;
-    width: 45px;
-    height: 3px;
-    margin: 12px auto 0;
-    border-radius: 10px;
-    background: #c62828;
-}
-
-
-
-.profile-content {
-    position: relative;
-    overflow: hidden;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
-}
-
-
-
-.profile-content::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 70px;
-    height: 4px;
-    border-radius: 0 0 8px 0;
-    background: #c62828;
-}
-
-.profile-content:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.07);
-}
-
-
-
-.legalitas-item {
-    position: relative;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-}
-
-
-
-
-.legalitas-item::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 3px;
-    height: 0;
-    background: #c62828;
-    border-radius: 0 5px 5px 0;
-    transition: height 0.3s ease;
-}
-
-.legalitas-item:hover::before {
-    height: 100%;
-}
-
-.legalitas-item:hover {
-    transform: translateY(-3px);
-    border-color: #e5e7eb;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
-}
-
-
-
-.legalitas-item span {
-    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
-}
-
-.legalitas-item:hover span {
-    background: #c62828;
-    color: #ffffff;
-    transform: scale(1.05);
-}
-
-
-.certificate-scroll {
-    scroll-padding-left: 5px;
-}
-
-
-
-.certificate-card {
-    position: relative;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-
-
-.certificate-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 20px;
-    right: 20px;
-    height: 3px;
-    border-radius: 0 0 8px 8px;
-    background: #c62828;
-    transform: scaleX(0);
-    transition: transform 0.3s ease;
-}
-
-.certificate-card:hover::before {
-    transform: scaleX(1);
-}
-
-
-
-.avengers-team-page .history-box {
-    position: relative;
-}
-
-
-
-.avengers-team-page .history-content {
-    position: relative;
-}
-
-
-
-.avengers-team-page .history-content::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 35px;
-    bottom: 35px;
-    width: 3px;
-    border-radius: 10px;
-    background: #c62828;
-}
-
-
-
-.avengers-team-page .video-box {
-    position: relative;
-    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
-}
-
-.avengers-team-page .video-box:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
-}
-
-
-
-.avengers-team-page .member-item {
-    position: relative;
-    border: 1px solid transparent;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-}
-
-
-
-
-.avengers-team-page .member-item::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 18px;
-    bottom: 18px;
-    width: 3px;
-    border-radius: 0 6px 6px 0;
-    background: #c62828;
-    transform: scaleY(0.35);
-    transform-origin: center;
-    transition: transform 0.3s ease;
-}
-
-.avengers-team-page .member-item:hover::before {
-    transform: scaleY(1);
-}
-
-.avengers-team-page .member-item:hover {
-    transform: translateY(-3px);
-    border-color: #f0d6d6;
-    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.10);
-}
-
-
-
-
-.avengers-team-page .member-photo {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.avengers-team-page .member-item:hover .member-photo {
-    transform: scale(1.02);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
-}
-
-
-
-.wakil-pialang-card {
-    border-color: #e5e7eb;
-}
-
-
-
-.wakil-pialang-info {
-    position: relative;
-}
-
-.wakil-pialang-info h3::after {
-    content: "";
-    display: block;
-    width: 30px;
-    height: 2px;
-    margin: 8px auto 0;
-    border-radius: 10px;
-    background: #c62828;
-    transition: width 0.3s ease;
-}
-
-.wakil-pialang-card:hover .wakil-pialang-info h3::after {
-    width: 50px;
-}
-
-
-
-.email-action {
-    border-radius: 8px;
-}
-
-.email-link {
-    transition: color 0.2s ease, transform 0.2s ease;
-}
-
-.email-link:hover {
-    transform: translateX(2px);
-}
-
-
-@media (prefers-reduced-motion: reduce) {
-
-    .profile-content,
-    .legalitas-item,
-    .certificate-card,
-    .video-box,
-    .member-item,
-    .member-photo,
-    .wakil-pialang-card,
-    .email-link {
-        transition: none !important;
-        animation: none !important;
-        transform: none !important;
-    }
-}
-
 
 
 /* ============================================================   END — TENTANG KAMI   ============================================================ */
