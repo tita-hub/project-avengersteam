@@ -7,21 +7,18 @@
 
 <style>
     .economic-calendar-page {
-        width: 100%;
-        padding: 42px 24px 60px;
-        box-sizing: border-box;
-        font-family: Arial, sans-serif;
+        padding: 35px 20px 60px;
         color: #172b4d;
+        font-family: Arial, sans-serif;
     }
 
     .economic-calendar-card {
-        width: 100%;
-        max-width: 1450px;
-        margin: 0 auto;
+        max-width: 1500px;
+        margin: auto;
         overflow: hidden;
         background: #fff;
-        border-radius: 22px;
-        box-shadow: 0 12px 35px rgba(0, 0, 0, .13);
+        border-radius: 18px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.10);
     }
 
     .economic-calendar-header {
@@ -33,20 +30,19 @@
 
     .economic-calendar-header h1 {
         margin: 0;
-        color: #080808;
-        font-size: 34px;
+        color: #111827;
+        font-size: 32px;
         font-weight: 800;
     }
 
     .economic-calendar-header p {
-        margin: 12px 0 0;
+        margin: 10px 0 0;
         color: #64748b;
         font-size: 14px;
-        line-height: 1.7;
     }
 
     .economic-calendar-content {
-        padding: 28px;
+        padding: 25px;
         background: #f8fafc;
     }
 
@@ -54,48 +50,107 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        gap: 16px;
+        gap: 15px;
         flex-wrap: wrap;
-        margin-bottom: 22px;
+        margin-bottom: 20px;
     }
 
-    .economic-calendar-description h2 {
+    .economic-calendar-toolbar h2 {
         margin: 0;
-        color: #1f2937;
-        font-size: 18px;
-        font-weight: 700;
+        font-size: 19px;
     }
 
-    .economic-calendar-description p {
+    .economic-calendar-toolbar p {
         margin: 7px 0 0;
         color: #64748b;
         font-size: 13px;
-        line-height: 1.6;
+    }
+
+    .economic-calendar-download,
+    .economic-calendar-reset {
+        padding: 11px 16px;
+        border: 0;
+        border-radius: 7px;
+        font-weight: 700;
+        cursor: pointer;
     }
 
     .economic-calendar-download {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 9px;
-        padding: 12px 18px;
-        background: #00a443;
+        background: #008f44;
         color: #fff;
-        border: none;
-        border-radius: 8px;
-        font-size: 14px;
-        font-weight: 700;
-        cursor: pointer;
-        transition: background .2s ease;
     }
 
     .economic-calendar-download:hover {
-        background: #008b38;
+        background: #007638;
     }
 
-    .economic-calendar-download:focus-visible {
-        outline: 3px solid #ffb900;
-        outline-offset: 3px;
+    .economic-calendar-filters {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(150px, 1fr));
+        gap: 14px;
+        padding: 18px;
+        margin-bottom: 16px;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+    }
+
+    .economic-calendar-filter-group {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .economic-calendar-filter-group label {
+        color: #475569;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .economic-calendar-filter-group input,
+    .economic-calendar-filter-group select {
+        width: 100%;
+        min-height: 39px;
+        box-sizing: border-box;
+        padding: 9px 10px;
+        border: 1px solid #cbd5e1;
+        border-radius: 7px;
+        background: #fff;
+        color: #172b4d;
+        font-size: 13px;
+    }
+
+    .economic-calendar-filter-group input:focus,
+    .economic-calendar-filter-group select:focus {
+        outline: 2px solid #008f44;
+        outline-offset: 1px;
+    }
+
+    .economic-calendar-filter-actions {
+        display: flex;
+        align-items: end;
+        gap: 8px;
+    }
+
+    .economic-calendar-reset {
+        width: 100%;
+        min-height: 39px;
+        background: #e2e8f0;
+        color: #334155;
+    }
+
+    .economic-calendar-reset:hover {
+        background: #cbd5e1;
+    }
+
+    .economic-calendar-result-info {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0 0 12px;
+        color: #64748b;
+        font-size: 12px;
     }
 
     .economic-calendar-table-wrap {
@@ -103,15 +158,13 @@
         overflow-x: auto;
         background: #fff;
         border: 1px solid #e2e8f0;
-        border-radius: 12px;
-        -webkit-overflow-scrolling: touch;
+        border-radius: 10px;
     }
 
     .economic-calendar-table {
         width: 100%;
-        min-width: 850px;
+        min-width: 1000px;
         border-collapse: collapse;
-        background: #fff;
         font-size: 13px;
     }
 
@@ -121,15 +174,14 @@
     }
 
     .economic-calendar-table th {
-        padding: 16px 14px;
+        padding: 14px 12px;
         text-align: left;
-        font-size: 12px;
-        font-weight: 700;
         white-space: nowrap;
+        font-size: 12px;
     }
 
     .economic-calendar-table td {
-        padding: 15px 14px;
+        padding: 13px 12px;
         border-bottom: 1px solid #e9eef5;
         color: #334155;
         vertical-align: middle;
@@ -140,51 +192,65 @@
     }
 
     .economic-calendar-table tbody tr:last-child td {
-        border-bottom: none;
+        border-bottom: 0;
     }
 
-    .economic-calendar-time {
+    .calendar-date,
+    .calendar-time,
+    .calendar-currency {
         white-space: nowrap;
         font-weight: 700;
-        color: #172b4d !important;
     }
 
-    .economic-calendar-currency {
-        font-weight: 800;
-        color: #172b4d !important;
-    }
-
-    .economic-calendar-impact {
+    .calendar-impact {
         display: inline-flex;
         align-items: center;
         gap: 6px;
         white-space: nowrap;
+        font-weight: 700;
     }
 
-    .economic-calendar-impact-dot {
+    .calendar-impact-dot {
         width: 8px;
         height: 8px;
-        display: inline-block;
         border-radius: 50%;
     }
 
-    .impact-high {
-        background: #ef4444;
+    .impact-high { background: #ef4444; }
+    .impact-medium { background: #f59e0b; }
+    .impact-low { background: #22c55e; }
+
+    .calendar-category {
+        display: inline-block;
+        padding: 5px 8px;
+        border-radius: 5px;
+        background: #ecfdf5;
+        color: #047857;
+        font-size: 11px;
+        font-weight: 700;
     }
 
-    .impact-medium {
-        background: #f59e0b;
+    .calendar-detail-button {
+        padding: 7px 10px;
+        border: 1px solid #008f44;
+        border-radius: 6px;
+        background: #fff;
+        color: #008f44;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        white-space: nowrap;
     }
 
-    .impact-low {
-        background: #22c55e;
+    .calendar-detail-button:hover {
+        background: #008f44;
+        color: #fff;
     }
 
     .economic-calendar-status {
-        padding: 28px 16px;
+        padding: 30px 15px;
         text-align: center;
         color: #64748b;
-        font-size: 13px;
         line-height: 1.7;
     }
 
@@ -192,91 +258,171 @@
         color: #b91c1c;
     }
 
-    .economic-calendar-date {
-        display: flex;
+    /* Modal detail */
+    .calendar-modal {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
         align-items: center;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-bottom: 16px;
+        justify-content: center;
+        padding: 18px;
+        background: rgba(15,23,42,.65);
     }
 
-    .economic-calendar-date label {
-        font-size: 13px;
-        color: #475569;
+    .calendar-modal.show {
+        display: flex;
+    }
+
+    .calendar-modal-content {
+        width: 100%;
+        max-width: 800px;
+        max-height: 90vh;
+        overflow-y: auto;
+        padding: 25px;
+        border-radius: 14px;
+        background: #fff;
+        box-shadow: 0 15px 50px rgba(0,0,0,.25);
+    }
+
+    .calendar-modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .calendar-modal-header h2 {
+        margin: 0;
+        color: #172b4d;
+        font-size: 21px;
+    }
+
+    .calendar-modal-close {
+        border: 0;
+        background: transparent;
+        color: #64748b;
+        font-size: 27px;
+        cursor: pointer;
+        line-height: 1;
+    }
+
+    .calendar-detail-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
+    }
+
+    .calendar-detail-meta span {
+        padding: 7px 10px;
+        border-radius: 6px;
+        background: #f1f5f9;
+        color: #334155;
+        font-size: 12px;
         font-weight: 700;
     }
 
-    .economic-calendar-date input {
-        padding: 9px 11px;
-        border: 1px solid #cbd5e1;
-        border-radius: 7px;
-        background: #fff;
-        color: #172b4d;
-        font: inherit;
+    .calendar-detail-values {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin: 18px 0;
     }
 
-    @media (max-width: 992px) {
-        .economic-calendar-page {
-            padding: 30px 16px 45px;
-        }
+    .calendar-detail-value {
+        padding: 14px;
+        border: 1px solid #e2e8f0;
+        border-radius: 9px;
+        background: #f8fafc;
+    }
 
-        .economic-calendar-card {
-            border-width: 6px;
-            border-radius: 17px;
-        }
+    .calendar-detail-value small {
+        display: block;
+        margin-bottom: 7px;
+        color: #64748b;
+    }
 
-        .economic-calendar-content {
-            padding: 20px;
-        }
+    .calendar-detail-value strong {
+        font-size: 18px;
+        color: #172b4d;
+    }
 
-        .economic-calendar-header h1 {
-            font-size: 29px;
+    .calendar-detail-section {
+        margin-top: 22px;
+    }
+
+    .calendar-detail-section h3 {
+        margin: 0 0 10px;
+        color: #172b4d;
+        font-size: 15px;
+    }
+
+    .calendar-detail-section p {
+        margin: 6px 0;
+        color: #475569;
+        font-size: 13px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .calendar-history-wrap {
+        overflow-x: auto;
+    }
+
+    .calendar-history-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+    }
+
+    .calendar-history-table th {
+        padding: 10px;
+        background: #008f44;
+        color: #fff;
+        text-align: left;
+    }
+
+    .calendar-history-table td {
+        padding: 10px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    @media (max-width: 900px) {
+        .economic-calendar-filters {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
         }
     }
 
     @media (max-width: 576px) {
         .economic-calendar-page {
-            padding: 20px 10px 35px;
+            padding: 18px 9px 35px;
         }
 
-        .economic-calendar-card {
-            border-width: 4px;
-            border-radius: 13px;
-        }
-
-        .economic-calendar-header {
-            padding: 26px 14px;
+        .economic-calendar-content {
+            padding: 13px;
         }
 
         .economic-calendar-header h1 {
             font-size: 25px;
         }
 
-        .economic-calendar-header p {
-            font-size: 12px;
-        }
-
-        .economic-calendar-content {
-            padding: 14px;
-        }
-
-        .economic-calendar-toolbar {
-            align-items: flex-start;
-            flex-direction: column;
+        .economic-calendar-filters {
+            grid-template-columns: 1fr;
         }
 
         .economic-calendar-download {
             width: 100%;
         }
 
-        .economic-calendar-date {
-            align-items: flex-start;
-            flex-direction: column;
+        .calendar-detail-values {
+            grid-template-columns: 1fr;
         }
 
-        .economic-calendar-date input {
-            width: 100%;
-            box-sizing: border-box;
+        .calendar-modal-content {
+            padding: 17px;
         }
     }
 
@@ -295,8 +441,10 @@
             visibility: visible !important;
         }
 
+        .economic-calendar-filters,
         .economic-calendar-download,
-        .economic-calendar-date {
+        .calendar-detail-button,
+        .calendar-modal {
             display: none !important;
         }
 
@@ -309,28 +457,12 @@
         }
 
         .economic-calendar-card {
-            max-width: none;
-            border: 0;
-            border-radius: 0;
             box-shadow: none;
-        }
-
-        .economic-calendar-header {
-            padding: 12px;
-        }
-
-        .economic-calendar-header h1 {
-            font-size: 24px;
         }
 
         .economic-calendar-content {
             padding: 10px;
             background: #fff;
-        }
-
-        .economic-calendar-table-wrap {
-            overflow: visible;
-            border: none;
         }
 
         .economic-calendar-table {
@@ -340,9 +472,68 @@
 
         .economic-calendar-table th,
         .economic-calendar-table td {
-            padding: 7px 5px;
+            padding: 6px;
         }
     }
+
+    .economic-calendar-quick-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.economic-calendar-quick-filter button {
+    padding: 9px 16px;
+    border: 1px solid #008f44;
+    border-radius: 7px;
+    background: #fff;
+    color: #008f44;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.economic-calendar-quick-filter button:hover {
+    background: #008f44;
+    color: #fff;
+}
+
+.economic-calendar-quick-filter button.active {
+    background: #008f44;
+    color: #fff;
+}
+
+@media (max-width: 576px) {
+    .economic-calendar-quick-filter button {
+        flex: 1 1 calc(50% - 8px);
+    }
+}
+
+@media print {
+    .economic-calendar-quick-filter {
+        display: none !important;
+    }
+}
+
+.economic-calendar-impact-stars {
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 900;
+}
+
+.economic-calendar-impact.impact-high {
+    color: #ef4444;
+}
+
+.economic-calendar-impact.impact-medium {
+    color: #f59e0b;
+}
+
+.economic-calendar-impact.impact-low {
+    color: #22c55e;
+}
 </style>
 
 <div class="economic-calendar-page">
@@ -351,73 +542,140 @@
         <header class="economic-calendar-header">
             <h1>Kalender Ekonomi</h1>
             <p>
-                Pantau jadwal rilis data ekonomi global,
-                tingkat kepentingan, hasil aktual, dan perkiraan pasar.
+                Pantau jadwal rilis data ekonomi global, tingkat kepentingan,
+                hasil aktual, dan perkiraan pasar.
             </p>
         </header>
 
         <div class="economic-calendar-content">
 
             <div class="economic-calendar-toolbar">
-                <div class="economic-calendar-description">
+                <div>
                     <h2>Jadwal Rilis Data Ekonomi</h2>
-                    <p>
-                        Informasi jadwal dan indikator ekonomi pasar global.
-                    </p>
+                    <p>Informasi jadwal dan indikator ekonomi pasar global.</p>
                 </div>
 
-                <button
-                    type="button"
+                <button type="button"
                     class="economic-calendar-download"
                     onclick="downloadEconomicCalendarPDF()">
-
-                    <svg
-                        width="18"
-                        height="18"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                        <path d="m7 10 5 5 5-5"/>
-                        <path d="M12 15V3"/>
-                    </svg>
-
                     Download PDF
                 </button>
             </div>
 
-            <div class="economic-calendar-date">
-                <label for="economicCalendarDate">
-                    Tanggal kalender
-                </label>
+            <div class="economic-calendar-filters">
 
-                <input
-                    type="date"
-                    id="economicCalendarDate"
-                    onchange="loadEconomicCalendar()">
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarDate">Tanggal tertentu</label>
+                    <input type="date" id="calendarDate">
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarStartDate">Dari tanggal</label>
+                    <input type="date" id="calendarStartDate">
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarEndDate">Sampai tanggal</label>
+                    <input type="date" id="calendarEndDate">
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarCountry">Negara</label>
+                    <select id="calendarCountry">
+                        <option value="">Semua Negara</option>
+                    </select>
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarCurrency">Mata uang</label>
+                    <select id="calendarCurrency">
+                        <option value="">Semua Mata Uang</option>
+                    </select>
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarImpact">Tingkat dampak</label>
+                    <select id="calendarImpact">
+                        <option value="">Semua Dampak</option>
+                        <option value="3">Tinggi</option>
+                        <option value="2">Sedang</option>
+                        <option value="1">Rendah</option>
+                    </select>
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarCategory">Kategori ekonomi</label>
+                    <select id="calendarCategory">
+                        <option value="">Semua Kategori</option>
+                    </select>
+                </div>
+
+                <div class="economic-calendar-filter-group">
+                    <label for="calendarSearch">Cari peristiwa</label>
+                    <input type="search" id="calendarSearch"
+                        placeholder="Contoh: Non-Farm, GDP, CPI">
+                </div>
+
+                <div class="economic-calendar-filter-actions">
+                    <button type="button"
+                        class="economic-calendar-reset"
+                        onclick="resetEconomicCalendarFilters()">
+                        Reset Semua Filter
+                    </button>
+                </div>
+            </div>
+
+            <div class="economic-calendar-quick-filter">
+    <button type="button" onclick="setCalendarQuickFilter('yesterday')">
+        Kemarin
+    </button>
+
+    <button type="button" onclick="setCalendarQuickFilter('today')">
+        Hari Ini
+    </button>
+
+    <button type="button" onclick="setCalendarQuickFilter('tomorrow')">
+        Besok
+    </button>
+
+    <button type="button" onclick="setCalendarQuickFilter('lastWeek')">
+        Minggu Lalu
+    </button>
+
+    <button type="button" onclick="setCalendarQuickFilter('thisWeek')">
+        Minggu Ini
+    </button>
+
+    <button type="button" onclick="setCalendarQuickFilter('nextWeek')">
+        Minggu Depan
+    </button>
+</div>
+
+            <div class="economic-calendar-result-info">
+                <span id="calendarResultInfo">Memuat data kalender ekonomi...</span>
+                <span id="calendarLastUpdated"></span>
             </div>
 
             <div class="economic-calendar-table-wrap">
                 <table class="economic-calendar-table">
                     <thead>
                         <tr>
+                            <th>Tanggal</th>
                             <th>Waktu</th>
                             <th>Mata Uang</th>
                             <th>Dampak</th>
                             <th>Peristiwa Ekonomi</th>
+                            <th>Kategori</th>
                             <th>Aktual</th>
                             <th>Perkiraan</th>
                             <th>Sebelumnya</th>
+                            <th>Detail</th>
                         </tr>
                     </thead>
 
                     <tbody id="economicCalendarBody">
                         <tr>
-                            <td colspan="7">
+                            <td colspan="10">
                                 <div class="economic-calendar-status">
                                     Memuat data kalender ekonomi...
                                 </div>
@@ -431,27 +689,130 @@
     </section>
 </div>
 
-<script>
+<!-- Modal detail peristiwa -->
+<div class="calendar-modal" id="calendarDetailModal"
+    onclick="closeCalendarDetailOutside(event)">
 
+    <div class="calendar-modal-content">
+        <div class="calendar-modal-header">
+            <h2 id="calendarDetailTitle">Detail Peristiwa Ekonomi</h2>
+            <button type="button" class="calendar-modal-close"
+                onclick="closeCalendarDetail()" aria-label="Tutup">
+                &times;
+            </button>
+        </div>
+
+        <div id="calendarDetailContent"></div>
+    </div>
+</div>
+
+<script>
 const economicCalendarEndpoint = '/api/economic-calendar';
 
+let economicCalendarEvents = [];
+let calendarRequestNumber = 0;
+let calendarSearchTimer = null;
+
+
+function formatDateInput(date) {
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+
+    return `${year}-${month}-${day}`;
+}
+
+function getMonday(date) {
+    const monday = new Date(date);
+    const day = monday.getDay();
+
+    const difference = day === 0 ? -6 : 1 - day;
+
+    monday.setDate(monday.getDate() + difference);
+    monday.setHours(0, 0, 0, 0);
+
+    return monday;
+}
+
+function setQuickDate(type) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    const startDate = new Date(today);
+    const endDate = new Date(today);
+
+    switch (type) {
+        case 'yesterday':
+            startDate.setDate(today.getDate() - 1);
+            endDate.setTime(startDate.getTime());
+            break;
+
+        case 'today':
+            break;
+
+        case 'tomorrow':
+            startDate.setDate(today.getDate() + 1);
+            endDate.setTime(startDate.getTime());
+            break;
+
+        case 'lastWeek': {
+            const monday = getMonday(today);
+
+            startDate.setTime(monday.getTime());
+            startDate.setDate(startDate.getDate() - 7);
+
+            endDate.setTime(monday.getTime());
+            endDate.setDate(endDate.getDate() - 1);
+            break;
+        }
+
+        case 'thisWeek':
+            startDate.setTime(getMonday(today).getTime());
+            endDate.setTime(startDate.getTime());
+            endDate.setDate(endDate.getDate() + 6);
+            break;
+
+        case 'nextWeek':
+            startDate.setTime(getMonday(today).getTime());
+            startDate.setDate(startDate.getDate() + 7);
+
+            endDate.setTime(startDate.getTime());
+            endDate.setDate(endDate.getDate() + 6);
+            break;
+    }
+
+    // Simpan tanggal untuk filter rentang
+    window.calendarStartDate = formatDateInput(startDate);
+    window.calendarEndDate = formatDateInput(endDate);
+
+    // Kosongkan filter tanggal tertentu
+    document.getElementById('calendarDate').value = '';
+
+    // Isi tanggal rentang
+    document.getElementById('calendarStartDate').value =
+        window.calendarStartDate;
+
+    document.getElementById('calendarEndDate').value =
+        window.calendarEndDate;
+
+    // Muat ulang data kalender
+    loadEconomicCalendar();
+}
+
+
 function escapeCalendarHTML(value) {
-    return String(value ?? '-').replace(/[&<>"']/g, function (char) {
-        return {
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#039;'
-        }[char];
-    });
+    return String(value ?? '-').replace(/[&<>"']/g, char => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#039;'
+    })[char]);
 }
 
 function getImpactInfo(impact) {
     const value = Number(impact);
 
-    // Pemetaan sementara: sesuaikan setelah arti angka
-    // impact dari NewsMaker terverifikasi.
     if (value === 3) {
         return { label: 'Tinggi', className: 'impact-high' };
     }
@@ -467,58 +828,197 @@ function getImpactInfo(impact) {
     return { label: 'Tidak diketahui', className: 'impact-low' };
 }
 
+function formatCalendarDate(dateValue) {
+    if (!dateValue) return '-';
+
+    const parts = String(dateValue).split('-');
+
+    if (parts.length !== 3) return escapeCalendarHTML(dateValue);
+
+    const date = new Date(
+        Number(parts[0]),
+        Number(parts[1]) - 1,
+        Number(parts[2])
+    );
+
+    return date.toLocaleDateString('id-ID', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric'
+    });
+}
+
+function getCalendarFilters() {
+    return {
+        date: document.getElementById('calendarDate').value,
+        start_date: document.getElementById('calendarStartDate').value,
+        end_date: document.getElementById('calendarEndDate').value,
+        country: document.getElementById('calendarCountry').value,
+        currency: document.getElementById('calendarCurrency').value,
+        impact: document.getElementById('calendarImpact').value,
+        category: document.getElementById('calendarCategory').value,
+        search: document.getElementById('calendarSearch').value.trim()
+    };
+}
+
+
+function buildCalendarURL(filters = getCalendarFilters()) {
+    const url = new URL(economicCalendarEndpoint, window.location.origin);
+
+    Object.entries(filters).forEach(([key, value]) => {
+        if (value !== '') {
+            url.searchParams.set(key, value);
+        }
+    });
+
+    return url;
+}
+
+
+async function fetchCalendarData(filters = {}) {
+    const response = await fetch(buildCalendarURL(filters), {
+        headers: { 'Accept': 'application/json' }
+    });
+
+    const result = await response.json();
+
+    if (!response.ok || !Array.isArray(result.data)) {
+        throw new Error(result.message || 'Gagal mengambil data kalender.');
+    }
+
+    return result;
+}
+
+async function loadCalendarFilterOptions() {
+    const countrySelect = document.getElementById('calendarCountry');
+    const currencySelect = document.getElementById('calendarCurrency');
+    const categorySelect = document.getElementById('calendarCategory');
+
+    const result = await fetchCalendarData();
+
+    const countries = [...new Set(
+        result.data.map(event =>
+            String(event.countryCode ?? '').trim().toLowerCase()
+        ).filter(Boolean)
+    )].sort();
+
+    const currencies = [...new Set(
+        result.data.map(event =>
+            String(event.currency ?? '').trim().toUpperCase()
+        ).filter(Boolean)
+    )].sort();
+
+    const categories = Array.isArray(result.categories)
+        ? result.categories
+        : [...new Set(result.data.map(event => event.category).filter(Boolean))];
+
+    countrySelect.innerHTML =
+        '<option value="">Semua Negara</option>' +
+        countries.map(country => `
+            <option value="${escapeCalendarHTML(country)}">
+                ${escapeCalendarHTML(country.toUpperCase())}
+            </option>
+        `).join('');
+
+    currencySelect.innerHTML =
+        '<option value="">Semua Mata Uang</option>' +
+        currencies.map(currency => `
+            <option value="${escapeCalendarHTML(currency)}">
+                ${escapeCalendarHTML(currency)}
+            </option>
+        `).join('');
+
+    categorySelect.innerHTML =
+        '<option value="">Semua Kategori</option>' +
+        categories.map(category => `
+            <option value="${escapeCalendarHTML(category)}">
+                ${escapeCalendarHTML(category)}
+            </option>
+        `).join('');
+}
+
 function renderEconomicCalendar(events) {
     const tbody = document.getElementById('economicCalendarBody');
+    const resultInfo = document.getElementById('calendarResultInfo');
 
-    if (!Array.isArray(events) || events.length === 0) {
+    economicCalendarEvents = events;
+
+    if (!events.length) {
         tbody.innerHTML = `
             <tr>
-                <td colspan="7">
+                <td colspan="10">
                     <div class="economic-calendar-status">
-                        Belum ada data kalender ekonomi.
+                        Tidak ada data ekonomi yang sesuai dengan filter.
                     </div>
                 </td>
             </tr>
         `;
+
+        resultInfo.textContent = 'Tidak ada data yang ditemukan.';
         return;
     }
 
-    tbody.innerHTML = events.map(function (event) {
+    tbody.innerHTML = events.map((event, index) => {
         const impact = getImpactInfo(event.impact);
 
         return `
             <tr>
-                <td class="economic-calendar-time">
+                <td class="calendar-date">
+                    ${formatCalendarDate(event.date)}
+                </td>
+
+                <td class="calendar-time">
                     ${escapeCalendarHTML(event.time)}
                 </td>
-                <td class="economic-calendar-currency">
+
+                <td class="calendar-currency">
                     ${escapeCalendarHTML(event.currency)}
                 </td>
+
                 <td>
-                    <span class="economic-calendar-impact">
-                        <span class="economic-calendar-impact-dot ${impact.className}"></span>
-                        ${impact.label}
+                    <span class="economic-calendar-impact ${impact.className}">
+                        <span class="economic-calendar-impact-stars">
+                            ${'★'.repeat(Number(event.impact) || 1)}
+                        </span>
+                        <span>${impact.label}</span>
                     </span>
                 </td>
+
                 <td>${escapeCalendarHTML(event.title)}</td>
+
+                <td>
+                    <span class="calendar-category">
+                        ${escapeCalendarHTML(event.category)}
+                    </span>
+                </td>
+
                 <td>${escapeCalendarHTML(event.actual)}</td>
                 <td>${escapeCalendarHTML(event.forecast)}</td>
                 <td>${escapeCalendarHTML(event.previous)}</td>
+
+                <td>
+                    <button type="button"
+                        class="calendar-detail-button"
+                        onclick="showCalendarDetail(${index})">
+                        Lihat Detail
+                    </button>
+                </td>
             </tr>
         `;
     }).join('');
+
+    resultInfo.textContent =
+        `Menampilkan ${events.length} peristiwa ekonomi.`;
 }
 
 async function loadEconomicCalendar(silent = false) {
+    const currentRequest = ++calendarRequestNumber;
     const tbody = document.getElementById('economicCalendarBody');
-    const dateInput = document.getElementById('economicCalendarDate');
-
-    if (!tbody || !dateInput) return;
 
     if (!silent) {
         tbody.innerHTML = `
             <tr>
-                <td colspan="7">
+                <td colspan="10">
                     <div class="economic-calendar-status">
                         Memuat data kalender ekonomi...
                     </div>
@@ -528,46 +1028,283 @@ async function loadEconomicCalendar(silent = false) {
     }
 
     try {
-        const url = new URL(
-            economicCalendarEndpoint,
-            window.location.origin
-        );
+        const filters = getCalendarFilters();
 
-        // Mengirim tanggal pilihan ke Laravel.
-        if (dateInput.value) {
-            url.searchParams.set('date', dateInput.value);
+        if (
+            filters.start_date &&
+            filters.end_date &&
+            filters.start_date > filters.end_date
+        ) {
+            throw new Error('Tanggal awal tidak boleh melebihi tanggal akhir.');
         }
 
-        const response = await fetch(url, {
-            headers: {
-                'Accept': 'application/json'
-            }
-        });
-
-        const result = await response.json();
-
-        if (!response.ok || !Array.isArray(result.data)) {
+        if (filters.date && (filters.start_date || filters.end_date)) {
             throw new Error(
-                result.message || 'Format data kalender tidak valid.'
+                'Gunakan tanggal tertentu atau rentang tanggal, bukan keduanya sekaligus.'
             );
         }
 
+        const result = await fetchCalendarData(filters);
+
+        // Mengabaikan respons lama jika pengguna mengganti filter.
+        if (currentRequest !== calendarRequestNumber) return;
+
         renderEconomicCalendar(result.data);
+
+        document.getElementById('calendarLastUpdated').textContent =
+            'Diperbarui: ' + new Date().toLocaleTimeString('id-ID');
+
     } catch (error) {
+        if (currentRequest !== calendarRequestNumber) return;
+
         console.error('Kalender ekonomi:', error);
 
-        if (silent) return;
+        if (!silent) {
+            tbody.innerHTML = `
+                <tr>
+                    <td colspan="10">
+                        <div class="economic-calendar-status economic-calendar-error">
+                            ${escapeCalendarHTML(error.message)}
+                        </div>
+                    </td>
+                </tr>
+            `;
 
-        tbody.innerHTML = `
-            <tr>
-                <td colspan="7">
-                    <div class="economic-calendar-status economic-calendar-error">
-                        Data kalender gagal dimuat. Periksa koneksi
-                        dan endpoint kalender ekonomi.
-                    </div>
-                </td>
-            </tr>
-        `;
+            document.getElementById('calendarResultInfo').textContent =
+                'Gagal memuat data kalender.';
+        }
+    }
+}
+
+// Filter tanggal cepat: kemarin, hari ini, besok, dan minggu.
+function setCalendarQuickFilter(type) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    function formatDate(date) {
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, '0');
+        const day = String(date.getDate()).padStart(2, '0');
+
+        return `${year}-${month}-${day}`;
+    }
+
+    function getMonday(date) {
+        const monday = new Date(date);
+        const day = monday.getDay();
+
+        const difference = day === 0 ? -6 : 1 - day;
+
+        monday.setDate(monday.getDate() + difference);
+        monday.setHours(0, 0, 0, 0);
+
+        return monday;
+    }
+
+    let startDate = new Date(today);
+    let endDate = new Date(today);
+
+    switch (type) {
+        case 'yesterday':
+            startDate.setDate(today.getDate() - 1);
+            endDate = new Date(startDate);
+            break;
+
+        case 'today':
+            break;
+
+        case 'tomorrow':
+            startDate.setDate(today.getDate() + 1);
+            endDate = new Date(startDate);
+            break;
+
+        case 'lastWeek':
+            startDate = getMonday(today);
+            startDate.setDate(startDate.getDate() - 7);
+
+            endDate = new Date(startDate);
+            endDate.setDate(endDate.getDate() + 6);
+            break;
+
+        case 'thisWeek':
+            startDate = getMonday(today);
+
+            endDate = new Date(startDate);
+            endDate.setDate(endDate.getDate() + 6);
+            break;
+
+        case 'nextWeek':
+            startDate = getMonday(today);
+            startDate.setDate(startDate.getDate() + 7);
+
+            endDate = new Date(startDate);
+            endDate.setDate(endDate.getDate() + 6);
+            break;
+    }
+
+    const dateInput = document.getElementById('calendarDate');
+    const startInput = document.getElementById('calendarStartDate');
+    const endInput = document.getElementById('calendarEndDate');
+
+    // Untuk filter harian
+    if (
+        type === 'yesterday' ||
+        type === 'today' ||
+        type === 'tomorrow'
+    ) {
+        dateInput.value = formatDate(startDate);
+
+        startInput.value = '';
+        endInput.value = '';
+    } else {
+        // Untuk filter mingguan
+        dateInput.value = '';
+
+        startInput.value = formatDate(startDate);
+        endInput.value = formatDate(endDate);
+    }
+
+    // Tandai tombol aktif
+    document.querySelectorAll(
+        '.economic-calendar-quick-filter button'
+    ).forEach(button => {
+        button.classList.remove('active');
+    });
+
+    const clickedButton = document.querySelector(
+        `.economic-calendar-quick-filter button[onclick="setCalendarQuickFilter('${type}')"]`
+    );
+
+    if (clickedButton) {
+        clickedButton.classList.add('active');
+    }
+
+    loadEconomicCalendar();
+}
+
+function resetEconomicCalendarFilters() {
+    document.getElementById('calendarDate').value = '';
+    document.getElementById('calendarStartDate').value = '';
+    document.getElementById('calendarEndDate').value = '';
+
+    document.getElementById('calendarCountry').value = '';
+    document.getElementById('calendarCurrency').value = '';
+    document.getElementById('calendarImpact').value = '';
+    document.getElementById('calendarCategory').value = '';
+    document.getElementById('calendarSearch').value = '';
+
+    // Hapus status tombol filter cepat
+    document.querySelectorAll(
+        '.economic-calendar-quick-filter button'
+    ).forEach(button => {
+        button.classList.remove('active');
+    });
+
+    // Muat ulang data
+    loadEconomicCalendar();
+}
+
+function showCalendarDetail(index) {
+    const event = economicCalendarEvents[index];
+
+    if (!event) return;
+
+    const details = event.details || {};
+    const history = Array.isArray(details.history) ? details.history : [];
+    const impact = getImpactInfo(event.impact);
+
+    const impactStars = '★'.repeat(Number(event.impact) || 1);
+
+    document.getElementById('calendarDetailTitle').textContent =
+        event.title || 'Detail Peristiwa Ekonomi';
+
+    const historyHTML = history.length
+        ? `
+            <div class="calendar-history-wrap">
+                <table class="calendar-history-table">
+                    <thead>
+                        <tr>
+                            <th>Tanggal</th>
+                            <th>Sebelumnya</th>
+                            <th>Perkiraan</th>
+                            <th>Aktual</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${history.map(item => `
+                            <tr>
+                                <td>${formatCalendarDate(item.date)}</td>
+                                <td>${escapeCalendarHTML(item.previous)}</td>
+                                <td>${escapeCalendarHTML(item.forecast)}</td>
+                                <td>${escapeCalendarHTML(item.actual)}</td>
+                            </tr>
+                        `).join('')}
+                    </tbody>
+                </table>
+            </div>
+        `
+        : '<p>Riwayat data belum tersedia.</p>';
+
+    document.getElementById('calendarDetailContent').innerHTML = `
+        <div class="calendar-detail-meta">
+            <span>${formatCalendarDate(event.date)}</span>
+            <span>Waktu: ${escapeCalendarHTML(event.time)}</span>
+            <span>${escapeCalendarHTML(event.currency)}</span>
+            <span>${escapeCalendarHTML(event.countryCode?.toUpperCase())}</span>
+            <span>Dampak: ${impact.label}</span>
+            <span>${escapeCalendarHTML(event.category)}</span>
+        </div>
+
+        <div class="calendar-detail-values">
+            <div class="calendar-detail-value">
+                <small>Aktual</small>
+                <strong>${escapeCalendarHTML(event.actual)}</strong>
+            </div>
+
+            <div class="calendar-detail-value">
+                <small>Perkiraan</small>
+                <strong>${escapeCalendarHTML(event.forecast)}</strong>
+            </div>
+
+            <div class="calendar-detail-value">
+                <small>Sebelumnya</small>
+                <strong>${escapeCalendarHTML(event.previous)}</strong>
+            </div>
+        </div>
+
+        <div class="calendar-detail-section">
+            <h3>Informasi Indikator</h3>
+            <p><strong>Sumber data:</strong> ${escapeCalendarHTML(details.sources)}</p>
+            <p><strong>Pengukuran:</strong> ${escapeCalendarHTML(details.measures)}</p>
+            <p><strong>Pengaruh umum:</strong> ${escapeCalendarHTML(details.usualEffect)}</p>
+            <p><strong>Frekuensi rilis:</strong> ${escapeCalendarHTML(details.frequency)}</p>
+        </div>
+
+        ${details.notes ? `
+            <div class="calendar-detail-section">
+                <h3>Catatan</h3>
+                <p>${escapeCalendarHTML(details.notes)}</p>
+            </div>
+        ` : ''}
+
+        <div class="calendar-detail-section">
+            <h3>Riwayat Data Ekonomi</h3>
+            ${historyHTML}
+        </div>
+    `;
+
+    document.getElementById('calendarDetailModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeCalendarDetail() {
+    document.getElementById('calendarDetailModal').classList.remove('show');
+    document.body.style.overflow = '';
+}
+
+function closeCalendarDetailOutside(event) {
+    if (event.target.id === 'calendarDetailModal') {
+        closeCalendarDetail();
     }
 }
 
@@ -575,25 +1312,64 @@ function downloadEconomicCalendarPDF() {
     window.print();
 }
 
-document.addEventListener('DOMContentLoaded', function () {
-    const dateInput = document.getElementById('economicCalendarDate');
+// Event filter.
+document.addEventListener('DOMContentLoaded', async function () {
+    const filterIds = [
+        'calendarDate',
+        'calendarStartDate',
+        'calendarEndDate',
+        'calendarCountry',
+        'calendarCurrency',
+        'calendarImpact',
+        'calendarCategory'
+    ];
 
-    if (!dateInput.value) {
-        const now = new Date();
+    filterIds.forEach(id => {
+        document.getElementById(id).addEventListener('change', () => {
+            loadEconomicCalendar();
+        });
+    });
 
-        dateInput.value = [
-            now.getFullYear(),
-            String(now.getMonth() + 1).padStart(2, '0'),
-            String(now.getDate()).padStart(2, '0')
-        ].join('-');
+    document.getElementById('calendarSearch').addEventListener('input', () => {
+        clearTimeout(calendarSearchTimer);
+
+        calendarSearchTimer = setTimeout(() => {
+            loadEconomicCalendar();
+        }, 400);
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            closeCalendarDetail();
+        }
+    });
+
+    try {
+        await loadCalendarFilterOptions();
+        await loadEconomicCalendar();
+
+    } catch (error) {
+        console.error(error);
+
+        document.getElementById('calendarResultInfo').textContent =
+            'Pilihan filter gagal dimuat. Periksa koneksi API.';
+
+        document.getElementById('economicCalendarBody').innerHTML = `
+            <tr>
+                <td colspan="10">
+                    <div class="economic-calendar-status economic-calendar-error">
+                        ${escapeCalendarHTML(error.message)}
+                    </div>
+                </td>
+            </tr>
+        `;
     }
 
-    loadEconomicCalendar();
-
-    setInterval(() => loadEconomicCalendar(true), 60000);
+    // Refresh otomatis setiap 60 detik.
+    setInterval(() => {
+        loadEconomicCalendar(true);
+    }, 60000);
 });
-
-
 </script>
 
 @endsection
