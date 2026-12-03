@@ -39,7 +39,7 @@
                 [
                     'name' => 'Dian Sri Rahmawati',
                     'position' => 'Anggota Team',
-                    'image' => 'images/tentangkami/anggota/A2.jpeg',
+                    'image' => 'images/tentangkami/anggota/A2...jpeg',
                     'description' => '
                     Dian Sri Rahmawati menjadi salah satu sosok penting dalam perjalanan awal Christin Octavia.
                     Bergabung sebagai konsultan, Dian menjadi teman pertama yang berjalan bersama Christin dalam
@@ -68,7 +68,7 @@
                 [
                     'name' => 'Dhiana Rizky Wulandari',
                     'position' => 'Anggota Team',
-                    'image' => 'images/tentangkami/anggota/A33.jpeg',
+                    'image' => 'images/tentangkami/anggota/A333.jpeg',
                     'description' => '
                     Perjalanan Dhiana Rizky Wulandari menjadi bagian dari Avengers juga tidak terlepas dari berbagai
                     tantangan. Bergabung sebagai anggota baru, Dhiana pernah berada dalam masa yang cukup sulit dalam
