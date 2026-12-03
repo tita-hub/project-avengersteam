@@ -8914,7 +8914,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .check::before { width: 12px; height: 12px; }
 .status-icon::before { width: 11px; height: 11px; }
-.step-item-icon::before { width: 15px; height: 15px; }
+.step-item-icon::before { width: 14px; height: 14px; }
 
 /* ============================================================
    REKENING PAGE
@@ -9515,48 +9515,86 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     line-height: 1.5;
 }
 
+/* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
+.withdrawal-section-heading:has(+ .withdrawal-process) {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 24px 30px 14px;
+    background: #ffffff;
+    border: 2px solid var(--maroon);
+    border-bottom: none;
+    border-radius: 24px 24px 0 0;
+    text-align: center;
+}
+
+.withdrawal-section-heading:has(+ .withdrawal-process) :is(.online-title-row, .transaction-title-row, .heading-row) {
+    justify-content: center;
+}
+
+.withdrawal-section-heading:has(+ .withdrawal-process) :is(.online-title-icon, .transaction-title-icon, .heading-icon) {
+    display: none;
+}
+
+.withdrawal-section-heading:has(+ .withdrawal-process) h2 {
+    font-size: 28px;
+}
+
+.withdrawal-section-heading:has(+ .withdrawal-process) > p {
+    margin: 4px 0 0;
+    text-align: center;
+}
+
 /* ---------- STEP ---------- */
 .withdrawal-process {
     position: relative;
     margin-bottom: 28px;
+    padding: 0 30px 26px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 2px solid var(--maroon);
+    border-top: none;
+    border-radius: 0 0 24px 24px;
 }
 
 .withdrawal-step {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 16px;
-    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
     position: relative;
 }
 
 .step-number {
-    width: 48px;
-    height: 48px;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    z-index: 3;
     box-sizing: border-box;
-    border-radius: 14px;
-    background: var(--maroon-soft);
-    border: 1px solid #dfc5ca;
-    color: var(--maroon);
-    font-size: 14px;
-    font-weight: 900;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: none;
+    color: #16a34a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 .withdrawal-card {
-    position: relative;
+    flex: 1;
     min-width: 0;
-    box-sizing: border-box;
-    padding: 14px 26px 15px;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--maroon);
-    border-radius: 15px;
-    box-shadow: 0 6px 20px rgba(39, 49, 59, .04);
-    overflow: hidden;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
 }
 
 .card-top {
@@ -9570,7 +9608,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .withdrawal-card h3 {
     margin: 0;
     color: var(--text);
-    font-size: 21.5px;
+    font-size: 20px;
     line-height: 1.3;
     font-weight: 800;
 }
@@ -9590,7 +9628,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .withdrawal-card p {
     margin: 0;
     color: var(--text-soft);
-    font-size: 15.5px;
+    font-size: 17px;
     line-height: 1.55;
 }
 
@@ -9602,36 +9640,36 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .step-items {
     display: flex;
     flex-wrap: wrap;
-    gap: 7px 8px;
+    gap: 8px;
     margin-top: 10px;
 }
 
 .step-item {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    min-height: 42px;
-    padding: 6px 14px;
+    gap: 8px;
+    padding: 5px 13px 5px 6px;
     box-sizing: border-box;
-    background: #f7faf8;
-    border: 1px solid #dfe9e3;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
     border-radius: 10px;
-    color: #46515a;
-    font-size: 16.5px;
+    color: #4b5563;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
     font-weight: 400;
     line-height: 1.4;
 }
 
 .step-item-icon {
-    width: 26px;
-    height: 26px;
     flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    background-color: #f0fdf4;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
-    background: #e3efe8;
-    color: var(--green-dark);
+    color: #16a34a;
 }
 
 .money-flow {
@@ -9640,9 +9678,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     gap: 11px;
     margin-top: 10px;
     padding: 9px 14px;
-    background: #f7faf8;
-    border: 1px solid #dfe9e3;
-    border-radius: 11px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
 }
 
 .money-node {
@@ -9687,7 +9725,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     transform: translateY(-55%);
     color: var(--maroon);
     font-size: 18px;
-    background: #f7faf8;
+    background: #f9fafb;
     padding-left: 4px;
 }
 
@@ -10019,7 +10057,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     font-weight: 800;
 }
 
-
 .demo-info p {
     margin: 0;
     color: #55645c;
@@ -10070,57 +10107,94 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     line-height: 1.5;
 }
 
+/* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
+.transaction-section-title:has(+ .transaction-timeline) {
+    max-width: 1050px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 24px 30px 14px;
+    background: #ffffff;
+    border: 2px solid var(--red);
+    border-bottom: none;
+    border-radius: 24px 24px 0 0;
+    text-align: center;
+}
+
+.transaction-section-title:has(+ .transaction-timeline) :is(.online-title-row, .transaction-title-row, .heading-row) {
+    justify-content: center;
+}
+
+.transaction-section-title:has(+ .transaction-timeline) :is(.online-title-icon, .transaction-title-icon, .heading-icon) {
+    display: none;
+}
+
+.transaction-section-title:has(+ .transaction-timeline) h2 {
+    font-size: 28px;
+}
+
+.transaction-section-title:has(+ .transaction-timeline) > p {
+    margin: 4px 0 0;
+    text-align: center;
+}
+
 /* ---------- STEP ---------- */
 .transaction-timeline {
     max-width: 1050px;
     margin: 0 auto;
+    padding: 0 30px 26px;
+    box-sizing: border-box;
     position: relative;
+    background: #ffffff;
+    border: 2px solid var(--red);
+    border-top: none;
+    border-radius: 0 0 24px 24px;
 }
 
 .transaction-step {
     display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    margin-bottom: 10px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
     position: relative;
 }
 
 .transaction-step-number {
-    width: 48px;
-    height: 48px;
     flex-shrink: 0;
+    width: 38px;
+    height: 38px;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    z-index: 3;
     box-sizing: border-box;
-    border-radius: 14px;
-    background: var(--red-soft);
-    border: 1px solid #dfc5ca;
-    color: var(--red);
-    font-size: 14px;
-    font-weight: 900;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: none;
+    color: #16a34a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 .transaction-card {
     flex: 1;
     min-width: 0;
-    position: relative;
-    overflow: hidden;
-    box-sizing: border-box;
-    padding: 14px 26px 15px;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--red);
-    border-radius: 15px;
-    box-shadow: 0 6px 20px rgba(39, 49, 59, .04);
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
 }
 
 .transaction-card h3 {
-    margin: 0 0 4px;
+    margin: 0 0 3px;
     color: var(--text);
-    font-size: 21.5px;
+    font-size: 20px;
     line-height: 1.3;
     font-weight: 800;
 }
@@ -10128,7 +10202,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .transaction-card p {
     margin: 0;
     color: var(--text-soft);
-    font-size: 15.5px;
+    font-size: 17px;
     line-height: 1.55;
 }
 
@@ -10144,44 +10218,44 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .check-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 7px 8px;
+    gap: 8px;
     margin-top: 10px;
 }
 
 .check-item {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    min-height: 42px;
-    padding: 6px 14px;
+    gap: 8px;
+    padding: 5px 13px 5px 6px;
     box-sizing: border-box;
-    background: #f7faf8;
-    border: 1px solid #dfe9e3;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
     border-radius: 10px;
-    color: #46515a;
-    font-size: 16.5px;
+    color: #4b5563;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
     line-height: 1.4;
 }
 
 .check-item::before {
     content: "";
-    width: 26px;
-    height: 26px;
-    min-width: 26px;
-    border-radius: 50%;
-    background-color: #e3efe8;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23285743' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E");
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 15px 15px;
-    box-shadow: inset 0 0 0 1px rgba(40, 87, 67, .14);
+    background-size: 14px 14px;
 }
 
 .trading-platform {
     margin-top: 10px;
-    padding: 12px 18px;
-    background: #f7faf8;
-    border: 1px solid #dfe9e3;
+    padding: 10px 16px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
     border-left: 4px solid var(--red);
     border-radius: 12px;
 }
@@ -10548,57 +10622,95 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     line-height: 1.5;
 }
 
+/* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
+.online-section-title:has(+ .online-timeline) {
+    max-width: 1100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 24px 30px 14px;
+    background: #ffffff;
+    border: 2px solid var(--red);
+    border-bottom: none;
+    border-radius: 24px 24px 0 0;
+    text-align: center;
+}
+
+.online-section-title:has(+ .online-timeline) :is(.online-title-row, .transaction-title-row, .heading-row) {
+    justify-content: center;
+}
+
+.online-section-title:has(+ .online-timeline) :is(.online-title-icon, .transaction-title-icon, .heading-icon) {
+    display: none;
+}
+
+.online-section-title:has(+ .online-timeline) h2 {
+    font-size: 28px;
+}
+
+.online-section-title:has(+ .online-timeline) > p {
+    margin: 4px 0 0;
+    text-align: center;
+}
+
 /* ---------- STEP ---------- */
 .online-timeline {
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
+    padding: 0 30px 26px;
+    box-sizing: border-box;
     position: relative;
+    background: #ffffff;
+    border: 2px solid var(--red);
+    border-top: none;
+    border-radius: 0 0 24px 24px;
 }
 
 .online-step {
     display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    margin-bottom: 10px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
     position: relative;
 }
 
 .online-step-number {
-    width: 48px;
-    height: 48px;
     flex-shrink: 0;
+    width: 38px;
+    height: 38px;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    z-index: 3;
     box-sizing: border-box;
-    border-radius: 14px;
-    background: var(--red-light);
-    border: 1px solid #dfc5ca;
-    color: var(--red);
-    font-size: 14px;
-    font-weight: 900;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: none;
+    color: #16a34a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 .online-step-card {
     flex: 1;
     min-width: 0;
-    position: relative;
-    box-sizing: border-box;
-    padding: 14px 26px 15px;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--red);
-    border-radius: 15px;
-    box-shadow: 0 6px 20px rgba(39, 49, 59, .04);
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
 }
 
 .online-step-card h3 {
-    margin: 0 0 4px;
+    margin: 0 0 3px;
     color: var(--text);
-    font-size: 21.5px;
+    font-size: 20px;
     line-height: 1.3;
     font-weight: 800;
 }
@@ -10606,7 +10718,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .online-step-card p {
     margin: 0;
     color: var(--text-soft);
-    font-size: 15.5px;
+    font-size: 17px;
     line-height: 1.55;
 }
 
@@ -10625,31 +10737,30 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .online-document-item {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
-    min-height: 30px;
-    padding: 3px 11px 3px 6px;
+    gap: 8px;
+    padding: 5px 13px 5px 6px;
     box-sizing: border-box;
-    background: #f7faf8;
-    border: 1px solid #dfe9e3;
-    border-radius: 8px;
-    color: #46515a;
-    font-size: 14px;
-    line-height: 1.3;
-    white-space: nowrap;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    color: #4b5563;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
 }
 
 .online-document-item::before {
     content: "";
-    width: 20px;
-    height: 20px;
-    min-width: 20px;
-    border-radius: 50%;
-    background-color: #e3efe8;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23285743' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E");
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 12px 12px;
-    box-shadow: inset 0 0 0 1px rgba(40, 87, 67, .14);
+    background-size: 14px 14px;
 }
 
 /* ---------- REKENING TERPISAH ---------- */
@@ -10948,7 +11059,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .transaction-header h1,
     .online-hero h1 { font-size: 32px; }
 
-    .online-document-list { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 700px) {
@@ -10997,9 +11107,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .online-status { align-items: flex-start; line-height: 1.5; font-size: 12.5px; }
 
     .withdrawal-info p,
-    .demo-info p { font-size: 14px; }
+    .demo-info p { font-size: 13px; }
     .withdrawal-info h3,
-    .demo-info h3 { font-size: 16px; }
+    .demo-info h3 { font-size: 14.5px; }
     .demo-info { padding: 14px; }
 
     .withdrawal-section-heading h2,
@@ -11014,21 +11124,11 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .transaction-title-icon,
     .online-title-icon { width: 40px; height: 40px; }
 
-    .withdrawal-step { grid-template-columns: 38px 1fr; gap: 12px; }
-    .transaction-step,
-    .online-step { gap: 12px; }
 
     .step-number,
     .transaction-step-number,
     .online-step-number { width: 38px; height: 38px; border-radius: 11px; font-size: 12px; }
 
-    .withdrawal-card,
-    .transaction-card,
-    .online-step-card { padding: 13px 16px; border-radius: 14px; }
-
-    .withdrawal-card h3,
-    .transaction-card h3,
-    .online-step-card h3 { font-size: 18px; }
 
     .withdrawal-card p,
     .transaction-card p,
@@ -11036,7 +11136,38 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .step-item,
     .check-item,
-    .online-document-item { font-size: 14.5px; }
+    .online-document-item { font-size: 13.5px; gap: 7px; }
+
+    /* Container + baris tahapan (gaya legalitas) di HP */
+    .online-section-title:has(+ .online-timeline),
+    .transaction-section-title:has(+ .transaction-timeline),
+    .withdrawal-section-heading:has(+ .withdrawal-process) {
+        padding: 18px 16px 10px;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .online-section-title:has(+ .online-timeline) h2,
+    .transaction-section-title:has(+ .transaction-timeline) h2,
+    .withdrawal-section-heading:has(+ .withdrawal-process) h2 { font-size: 21px; }
+
+    .online-timeline,
+    .transaction-timeline,
+    .withdrawal-process {
+        padding: 0 14px 18px;
+        border-radius: 0 0 18px 18px;
+    }
+
+    .online-step,
+    .transaction-step,
+    .withdrawal-step { gap: 12px; padding: 12px; }
+
+    .online-step-number,
+    .transaction-step-number,
+    .step-number { width: 32px; height: 32px; font-size: 13px; }
+
+    .withdrawal-card h3,
+    .transaction-card h3,
+    .online-step-card h3 { font-size: 17px; }
 
     .transaction-legal-grid,
     .online-legal-grid { grid-template-columns: 1fr; }
@@ -11078,25 +11209,19 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .withdrawal-info { grid-template-columns: 1fr; }
     .info-icon { width: 40px; height: 40px; }
-    .withdrawal-step { grid-template-columns: 34px 1fr; gap: 10px; }
+    .withdrawal-step,
     .transaction-step,
-    .online-step { gap: 10px; }
+    .online-step { gap: 10px; padding: 10px; }
 
     .step-number,
     .transaction-step-number,
-    .online-step-number { width: 34px; height: 34px; font-size: 9.5px; }
+    .online-step-number { width: 30px; height: 30px; font-size: 12px; }
 
-    .withdrawal-card,
-    .transaction-card,
-    .online-step-card { padding: 12px 14px; }
-
-    .online-document-item { align-items: flex-start; }
 }
 
 /* =========================================================
    DIANA END
    ========================================================= */
-
 
 /* =========================================================
        DIANA KASINTA PROSEDUR AKHIR

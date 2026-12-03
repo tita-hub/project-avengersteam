@@ -147,11 +147,7 @@
                     Nasabah yang melakukan transaksi secara online
                     akan memperoleh <strong>User ID</strong> dan
                     <strong>Password</strong> resmi dari
-                    PT. Rifan Financindo Berjangka.
-                </p>
-
-                <p style="margin-top: 10px;">
-                    Kredensial tersebut bersifat rahasia dan digunakan
+                    PT. Rifan Financindo Berjangka. Kredensial tersebut bersifat rahasia dan digunakan
                     untuk melakukan login ke platform trading.
                 </p>
 
