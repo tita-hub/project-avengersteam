@@ -130,7 +130,7 @@
 
     gap: 8px;
 
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
 
     font-size: 11px;
     font-weight: 600;
@@ -228,7 +228,7 @@
     align-items: center;
     justify-content: space-between;
 
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
 
     font-size: 11px;
     font-weight: 500;
@@ -342,7 +342,7 @@
 #prosedurBtn.active #prosedurArrow,
 #edukasiBtn.active #edukasiArrow {
     background: rgba(255, 255, 255, 0.85);
-    color: #8d2634;
+    color: #a72537;
 }
 
 /* ============================================================
@@ -382,7 +382,7 @@
     margin: 0 auto 35px;
     padding: 30px;
     background: #ffffff;
-    border: 3px solid #b90e0e;
+    border: 3px solid #a72537;
     border-radius: 18px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
 
@@ -400,7 +400,7 @@
 
 .section-title h2 {
     margin: 7px 0;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 28px;
     font-weight: 700;
     color: #111827;
@@ -408,7 +408,7 @@
 
 .section-title p {
     margin: 0;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     color: #6b7280;
     font-size: 17px;
 }
@@ -427,13 +427,13 @@
     padding: 30px;
     border: 1px solid #e5e7eb;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .profile-content p {
     margin-bottom: 18px;
     color: #4b5563;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 17px;
     line-height: 1.8;
     text-align: justify;
@@ -466,7 +466,7 @@
     background: #ffffff;
     border: 1px solid #e5e7eb;
     border-radius: 14px;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -488,7 +488,7 @@
     border-radius: 10px;
     background: #f0fdf4;
     color: #16a34a;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
 }
@@ -499,7 +499,7 @@
 .legalitas-item p {
     margin: 0;
     color: #4b5563;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 17px;
     line-height: 1.6;
     text-align: justify;
@@ -539,7 +539,7 @@
     border: 1px solid #e5e7eb;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
     overflow: hidden;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -581,14 +581,14 @@
 
 .certificate-info {
     padding: 12px 5px 5px;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     text-align: center;
 }
 
 .certificate-title {
     margin: 0 0 6px;
     color: #16a34a;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
 }
@@ -596,14 +596,14 @@
 .certificate-info p {
     margin: 0;
     color: #6b7280;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     line-height: 1.5;
 }
 
 
 .profile-section>div[style] {
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .profile-section.lembaga-section {
@@ -619,7 +619,7 @@
 .avengers-team-page {
     width: 100%;
     box-sizing: border-box;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 
@@ -638,7 +638,7 @@
 .avengers-team-page .team-section-title h2 {
     margin: 0;
     color: #1b1b1b;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 25px;
     font-weight: 800;
     line-height: 1.3;
@@ -702,7 +702,7 @@
     justify-content: center;
     padding: 35px 40px;
     background: #ffffff;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 
@@ -716,7 +716,7 @@
     height: 48px;
     margin-bottom: 13px;
     border-radius: 13px;
-    background: #c62828;
+    background: #a72537;
     color: #ffffff;
     font-size: 20px;
 }
@@ -727,8 +727,8 @@
 .avengers-team-page .history-label {
     display: block;
     margin-bottom: 1px;
-    color: #c62828;
-    font-family: 'arial', sans-serif;
+    color: #a72537;
+    font-family: Arial, sans-serif;
     font-size: 20px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -740,7 +740,7 @@
 .avengers-team-page .history-content h3 {
     margin: 0;
     color: #202020;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 25px;
     font-weight: 800;
     line-height: 1.3;
@@ -754,7 +754,7 @@
     height: 3px;
     margin: 16px 0;
     border-radius: 10px;
-    background: #c62828;
+    background: #a72537;
 }
 
 
@@ -763,7 +763,7 @@
 .avengers-team-page .history-content p {
     margin: 0;
     color: #4b5563;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 17px;
     line-height: 1.5;
     text-align: justify;
@@ -822,7 +822,7 @@
     border-radius: 18px;
     background: #ffffff;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.3s ease;
 }
 
@@ -857,13 +857,13 @@
     flex: 1;
     min-width: 0;
     padding: 0 20px;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .avengers-team-page .member-info h3 {
     margin: 0 0 4px;
     color: #202020;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 21px;
     font-weight: 800;
 
@@ -873,8 +873,8 @@
 .avengers-team-page .member-position {
     display: block;
     margin-bottom: 8px;
-    color: #c62828;
-    font-family: 'arial', sans-serif;
+    color: #a72537;
+    font-family: Arial, sans-serif;
     font-size: 11px;
     font-weight: 700;
     line-height: 1.4;
@@ -884,7 +884,7 @@
     max-width: 500px;
     margin: 0;
     color: #666666;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     line-height: 1.6;
 }
@@ -902,8 +902,8 @@
     padding: 0;
     border: none;
     background: transparent;
-    color: #c62828;
-    font-family: 'arial', sans-serif;
+    color: #a72537;
+    font-family: Arial, sans-serif;
     font-size: 11px;
     font-weight: 800;
     cursor: pointer;
@@ -911,7 +911,7 @@
 }
 
 .avengers-team-page .member-detail-btn:hover {
-    color: #8e1b1b;
+    color: #a72537;
     transform: translateX(-3px);
 }
 
@@ -994,7 +994,7 @@
 }
 
 .member-modal-close:hover {
-    background: #c62828;
+    background: #a72537;
     color: #ffffff;
     transform: rotate(90deg);
 }
@@ -1024,21 +1024,21 @@
     min-width: 0;
     padding: 45px;
     overflow: hidden;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .member-modal .modal-info h2 {
     margin: 0 0 6px;
     color: #202020;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 28px;
     font-weight: 800;
     line-height: 1.25;
 }
 
 .member-modal .modal-position {
-    color: #c62828;
-    font-family: 'arial', sans-serif;
+    color: #a72537;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     line-height: 1.4;
@@ -1049,7 +1049,7 @@
     height: 3px;
     margin: 18px 0;
     border-radius: 10px;
-    background: #c62828;
+    background: #a72537;
 }
 
 .member-modal .modal-description {
@@ -1057,7 +1057,7 @@
     overflow-y: auto;
     padding-right: 12px;
     color: #555555;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 13px;
     line-height: 1.8;
     text-align: justify;
@@ -1106,7 +1106,7 @@ body.modal-open {
     overflow: hidden;
     opacity: 0;
     transform: translateY(40px);
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     animation: wakilPialangMasuk 0.8s ease forwards;
     transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
@@ -1145,7 +1145,7 @@ body.modal-open {
     left: 0;
     width: 100%;
     height: 4px;
-    background: linear-gradient(90deg, #198754 33%, #ffffff 33%, #ffffff 66%, #dc3545 66%);
+    background: linear-gradient(90deg, #198754 33%, #ffffff 33%, #ffffff 66%, #a72537 66%);
 }
 
 
@@ -1202,14 +1202,14 @@ body.modal-open {
 .wakil-pialang-info {
     width: 100%;
     text-align: center;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .wakil-pialang-info h3 {
     position: relative;
     margin: 5px 0 10px;
     color: #1f2937;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     transition: transform 0.3s ease;
@@ -1229,7 +1229,7 @@ body.modal-open {
     border-radius: 20px;
     background: #f1f5f9;
     color: #374151;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 13px;
     font-weight: 600;
 }
@@ -1255,7 +1255,7 @@ body.modal-open {
     border-radius: 10px;
     background: #f8fafc;
     text-align: left;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     transition: transform 0.3s ease, background 0.3s ease;
 }
 
@@ -1286,7 +1286,7 @@ body.modal-open {
     display: block;
     margin-bottom: 2px;
     color: #6b7280;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 11px;
     font-weight: 500;
 }
@@ -1297,7 +1297,7 @@ body.modal-open {
 .wakil-pialang-item strong {
     display: block;
     color: #1f2937;
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 13px;
     font-weight: 600;
     word-break: break-word;
@@ -1339,7 +1339,7 @@ body.modal-open {
 }
 
 .email-link:hover {
-    color: #9f1d27;
+    color: #a72537;
     text-decoration: underline;
 }
 
@@ -1361,7 +1361,7 @@ body.modal-open {
 
 .copy-email-btn:hover {
     background: #eaf5ef;
-    color: #9f1d27;
+    color: #a72537;
     transform: translateY(-1px);
 }
 
@@ -1393,7 +1393,7 @@ body.modal-open {
 
     padding: 9px;
 
-    background: #e53935;
+    background: #a72537;
 
     color: #ffffff;
 
@@ -1406,7 +1406,7 @@ body.modal-open {
 }
 
 .logout-btn:hover {
-    background: #d32f2f;
+    background: #a72537;
 }
 
 
@@ -2018,7 +2018,7 @@ body.modal-open {
 
     flex-shrink: 0;
 
-    background: #aa0202;
+    background: #a72537;
 
     color: #ffffff;
 
@@ -3025,7 +3025,7 @@ body.modal-open {
     top: 0;
     width: 100%;
     height: 3px;
-    background: linear-gradient(90deg, #8d2634 0%, #8d2634 72%, #2f6b57 100%);
+    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #2f6b57 100%);
 }
 
 .top-header-inner {
@@ -3196,7 +3196,7 @@ body.modal-open {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 13px;
     font-weight: 600;
     white-space: nowrap;
@@ -3208,18 +3208,18 @@ body.modal-open {
 .top-nav .nav-item>i,
 .top-nav .nav-item-label>i {
     font-size: 14px;
-    color: #8d2634;
+    color: #a72537;
     transition: color .2s ease;
 }
 
 .top-nav .nav-item:hover {
     background: #f8eef0;
-    color: #8d2634;
+    color: #a72537;
 }
 
 .top-nav .nav-item.active {
     background: #f8eef0;
-    color: #8d2634;
+    color: #a72537;
 }
 
 .top-nav .nav-item.active::after {
@@ -3230,7 +3230,7 @@ body.modal-open {
     bottom: 4px;
     height: 2px;
     border-radius: 2px;
-    background: #8d2634;
+    background: #a72537;
 }
 
 .nav-item-label {
@@ -3267,7 +3267,7 @@ body.modal-open {
 
 .top-nav .nav-item:hover .dropdown-arrow,
 .top-nav .nav-item.active .dropdown-arrow {
-    color: #8d2634;
+    color: #a72537;
 }
 
 .top-nav .dropdown-arrow.rotated {
@@ -3342,7 +3342,7 @@ body.modal-open {
 .top-nav .top-submenu .analisis-submenu-item i {
     width: 20px;
     text-align: center;
-    color: #8d2634;
+    color: #a72537;
     font-size: 14px;
 }
 
@@ -3351,7 +3351,7 @@ body.modal-open {
 .top-nav .top-submenu .edukasi-submenu-item:hover,
 .top-nav .top-submenu .analisis-submenu-item:hover {
     background: #f8eef0;
-    color: #8d2634;
+    color: #a72537;
     padding-left: 11px;
     transform: translateX(2px);
 }
@@ -3378,7 +3378,7 @@ body.modal-open {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
@@ -3386,7 +3386,7 @@ body.modal-open {
 .header-logout-btn:hover,
 .mobile-menu-toggle:hover {
     background: #f8eef0;
-    color: #8d2634;
+    color: #a72537;
     border-color: #e4c9ce;
     transform: translateY(-1px);
 }
@@ -3433,7 +3433,7 @@ body.nav-dark-mode .top-header {
 }
 
 body.nav-dark-mode .top-header::before {
-    background: linear-gradient(90deg, #a83243 0%, #8d2634 72%, #4c8b72 100%);
+    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #4c8b72 100%);
 }
 
 body.nav-dark-mode .top-nav .nav-item {
@@ -3442,19 +3442,19 @@ body.nav-dark-mode .top-nav .nav-item {
 
 body.nav-dark-mode .top-nav .nav-item:hover,
 body.nav-dark-mode .top-nav .nav-item.active {
-    background: #35282c;
-    color: #efb9c1;
+    background: #a72537;
+    color: #a72537;
 }
 
 body.nav-dark-mode .top-nav .nav-item>i,
 body.nav-dark-mode .top-nav .nav-item-label>i,
 body.nav-dark-mode .top-nav .nav-item:hover .dropdown-arrow,
 body.nav-dark-mode .top-nav .nav-item.active .dropdown-arrow {
-    color: #e4a3ad;
+    color: #a72537;
 }
 
 body.nav-dark-mode .top-nav .nav-item.active::after {
-    background: #d97c89;
+    background: #a72537;
 }
 
 body.nav-dark-mode .top-nav .dropdown-arrow {
@@ -3472,9 +3472,9 @@ body.nav-dark-mode .mobile-menu-toggle {
 body.nav-dark-mode .theme-toggle:hover,
 body.nav-dark-mode .header-logout-btn:hover,
 body.nav-dark-mode .mobile-menu-toggle:hover {
-    background: #35282c;
-    border-color: #5d3c43;
-    color: #efb9c1;
+    background: #a72537;
+    border-color: #a72537;
+    color: #a72537;
 }
 
 body.nav-dark-mode .top-nav .top-submenu {
@@ -3499,15 +3499,15 @@ body.nav-dark-mode .top-nav .top-submenu .tentang-submenu-item:hover,
 body.nav-dark-mode .top-nav .top-submenu .prosedur-submenu-item:hover,
 body.nav-dark-mode .top-nav .top-submenu .edukasi-submenu-item:hover,
 body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item:hover {
-    background: #35282c;
-    color: #efb9c1;
+    background: #a72537;
+    color: #a72537;
 }
 
 body.nav-dark-mode .top-nav .top-submenu .tentang-submenu-item i,
 body.nav-dark-mode .top-nav .top-submenu .prosedur-submenu-item i,
 body.nav-dark-mode .top-nav .top-submenu .edukasi-submenu-item i,
 body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
-    color: #e4a3ad;
+    color: #a72537;
 }
 
 /* ============================================================
@@ -3632,7 +3632,7 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
         justify-content: space-between;
         gap: 10px;
         text-decoration: none;
-        font-family: arial, sans-serif;
+        font-family: Arial, sans-serif;
         font-size: 13px;
         font-weight: 600;
         text-align: left;
@@ -3643,7 +3643,7 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
 
     .mobile-nav-item>i,
     .mobile-nav-item>span>i {
-        color: #8d2634;
+        color: #a72537;
         margin-right: 9px;
         font-size: 15px;
     }
@@ -3656,11 +3656,11 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
     .mobile-nav-item:hover,
     .mobile-nav-item.active {
         background: #f8eef0;
-        color: #8d2634;
+        color: #a72537;
     }
 
     .mobile-nav-item.active {
-        box-shadow: inset 3px 0 0 #8d2634;
+        box-shadow: inset 3px 0 0 #a72537;
     }
 
     .mobile-dropdown-btn>i:last-child {
@@ -3773,14 +3773,14 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
     .mobile-submenu .edukasi-submenu-item i {
         width: 18px;
         text-align: center;
-        color: #8d2634;
+        color: #a72537;
     }
 
     .mobile-submenu .tentang-submenu-item:hover,
     .mobile-submenu .prosedur-submenu-item:hover,
     .mobile-submenu .edukasi-submenu-item:hover {
         background: #f8eef0;
-        color: #8d2634;
+        color: #a72537;
         padding-left: 11px;
     }
 
@@ -3807,13 +3807,13 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
 
     body.nav-dark-mode .mobile-nav-item:hover,
     body.nav-dark-mode .mobile-nav-item.active {
-        background: #35282c;
-        color: #efb9c1;
+        background: #a72537;
+        color: #a72537;
     }
 
     body.nav-dark-mode .mobile-nav-item>i,
     body.nav-dark-mode .mobile-nav-item>span>i {
-        color: #e4a3ad;
+        color: #a72537;
     }
 
     body.nav-dark-mode .mobile-submenu {
@@ -3829,8 +3829,8 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
     body.nav-dark-mode .mobile-submenu .tentang-submenu-item:hover,
     body.nav-dark-mode .mobile-submenu .prosedur-submenu-item:hover,
     body.nav-dark-mode .mobile-submenu .edukasi-submenu-item:hover {
-        background: #35282c;
-        color: #efb9c1;
+        background: #a72537;
+        color: #a72537;
     }
 }
 
@@ -3858,8 +3858,8 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
 /* DAY MODE — hover & active sama-sama merah transparan */
 .top-nav .nav-item:hover,
 .top-nav .nav-item.active {
-    background: rgba(141, 38, 52, 0.10) !important;
-    color: #8d2634 !important;
+    background: rgba(167, 37, 55, 0.10) !important;
+    color: #a72537 !important;
 }
 
 /* Icon mengikuti warna state */
@@ -3869,7 +3869,7 @@ body.nav-dark-mode .top-nav .top-submenu .analisis-submenu-item i {
 .top-nav .nav-item.active .nav-item-label>i,
 .top-nav .nav-item:hover .dropdown-arrow,
 .top-nav .nav-item.active .dropdown-arrow {
-    color: #8d2634 !important;
+    color: #a72537 !important;
 }
 
 
@@ -3881,8 +3881,8 @@ body.nav-dark-mode .top-nav .nav-item {
 /* NIGHT MODE — hover & active sama-sama merah transparan */
 body.nav-dark-mode .top-nav .nav-item:hover,
 body.nav-dark-mode .top-nav .nav-item.active {
-    background: rgba(141, 38, 52, 0.24) !important;
-    color: #efb9c1 !important;
+    background: rgba(167, 37, 55, 0.24) !important;
+    color: #a72537 !important;
 }
 
 /* Icon mengikuti warna state */
@@ -3892,7 +3892,7 @@ body.nav-dark-mode .top-nav .nav-item.active>i,
 body.nav-dark-mode .top-nav .nav-item.active .nav-item-label>i,
 body.nav-dark-mode .top-nav .nav-item:hover .dropdown-arrow,
 body.nav-dark-mode .top-nav .nav-item.active .dropdown-arrow {
-    color: #efb9c1 !important;
+    color: #a72537 !important;
 }
 
 /* Tidak memakai garis bawah pada active mode malam */
@@ -3908,8 +3908,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .mobile-nav-item:hover,
     .mobile-nav-item.active {
-        background: rgba(141, 38, 52, 0.10) !important;
-        color: #8d2634 !important;
+        background: rgba(167, 37, 55, 0.10) !important;
+        color: #a72537 !important;
         box-shadow: none !important;
     }
 
@@ -3917,7 +3917,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .mobile-nav-item:hover>span>i,
     .mobile-nav-item.active>i,
     .mobile-nav-item.active>span>i {
-        color: #8d2634 !important;
+        color: #a72537 !important;
     }
 
     body.nav-dark-mode .mobile-nav-item {
@@ -3926,8 +3926,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     body.nav-dark-mode .mobile-nav-item:hover,
     body.nav-dark-mode .mobile-nav-item.active {
-        background: rgba(141, 38, 52, 0.24) !important;
-        color: #efb9c1 !important;
+        background: rgba(167, 37, 55, 0.24) !important;
+        color: #a72537 !important;
         box-shadow: none !important;
     }
 
@@ -3935,7 +3935,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     body.nav-dark-mode .mobile-nav-item:hover>span>i,
     body.nav-dark-mode .mobile-nav-item.active>i,
     body.nav-dark-mode .mobile-nav-item.active>span>i {
-        color: #efb9c1 !important;
+        color: #a72537 !important;
     }
 }
 
@@ -3979,12 +3979,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .top-nav .nav-item.active>i,
 .top-nav .nav-item.active .nav-item-label>i,
 .top-nav .nav-item.active .dropdown-arrow {
-    color: #8d2634 !important;
+    color: #a72537 !important;
 }
 
 .top-nav .nav-item:hover,
 .top-nav .nav-item.active {
-    background: rgba(141, 38, 52, 0.10) !important;
+    background: rgba(167, 37, 55, 0.10) !important;
 }
 
 
@@ -4014,12 +4014,12 @@ body.nav-dark-mode .top-nav .nav-item.active .nav-item-label>span,
 body.nav-dark-mode .top-nav .nav-item.active>i,
 body.nav-dark-mode .top-nav .nav-item.active .nav-item-label>i,
 body.nav-dark-mode .top-nav .nav-item.active .dropdown-arrow {
-    color: #efb9c1 !important;
+    color: #a72537 !important;
 }
 
 body.nav-dark-mode .top-nav .nav-item:hover,
 body.nav-dark-mode .top-nav .nav-item.active {
-    background: rgba(141, 38, 52, 0.24) !important;
+    background: rgba(167, 37, 55, 0.24) !important;
 }
 
 body.nav-dark-mode .top-nav .nav-item.active::after {
@@ -4044,12 +4044,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .mobile-nav-item.active>i,
     .mobile-nav-item:hover>span>i,
     .mobile-nav-item.active>span>i {
-        color: #8d2634 !important;
+        color: #a72537 !important;
     }
 
     .mobile-nav-item:hover,
     .mobile-nav-item.active {
-        background: rgba(141, 38, 52, 0.10) !important;
+        background: rgba(167, 37, 55, 0.10) !important;
         box-shadow: none !important;
     }
 
@@ -4068,12 +4068,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     body.nav-dark-mode .mobile-nav-item.active>i,
     body.nav-dark-mode .mobile-nav-item:hover>span>i,
     body.nav-dark-mode .mobile-nav-item.active>span>i {
-        color: #efb9c1 !important;
+        color: #a72537 !important;
     }
 
     body.nav-dark-mode .mobile-nav-item:hover,
     body.nav-dark-mode .mobile-nav-item.active {
-        background: rgba(141, 38, 52, 0.24) !important;
+        background: rgba(167, 37, 55, 0.24) !important;
         box-shadow: none !important;
     }
 }
@@ -4145,7 +4145,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
             rgba(0, 168, 79, 0.15),
             transparent 30%),
         radial-gradient(circle at 5% 85%,
-            rgba(190, 36, 44, 0.12),
+            rgba(167, 37, 55, 0.12),
             transparent 32%),
         linear-gradient(115deg,
             #ffffff 0%,
@@ -4276,8 +4276,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         radial-gradient(circle,
-            rgba(190, 36, 44, 0.22) 0%,
-            rgba(190, 36, 44, 0.08) 42%,
+            rgba(167, 37, 55, 0.22) 0%,
+            rgba(167, 37, 55, 0.08) 42%,
             transparent 72%);
 
     filter: blur(12px);
@@ -4358,8 +4358,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .dashboard-page .hero-candlestick-bg .candle.down path {
-    stroke: #bd242c;
-    fill: rgba(189, 36, 44, 0.10);
+    stroke: #a72537;
+    fill: rgba(167, 37, 55, 0.10);
 }
 
 .dashboard-page .hero-candlestick-bg .chart-trend {
@@ -4547,7 +4547,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .dashboard-hero h1 span {
-    color: #bd242c;
+    color: #a72537;
 }
 
 
@@ -4784,7 +4784,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     right: 90px;
 
     border-color:
-        rgba(190, 36, 44, 0.13);
+        rgba(167, 37, 55, 0.13);
 }
 
 .hero-circle-three {
@@ -4828,8 +4828,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         radial-gradient(ellipse,
-            rgba(212, 166, 45, 0.24),
-            rgba(212, 166, 45, 0.08) 42%,
+            rgba(167, 37, 55, 0.24),
+            rgba(167, 37, 55, 0.08) 42%,
             transparent 72%);
 
     filter: blur(18px);
@@ -5096,10 +5096,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     top: 370px;
     right: 92px;
 
-    background: #bd242c;
+    background: #a72537;
 
     box-shadow:
-        0 0 0 6px rgba(189, 36, 44, 0.08);
+        0 0 0 6px rgba(167, 37, 55, 0.08);
 }
 
 .hero-dot-three {
@@ -5126,8 +5126,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         linear-gradient(90deg,
-            #bd242c 0%,
-            #bd242c 26%,
+            #a72537 0%,
+            #a72537 26%,
             #00a84f 57%,
             #00a84f 100%);
 
@@ -5385,7 +5385,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         radial-gradient(circle,
-            rgba(198, 40, 40, 0.08),
+            rgba(167, 37, 55, 0.08),
             transparent 70%);
 
     pointer-events: none;
@@ -5480,7 +5480,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .dashboard-page .market-heading h2 span {
 
-    color: #c62828;
+    color: #a72537;
 
 }
 
@@ -5751,9 +5751,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 7px;
 
     background:
-        rgba(198, 40, 40, 0.07);
+        rgba(167, 37, 55, 0.07);
 
-    color: #a62128;
+    color: #a72537;
 
     font-size: 8px;
 
@@ -6037,7 +6037,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         linear-gradient(90deg,
-            #c62828,
+            #a72537,
             #00a84f);
 
 }
@@ -6733,9 +6733,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         #00a84f;
 
     font-family:
-        Georgia,
-        "Times New Roman",
-        serif;
+        Arial, sans-serif;
 
     font-size:
         11px;
@@ -6757,9 +6755,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         #222222;
 
     font-family:
-        Georgia,
-        "Times New Roman",
-        serif;
+        Arial, sans-serif;
 
     font-size:
         26px;
@@ -6840,10 +6836,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         10px;
 
     background:
-        rgba(189, 36, 44, 0.08);
+        rgba(167, 37, 55, 0.08);
 
     color:
-        #bd242c;
+        #a72537;
 
     font-size:
         10px;
@@ -7005,10 +7001,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         9px;
 
     background:
-        rgba(189, 36, 44, 0.08);
+        rgba(167, 37, 55, 0.08);
 
     color:
-        #bd242c;
+        #a72537;
 
     font-size:
         10px;
@@ -7222,7 +7218,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     width: 100%;
     height: 3px;
 
-    background: #8d2634;
+    background: #a72537;
 }
 
 /* ============================================================
@@ -7314,7 +7310,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     gap: 6px;
 
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 500;
 
@@ -7337,8 +7333,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 
 .top-nav .nav-item:hover {
-    color: #8d2634;
-    background: rgba(141, 38, 52, 0.04);
+    color: #a72537;
+    background: rgba(167, 37, 55, 0.04);
 }
 
 /* ============================================================
@@ -7346,7 +7342,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 
 .top-nav .nav-item.active {
-    color: #8d2634;
+    color: #a72537;
     background: transparent;
 }
 
@@ -7369,7 +7365,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 3px 3px 0 0;
 
-    background: #8d2634;
+    background: #a72537;
 
     opacity: 0;
 
@@ -7437,7 +7433,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .top-nav .nav-item:hover .dropdown-arrow,
 .top-nav .nav-item.active .dropdown-arrow {
-    color: #8d2634;
+    color: #a72537;
 }
 
 .top-nav .dropdown-arrow.rotated {
@@ -7519,7 +7515,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     color: #333333 !important;
 
-    font-family: 'arial', sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 18px;
     font-weight: 500;
 
@@ -7543,7 +7539,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background: #f8eef0;
 
-    color: #8d2634 !important;
+    color: #a72537 !important;
 }
 
 /* ============================================================
@@ -7567,16 +7563,16 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .top-nav .top-submenu a:hover,
 .top-nav .top-submenu a:focus {
-    color: #8d2634 !important;
+    color: #a72537 !important;
 }
 
 .top-nav .top-submenu a:active {
-    color: #8d2634 !important;
+    color: #a72537 !important;
 }
 
 .top-nav .top-submenu a:focus-visible {
-    color: #8d2634 !important;
-    outline: 2px solid #8d2634;
+    color: #a72537 !important;
+    outline: 2px solid #a72537;
     outline-offset: -2px;
 }
 
@@ -7632,7 +7628,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .mobile-menu-toggle:hover {
-    color: #8d2634;
+    color: #a72537;
 
     background: #f8eef0;
 
@@ -7767,7 +7763,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
         color: #222222;
 
-        font-family: 'arial', sans-serif;
+        font-family: Arial, sans-serif;
         font-size: 18px;
         font-weight: 500;
 
@@ -7780,7 +7776,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .mobile-nav-item:hover,
     .mobile-nav-item.active {
-        color: #8d2634;
+        color: #a72537;
         background: #f8eef0;
     }
 
@@ -7797,7 +7793,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
         border-radius: 0 3px 3px 0;
 
-        background: #8d2634;
+        background: #a72537;
 
         opacity: 0;
 
@@ -7839,7 +7835,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .mobile-nav-dropdown .mobile-nav-item:hover .bi-chevron-down,
     .mobile-nav-dropdown .mobile-nav-item.active .bi-chevron-down {
-        color: #8d2634;
+        color: #a72537;
     }
 
     .mobile-nav-dropdown .bi-chevron-down.rotated {
@@ -7885,7 +7881,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .mobile-submenu a[aria-current="page"] {
         background: #f8eef0;
 
-        color: #8d2634 !important;
+        color: #a72537 !important;
     }
 
 }
@@ -8751,7 +8747,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     outline: none;
     background: #fff;
     color: var(--text);
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 14px;
     transition: .2s ease;
 }
@@ -8786,7 +8782,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 5px;
     background: var(--green);
     color: #fff;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 14px;
     font-weight: 700;
     cursor: pointer;
@@ -8921,8 +8917,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .rekening-page {
     font-family: Arial, sans-serif;
-    --maroon: #8b2433;
-    --maroon-dark: #711b28;
+    --maroon: #a72537;
+    --maroon-dark: #a72537;
     --maroon-soft: #f8eef0;
     --green: #3d6b57;
     --green-dark: #315744;
@@ -8975,7 +8971,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-bottom: 14px;
     border-radius: 30px;
     background: var(--maroon-soft);
-    border: 1px solid rgba(139, 36, 51, .10);
+    border: 1px solid rgba(167, 37, 55, .10);
     color: var(--maroon);
     font-size: 10px;
     font-weight: 800;
@@ -9054,7 +9050,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     justify-content: center;
     border-radius: 12px;
     background: var(--maroon-soft);
-    border: 1px solid rgba(139, 36, 51, .09);
+    border: 1px solid rgba(167, 37, 55, .09);
     color: var(--maroon);
     font-size: 17px;
     font-weight: 900;
@@ -9257,8 +9253,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .withdrawal-page {
     font-family: Arial, sans-serif;
-    --maroon: #8b2532;
-    --maroon-dark: #681a25;
+    --maroon: #a72537;
+    --maroon-dark: #a72537;
     --maroon-soft: #f9eef0;
     --maroon-line: #ead2d6;
     --green: #34715b;
@@ -9868,8 +9864,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .transaction-page {
     font-family: Arial, sans-serif;
-    --red: #8b2532;
-    --red-dark: #6f1d29;
+    --red: #a72537;
+    --red-dark: #a72537;
     --red-soft: #f8eef0;
     --red-border: #ead4d8;
     --green: #2f6b57;
@@ -10424,8 +10420,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .online-page {
     font-family: Arial, sans-serif;
-    --red: #8b2532;
-    --red-dark: #701c28;
+    --red: #a72537;
+    --red-dark: #a72537;
     --red-light: #f8eef0;
     --red-border: #ead4d8;
     --green: #2f6b57;
@@ -11232,15 +11228,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     ========================================================= */
 
 .edu-page {
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
 
     --green: #176b4d;
     --green-dark: #124f39;
     --green-light: #23805d;
     --green-soft: #eaf5ef;
 
-    --red: #8d2634;
-    --red-dark: #721d29;
+    --red: #a72537;
+    --red-dark: #a72537;
     --red-soft: #faeeee;
 
     --text: #252525;
@@ -11263,7 +11259,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .edu-page input,
 .edu-page textarea,
 .edu-page select {
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
 
 }
 
@@ -11288,7 +11284,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .faq-list,
 .faq-question,
 .faq-answer {
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 
@@ -11367,7 +11363,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     width: 110px;
     height: 110px;
 
-    border: 21px solid rgba(141, 38, 52, .16);
+    border: 21px solid rgba(167, 37, 55, .16);
 
     border-radius: 50%;
 
@@ -11422,7 +11418,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     color: #fff;
 
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
 
     font-size: 42px;
 
@@ -11833,7 +11829,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .jurusan-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 18px 38px rgba(25, 55, 43, .12);
-    border-color: rgba(141, 38, 52, .25);
+    border-color: rgba(167, 37, 55, .25);
 }
 
 .jurusan-content {
@@ -11963,7 +11959,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .jurusan-close:hover {
@@ -12067,10 +12063,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     padding: 20px;
     overflow: hidden;
     scroll-snap-align: start;
-    border: 1px solid #71313d;
+    border: 1px solid #a72537;
     border-radius: 14px;
-    background: #681f30;
-    box-shadow: 0 5px 18px rgba(50, 10, 20, 0.12);
+    background: #a72537;
+    box-shadow: 0 5px 18px rgba(167, 37, 55, 0.12);
 }
 
 /* ============================================================
@@ -12114,7 +12110,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .experience-card-identity small {
     display: block;
     margin-bottom: 7px;
-    color: #f2b8c2;
+    color: #a72537;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -12168,7 +12164,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border: 1px solid #e9b7c1;
     border-radius: 6px;
     background: #f5e5e8;
-    color: #681f30;
+    color: #a72537;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -12342,7 +12338,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         radial-gradient(
             circle at 0% 0%,
-            rgba(141, 38, 52, 0.10),
+            rgba(167, 37, 55, 0.10),
             transparent 35%
         ),
         radial-gradient(
@@ -12355,7 +12351,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     color: #252525;
     text-align: center;
 
-    box-shadow: 0 12px 35px rgba(90, 35, 42, 0.08);
+    box-shadow: 0 12px 35px rgba(167, 37, 55, 0.08);
 }
 
 /* Aksen dekoratif */
@@ -12376,7 +12372,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     top: -105px;
     left: -65px;
 
-    background: rgba(141, 38, 52, 0.09);
+    background: rgba(167, 37, 55, 0.09);
 }
 
 .magang-cta-content::after {
@@ -12399,7 +12395,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 30px;
 
     background: #f7e4e4;
-    color: #a12638;
+    color: #a72537;
 
     font-size: 12px;
     font-weight: 800;
@@ -12410,7 +12406,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .magang-cta-content h2 {
     margin: 0 0 16px;
 
-    color: #8d2634;
+    color: #a72537;
 
     font-size: 34px;
     font-weight: 800;
@@ -12460,7 +12456,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border: 2px solid transparent;
     border-radius: 50px;
 
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 14px;
     font-weight: 800;
     line-height: 1.4;
@@ -12501,19 +12497,19 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* Tombol Email */
 .magang-cta-btn.email {
     background: #ffffff;
-    border-color: #a12638;
-    color: #8d2634;
+    border-color: #a72537;
+    color: #a72537;
 
-    box-shadow: 0 6px 15px rgba(141, 38, 52, 0.08);
+    box-shadow: 0 6px 15px rgba(167, 37, 55, 0.08);
 }
 
 .magang-cta-btn.email:hover {
-    background: #8d2634;
-    border-color: #8d2634;
+    background: #a72537;
+    border-color: #a72537;
     color: #ffffff;
 
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(141, 38, 52, 0.18);
+    box-shadow: 0 10px 22px rgba(167, 37, 55, 0.18);
 }
 
 /* Tampilan HP */
@@ -12596,7 +12592,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .kegiatan-intro-label {
     margin-bottom: 13px;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 12px;
     font-weight: 700;
@@ -12634,7 +12630,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin: 30px auto;
 
-    background: #c62828;
+    background: #a72537;
 }
 
 
@@ -12738,6 +12734,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-top: 55px;
     padding: 10px 0 60px;
 }
+
 
 
 /* ============================================================
@@ -12901,7 +12898,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .literasi-card:nth-child(2) .literasi-card-icon {
     background: #faeeee;
 
-    color: #8d2634;
+    color: #a72537;
 }
 
 
@@ -12924,7 +12921,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card:nth-child(2) .literasi-card-category {
-    color: #8d2634;
+    color: #a72537;
 }
 
 
@@ -12937,7 +12934,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     color: #202522;
 
-    font-family: 'Arial', sans-serif !important;
+    font-family: Arial, sans-serif;
 
     font-size: 23px;
 
@@ -13001,7 +12998,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card:nth-child(2) .literasi-card-info i {
-    color: #8d2634;
+    color: #a72537;
 }
 
 
@@ -13036,11 +13033,11 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card:nth-child(2) .literasi-card-link {
-    color: #8d2634;
+    color: #a72537;
 }
 
 .literasi-card:nth-child(2) .literasi-card-link:hover {
-    color: #721d29;
+    color: #a72537;
 }
 
 
@@ -13065,7 +13062,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card:nth-child(2)::before {
-    background: #8d2634;
+    background: #a72537;
 }
 
 
@@ -13092,7 +13089,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card:nth-child(2)::after {
-    border-color: rgba(141, 38, 52, .035);
+    border-color: rgba(167, 37, 55, .035);
 }
 
 
@@ -13385,7 +13382,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 10px;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 12px;
 
@@ -13462,7 +13459,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .kegiatan-info-item i {
     width: 17px;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 14px;
 }
@@ -13489,7 +13486,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background: transparent;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 13px;
 
@@ -13563,9 +13560,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .kegiatan-back:hover {
-    border-color: #c62828;
+    border-color: #a72537;
 
-    color: #c62828;
+    color: #a72537;
 }
 
 
@@ -13689,7 +13686,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 9px;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 12px;
 
@@ -13751,7 +13748,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .kegiatan-detail-info-item i {
     width: 18px;
 
-    color: #c62828;
+    color: #a72537;
 
     font-size: 15px;
 }
@@ -14007,7 +14004,7 @@ body.literasi-modal-open {
 
 .literasi-modal-close:hover {
     transform: rotate(90deg);
-    background: #c62828;
+    background: #a72537;
 }
 
 .literasi-modal-image-wrap {
@@ -15067,7 +15064,7 @@ body {
 ========================================= */
 
 .literasi-header .literasi-label {
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: arial, sans-serif;
     font-weight: arial, sans-serif;
     color: #fff;
@@ -15689,7 +15686,7 @@ body {
 }
 
 .news-page .news-breadcrumb .current {
-    color: #8d2634;
+    color: #a72537;
     font-weight: 700;
 }
 
@@ -15739,7 +15736,7 @@ body {
     outline: none;
     background: transparent;
     color: #202421;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 13px;
 }
 
@@ -15760,7 +15757,7 @@ body {
 }
 
 .news-page .news-search-clear:hover {
-    color: #8d2634;
+    color: #a72537;
 }
 
 .news-page .news-search button {
@@ -15770,7 +15767,7 @@ body {
     border: 0;
     background: #00a84f;
     color: #ffffff;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -16060,7 +16057,7 @@ body:has(.edu-page) {
     border-radius: 7px;
     background: #ffffff;
     color: #28794a;
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -16097,7 +16094,7 @@ body:has(.edu-page) {
     border-radius: 7px;
     background: #ffffff;
     color: #28794a;
-    font-family: arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -16470,13 +16467,22 @@ body:has(.edu-page) {
 }
 
 /* Kindship: narasi zigzag dalam satu halaman */
+
 .kindship-zigzag {
-    width: min(100%, 1000px);
+    width: min(100%, 1100px);
     margin: 34px auto 10px;
+    padding: 35px;
     display: flex;
     flex-direction: column;
     gap: 34px;
+
+    /* WADAH UTAMA */
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
+    box-sizing: border-box;
 }
+
 
 .kindship-zigzag-item {
     display: grid;
@@ -16541,6 +16547,8 @@ body:has(.edu-page) {
     object-fit: cover;
 }
 
+
+
 @media (max-width: 900px) {
     #detail-literasi .literasi-activity-grid {
         width: min(calc(100% - 40px), 720px);
@@ -16591,7 +16599,9 @@ body:has(.edu-page) {
     .kindship-zigzag {
         width: calc(100% - 32px);
         margin-top: 25px;
+        padding: 18px;
         gap: 28px;
+        border-radius: 14px;
     }
 
     .kindship-zigzag-item,
@@ -16801,7 +16811,7 @@ body:has(.edu-page) {
     padding: 13px 22px;
     border: none;
     border-radius: 8px;
-    background: #b5121b;
+    background: #a72537;
     color: #fff;
     font-size: 14px;
     font-weight: 600;
@@ -16810,9 +16820,9 @@ body:has(.edu-page) {
 }
 
 .lowongan-apply-button:hover {
-    background: #8f0d15;
+    background: #a72537;
     transform: translateY(-2px);
-    box-shadow: 0 5px 14px rgba(181, 18, 27, 0.2);
+    box-shadow: 0 5px 14px rgba(167, 37, 55, 0.2);
 }
 
 /* Latar belakang modal */
@@ -16885,7 +16895,7 @@ body:has(.edu-page) {
 }
 
 .lowongan-modal-close:hover {
-    background: #b5121b;
+    background: #a72537;
     color: #fff;
 }
 
@@ -16893,7 +16903,7 @@ body:has(.edu-page) {
 .lowongan-eyebrow {
     display: inline-block;
     margin-bottom: 10px;
-    color: #b5121b;
+    color: #a72537;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -16937,15 +16947,15 @@ body:has(.edu-page) {
     outline: none;
     background: #fff;
     color: #333;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 14px;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 #lowonganApplyForm input:focus,
 #lowonganApplyForm select:focus {
-    border-color: #b5121b;
-    box-shadow: 0 0 0 3px rgba(181, 18, 27, 0.09);
+    border-color: #a72537;
+    box-shadow: 0 0 0 3px rgba(167, 37, 55, 0.09);
 }
 
 #lowonganApplyForm input::placeholder {
@@ -17001,7 +17011,7 @@ body:has(.edu-page) {
 }
 
 .lowongan-apply-button {
-    background: #b5121b !important;
+    background: #a72537 !important;
     color: white !important;
     padding: 14px 22px !important;
     border-radius: 8px !important;
@@ -17052,7 +17062,7 @@ body:has(.edu-page) {
     padding: 6px 11px;
     border-radius: 5px;
     background: #fff0f0;
-    color: #b5121b;
+    color: #a72537;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -17086,7 +17096,7 @@ body:has(.edu-page) {
     padding: 12px 16px;
     border: none;
     border-radius: 8px;
-    background: #b5121b;
+    background: #a72537;
     color: #fff;
     font-size: 13px;
     font-weight: 600;
@@ -17095,7 +17105,7 @@ body:has(.edu-page) {
 }
 
 .lowongan-card button:hover {
-    background: #8f0d15;
+    background: #a72537;
 }
 
 
@@ -17131,7 +17141,7 @@ body:has(.edu-page) {
     margin-bottom: 12px;
     border-radius: 5px;
     background: #fff0f0;
-    color: #b5121b;
+    color: #a72537;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -17152,7 +17162,7 @@ body:has(.edu-page) {
 #lowonganDetailBody h3 {
     margin: 27px 0 10px;
     padding-left: 12px;
-    border-left: 3px solid #b5121b;
+    border-left: 3px solid #a72537;
     color: #292929;
     font-size: 17px;
     font-weight: 700;
@@ -17206,4 +17216,165 @@ body:has(.edu-page) {
 #lowonganHeader[hidden],
 #lowonganDetail[hidden] {
     display: none !important;
+}
+
+
+
+/* =========================================
+   JUDUL LOWONGAN PEKERJAAN
+========================================= */
+
+.lowongan-heading .lowongan-eyebrow {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.lowongan-heading h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.lowongan-heading p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* =========================================================
+   BANNER KINDSHIP TEAM
+========================================================= */
+
+.kindship-banner {
+    width: min(100%, 1100px);
+    margin: 25px auto 35px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.kindship-banner-image {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.kindship-banner-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.kindship-banner-content {
+    padding: 25px 30px 28px;
+    text-align: center;
+}
+
+.kindship-banner-content span {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #a87924;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.kindship-banner-content h2 {
+    margin: 0 0 10px;
+    color: #263b2c;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.kindship-banner-content p {
+    margin: 0;
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .kindship-banner {
+        margin: 20px auto 25px;
+        border-radius: 14px;
+    }
+
+    .kindship-banner-image {
+        height: 220px;
+    }
+
+    .kindship-banner-content {
+        padding: 22px 18px;
+    }
+
+    .kindship-banner-content h2 {
+        font-size: 24px;
+    }
+
+    .kindship-banner-content p {
+        font-size: 13px;
+    }
+}
+
+/* ============================================================
+   GLOBAL FONT: ARIAL
+   ============================================================ */
+html,
+body {
+    font-family: Arial, sans-serif !important;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: Arial, sans-serif !important;
+}
+
+
+/* Mengatur jarak judul dan deskripsi banner literasi */
+.literasi-banner-content h2 {
+    margin-bottom: 12px !important;
+}
+
+.literasi-banner-content p {
+    margin-top: 0 !important;
+}
+
+/* PERBAIKAN JARAK JUDUL DAN DESKRIPSI DETAIL LITERASI */
+
+/* Hilangkan ruang metadata yang kosong */
+#detail-literasi .literasi-detail-meta:empty {
+    display: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Rapikan jarak judul */
+#detail-literasi .literasi-detail-page-content h2 {
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+}
+
+/* Rapikan jarak paragraf pertama */
+#detail-literasi .literasi-article-body {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+#detail-literasi .literasi-article-body > p:first-child {
+    margin-top: 0 !important;
+}
+
+/* Warna tulisan AVENGERS TEAM pada banner Kindship */
+.kindship-banner-content span {
+    color: #a72537 !important;
 }

@@ -308,18 +308,41 @@
     </section>
 
     {{-- =====================================================
-        DETAIL KINDSHIP TEAM
+    DETAIL KINDSHIP TEAM
     ====================================================== --}}
     <section class="materi-detail" id="detail-kindship">
         <div class="edu-container">
             <div class="kindship-page">
-                <div class="kindship-heading">
-                    <span class="kindship-eyebrow">AVENGERS TEAM</span>
-                    <h2>Kindship Team</h2>
-                    <p>Galeri momen kebersamaan dan aktivitas internal Avengers Team.</p>
+
+                {{-- BANNER KINDSHIP TEAM --}}
+                <div class="kindship-banner">
+
+                    <div class="kindship-banner-image">
+                        <img
+                            src="{{ asset('images/kindship/kindship-banner.jpg') }}"
+                            alt="Kebersamaan Avengers Team"
+                        >
+                    </div>
+
+                    <div class="kindship-banner-content">
+                        <span>AVENGERS TEAM</span>
+
+                        <h2>Kindship Team</h2>
+
+                        <p>
+                            Galeri momen kebersamaan dan aktivitas internal Avengers Team.
+                        </p>
+                    </div>
+
                 </div>
+
+                {{-- GALERI KINDSHIP TEAM --}}
                 <div class="kindship-zigzag" id="kindshipGallery"></div>
-                <p class="kindship-empty" id="kindshipEmpty">Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.</p>
+
+                <p class="kindship-empty" id="kindshipEmpty">
+                    Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.
+                </p>
+
             </div>
         </div>
     </section>
@@ -2383,6 +2406,7 @@ dataLiterasi.forEach(function(item) {
 const nomorWhatsAppLowongan = '6285185297662';
 
 const dataLowongan = [
+    
     {
         id: 'consultant-staff',
         title: 'Consultant Staff',
@@ -2390,27 +2414,24 @@ const dataLowongan = [
         location: 'Semarang, Jawa Tengah',
         date: 'Lowongan Tersedia',
 
-        intro: 'PT Rifan Financindo Berjangka merupakan perusahaan yang bergerak di bidang perdagangan berjangka komoditi. Consultant Staff bertugas mencari dan melayani calon nasabah serta memberikan informasi mengenai perusahaan dan layanan yang tersedia.',
+        intro: 'PT Rifan Financindo merupakan perusahaan yang bergerak di bidang perdagangan berjangka komoditi. Consultant Staff berperan melayani calon nasabah serta memberikan informasi mengenai perusahaan dan layanan yang tersedia.',
 
-        description: 'Bertanggung jawab dalam mencari, menjalin komunikasi, dan melayani calon nasabah. Posisi ini juga membantu memperkenalkan profil perusahaan serta memberikan informasi terkait layanan perusahaan.',
+        description: 'Bertanggung jawab dalam menjalin komunikasi dan melayani calon nasabah, membantu memberikan informasi terkait profil perusahaan dan layanan yang tersedia, serta menjalin dan menjaga hubungan baik dengan nasabah.',
 
         requirements: [
-            'Pendidikan minimal D3/S1 semua jurusan.',
             'Pria dan wanita.',
-            'Usia minimal 18 tahun dan maksimal 45 tahun.',
-            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
+            'Pendidikan minimal D3/S1 semua jurusan.',
+            'Tidak ada batasan usia.',
+            'Terbuka untuk fresh graduate.',
             'Memiliki kemampuan komunikasi yang baik.',
-            'Percaya diri dan memiliki kemauan untuk belajar.',
-            'Mampu bekerja secara individu maupun dalam tim.',
-            'Bersedia ditempatkan di Semarang.'
+            'Bersedia ditempatkan di Semarang.',
+            'Melengkapi CV dan surat lamaran beserta fotokopi KTP, KK, ijazah, dan pas foto ukuran 4x6 sebanyak 1 lembar.'
         ],
 
         responsibilities: [
-            'Mencari dan menjalin komunikasi dengan calon nasabah.',
-            'Memperkenalkan profil perusahaan dan layanan yang tersedia.',
-            'Memberikan informasi kepada calon nasabah.',
+            'Membantu memberikan informasi terkait profil perusahaan dan layanan yang tersedia.',
             'Menjalin dan menjaga hubungan baik dengan nasabah.',
-            'Melakukan tindak lanjut komunikasi dengan calon nasabah.'
+            'Bertanggung jawab dalam menjalin komunikasi dan melayani calon nasabah.'
         ]
     },
 
@@ -2423,29 +2444,28 @@ const dataLowongan = [
 
         intro: 'Administration Staff berperan dalam mendukung kegiatan operasional kantor melalui pengelolaan data, dokumen, dan administrasi perusahaan.',
 
-        description: 'Bertanggung jawab membantu proses administrasi agar kegiatan operasional kantor berjalan dengan tertib dan terorganisir.',
+        description: 'Bertanggung jawab dalam melakukan pengolahan data secara akurat, melayani, mengolah, dan memeriksa reporting yang dikirimkan kepada customer, mencari informasi data reporting, serta memasukkan data dan informasi ke dalam database perusahaan.',
 
         requirements: [
-            'Pendidikan minimal SMA/SMK.',
-            'Pria dan wanita.',
-            'Usia minimal 18 tahun dan maksimal 45 tahun.',
-            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
-            'Mampu mengoperasikan komputer.',
-            'Memahami dasar Microsoft Word dan Excel menjadi nilai tambah.',
-            'Teliti, rapi, dan bertanggung jawab.',
-            'Mampu bekerja secara individu maupun dalam tim.',
-            'Bersedia ditempatkan di Semarang.'
+            'Wanita, pendidikan SMA/SMK semua jurusan.',
+            'Menguasai komputer (Microsoft Office).',
+            'Warga Negara Indonesia.',
+            'Terbuka untuk pelamar berpengalaman maupun non-pengalaman.',
+            'Bersedia ditempatkan di Semarang.',
+            'Memiliki ketelitian yang tinggi dan disiplin dalam bekerja.',
+            'Memiliki kartu identitas (KTP/SIM/Paspor).',
+            'Melengkapi CV dan surat lamaran beserta fotokopi KTP, KK, ijazah, dan pas foto ukuran 4x6 sebanyak 1 lembar.'
         ],
 
         responsibilities: [
-            'Melakukan input dan pembaruan data.',
-            'Mengelola dokumen dan arsip administrasi.',
-            'Membantu menyiapkan laporan administrasi.',
-            'Menyiapkan dokumen yang dibutuhkan oleh tim terkait.',
-            'Mendukung kelancaran kegiatan operasional kantor.'
+            'Melakukan pengolahan data secara akurat.',
+            'Melayani, mengolah, dan memeriksa reporting yang dikirimkan kepada customer.',
+            'Mencari informasi data reporting.',
+            'Memasukkan data dan informasi ke dalam database perusahaan.'
         ]
     },
 
+    
     {
         id: 'call-center-officer',
         title: 'Call Center Officer',
@@ -2453,32 +2473,28 @@ const dataLowongan = [
         location: 'Semarang, Jawa Tengah',
         date: 'Lowongan Tersedia',
 
-        intro: 'Call Center Officer berperan dalam menjalin komunikasi melalui telepon dengan calon nasabah serta memberikan informasi mengenai profil dan layanan perusahaan.',
+        intro: 'Call Center Officer berperan dalam menjalin komunikasi melalui telepon dengan customer serta memberikan informasi mengenai profil dan layanan perusahaan.',
 
-        description: 'Bertanggung jawab melakukan komunikasi melalui telepon, menjawab pertanyaan, dan membantu penyampaian informasi kepada calon nasabah.',
+        description: 'Memberikan pelayanan dan informasi secara responsif melalui komunikasi inbound dan outbound kepada customer melalui media telekomunikasi. Inbound merupakan kegiatan menerima panggilan customer yang masuk ke perusahaan, sedangkan outbound merupakan kegiatan menghubungi customer. Posisi ini juga bertugas menyampaikan informasi mengenai fasilitas dan jasa terbaru dari perusahaan.',
 
         requirements: [
-            'Pendidikan minimal SMA/SMK.',
-            'Pria dan wanita.',
-            'Usia minimal 18 tahun dan maksimal 45 tahun.',
-            'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
-            'Memiliki kemampuan komunikasi verbal yang baik.',
-            'Sopan, ramah, dan percaya diri.',
-            'Mampu mengoperasikan telepon dan komputer.',
-            'Teliti dan mampu bekerja dalam tim.',
-            'Bersedia ditempatkan di Semarang.'
+            'Pendidikan SMA/SMK semua jurusan.',
+            'Terbuka untuk fresh graduate.',
+            'Memiliki tutur kata yang baik dan ramah.',
+            'Mampu berkomunikasi dengan baik.',
+            'Memiliki kartu identitas (KTP/SIM/Paspor).',
+            'Melengkapi CV dan surat lamaran beserta fotokopi KTP, KK, ijazah, dan pas foto ukuran 4x6 sebanyak 1 lembar.'
         ],
 
         responsibilities: [
-            'Menghubungi calon nasabah melalui telepon.',
-            'Menyampaikan informasi mengenai profil dan layanan perusahaan.',
-            'Menjawab pertanyaan dari calon nasabah.',
-            'Membantu mengonfirmasi jadwal komunikasi atau pertemuan.',
-            'Mencatat hasil komunikasi dan tindak lanjut.',
-            'Menjaga komunikasi yang ramah dan profesional.'
+            'Memberikan pelayanan dan informasi secara responsif melalui komunikasi inbound dan outbound.',
+            'Menerima setiap panggilan customer yang masuk ke perusahaan (inbound).',
+            'Menghubungi customer melalui telepon (outbound).',
+            'Menyampaikan informasi mengenai profil, fasilitas, dan jasa terbaru dari perusahaan.'
         ]
     },
 
+    
     {
         id: 'schedule-maker',
         title: 'Schedule Maker',
@@ -2486,31 +2502,28 @@ const dataLowongan = [
         location: 'Semarang, Jawa Tengah',
         date: 'Lowongan Tersedia',
 
-        intro: 'Schedule Maker berperan dalam mengatur dan mengoordinasikan jadwal pertemuan antara calon nasabah dengan pihak perusahaan.',
+        intro: 'Schedule Maker berperan dalam mengatur dan mengoordinasikan jadwal pertemuan antara customer dengan pihak perusahaan.',
 
         description: 'Bertanggung jawab menyusun, mengatur, dan memastikan jadwal pertemuan tersampaikan dengan baik kepada pihak-pihak yang berkaitan.',
 
         requirements: [
-            'Pendidikan minimal D3/S1 semua jurusan.',
             'Pria dan wanita.',
-            'Usia minimal 18 tahun dan maksimal 45 tahun.',
+            'Pendidikan minimal D3/S1 semua jurusan.',
             'Terbuka untuk fresh graduate maupun yang sudah berpengalaman.',
             'Memiliki kemampuan komunikasi yang baik.',
             'Mampu mengatur waktu dan menyusun jadwal.',
             'Teliti, disiplin, dan bertanggung jawab.',
-            'Mampu mengoperasikan komputer.',
-            'Bersedia ditempatkan di Semarang.'
+            'Bersedia ditempatkan di Semarang.',
+            'Melengkapi CV dan surat lamaran beserta fotokopi KTP, KK, ijazah, dan pas foto ukuran 4x6 sebanyak 1 lembar.'
         ],
 
         responsibilities: [
-            'Menghubungi calon nasabah untuk mengatur jadwal pertemuan.',
-            'Menyusun dan memperbarui jadwal pertemuan.',
-            'Mengonfirmasi jadwal yang telah disepakati.',
-            'Berkoordinasi dengan konsultan dan pihak terkait.',
-            'Mengingatkan pihak terkait mengenai jadwal pertemuan.',
-            'Menyesuaikan jadwal apabila terdapat perubahan.'
+            'Menyusun dan mengatur jadwal pertemuan antara customer dengan pihak perusahaan.',
+            'Memastikan jadwal pertemuan tersampaikan dengan baik kepada pihak-pihak terkait.',
+            'Mengonfirmasi dan memperbarui jadwal pertemuan apabila terdapat perubahan.'
         ]
-    }
+    },
+
 ];
 
 let lowonganAktif = null;
@@ -2795,17 +2808,21 @@ renderDaftarLowongan();
 // Posisi gambar otomatis bergantian: kanan, kiri, kanan, kiri.
 // =========================================================
 const dataKindship = [
-    // Contoh pengisian:
-    // {
-    //     image: 'kindship-01.jpg',
-    //     title: 'Momen Kebersamaan Avengers Team',
-    //     description: 'Tuliskan cerita singkat mengenai momen kebersamaan ini.'
-    // },
-    // {
-    //     image: 'kindship-02.jpg',
-    //     title: 'Aktivitas Bersama Tim',
-    //     description: 'Tuliskan deskripsi kegiatan atau cerita pada foto ini.'
-    // }
+    {
+        image: 'kindship-01.jpg',
+        title: 'Puncak',
+        description: 'Menikmati perjalanan, menghirup udara segar, dan menyaksikan indahnya pemandangan alam bersama. Bukan cuma soal sampai di puncak, tapi juga tentang kebersamaan, cerita seru, dan pengalaman berharga yang bikin semakin dekat satu sama lain.'
+    },
+    {
+        image: 'kindship-02.jpg',
+        title: 'Billiard',
+        description: 'Menghabiskan waktu bersama dengan bermain billiard sambil seru-seruan dan adu kemampuan memasukkan bola ke lubang. Ada yang serius mengatur strategi, ada juga yang asal pukul tapi tetap percaya diri. Nggak cuma soal siapa yang menang atau kalah, tapi juga tentang canda, tawa, dan kebersamaan yang bikin suasana makin akrab!.'
+    },
+    {
+        image: 'kindship-03.jpg',
+        title: 'Bandung, Kota Kembang',
+        description: 'Menjelajahi Bandung yang punya banyak tempat menarik, mulai dari suasana kota yang ramai, udara sejuk, sampai pemandangan alam yang memanjakan mata. Setiap sudutnya punya cerita, banyak tempat seru untuk dikunjungi, kuliner yang menggugah selera, dan pastinya jadi tempat yang cocok untuk menikmati waktu bersama serta menciptakan pengalaman baru!.'
+    }
 ];
 
 const kindshipGallery = document.getElementById('kindshipGallery');
@@ -2827,6 +2844,8 @@ if (kindshipGallery) {
     }).join('');
     if (kindshipEmpty) kindshipEmpty.hidden = dataKindship.length > 0;
 }
+
+
 
 renderArtikelLiterasi();
 
