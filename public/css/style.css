@@ -374,26 +374,24 @@
 
 /* ============================================================ 01 PROFIL PERUSAHAAN ============================================================ */
 
-/* ============================================================
-   01 PROFIL PERUSAHAAN
-============================================================ */
 
 .profile-section {
-    width: 80%;
-    max-width: 1200px;
+    margin-bottom: 60px;
     box-sizing: border-box;
+    width: 80%;
     margin: 0 auto 35px;
     padding: 30px;
     background: #ffffff;
     border: 3px solid #a72537;
     border-radius: 18px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+
 }
 
 
-/* ============================================================
-   JUDUL SECTION
-============================================================ */
+
+
+/* ============================================================ JUDUL SECTION ============================================================ */
 
 .section-title {
     text-align: center;
@@ -416,13 +414,13 @@
 }
 
 
-/* ============================================================
-   PROFIL
-============================================================ */
+/* ============================================================ PROFIL ============================================================ */
 
 .profile-content {
     width: 100%;
     box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
     margin: 0;
     background: #e5e7eb;
     border-radius: 18px;
@@ -433,16 +431,11 @@
 }
 
 .profile-content p {
-    margin: 0 0 10px;
+    margin-bottom: 18px;
     color: #4b5563;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 17px;
     line-height: 1.8;
-=======
-    font-size: 16px;
-    line-height: 1.5;
->>>>>>> Stashed changes
     text-align: justify;
 }
 
@@ -451,9 +444,8 @@
 }
 
 
-/* ============================================================
-   02 LEGALITAS
-============================================================ */
+/* ============================================================ 02 LEGALITAS ============================================================ */
+
 
 .legalitas-list {
     display: grid;
@@ -461,7 +453,9 @@
     gap: 5px;
     width: 100%;
     box-sizing: border-box;
-    margin: 0 auto;
+    margin: 0 auto ;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .legalitas-item {
@@ -506,29 +500,22 @@
     margin: 0;
     color: #4b5563;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 17px;
     line-height: 1.6;
-=======
-    font-size: 16px;
-    line-height: 1.5;
->>>>>>> Stashed changes
     text-align: justify;
 }
 
 
-/* ============================================================
-   03 PENGHARGAAN
-============================================================ */
+/* ============================================================  03 PENGHARGAAN ============================================================ */
 
 .certificate-wrapper {
     width: 100%;
+
 }
 
 .profile-section:has(.certificate-wrapper) {
     border: none;
 }
-
 
 /* SCROLL HORIZONTAL */
 
@@ -562,7 +549,7 @@
 }
 
 
-/* FOTO SERTIFIKAT */
+/* ============================================================ FOTO SERTIFIKAT ============================================================ */
 
 .certificate-image {
     width: 100%;
@@ -581,7 +568,8 @@
     height: 100%;
     object-fit: contain;
     border-radius: 10px;
-    transition: transform 0.4s ease;
+    transition:
+        transform 0.4s ease;
 }
 
 .certificate-card:hover img {
@@ -589,7 +577,7 @@
 }
 
 
-/* INFORMASI SERTIFIKAT */
+/* ============================================================ INFORMASI SERTIFIKAT ============================================================ */
 
 .certificate-info {
     padding: 12px 5px 5px;
@@ -614,15 +602,7 @@
 }
 
 
-<<<<<<< Updated upstream
 .profile-section>div[style] {
-=======
-/* ============================================================
-   LEMBAGA
-============================================================ */
-
-.profile-section > div[style] {
->>>>>>> Stashed changes
     font-family: Arial, sans-serif;
 }
 
@@ -634,10 +614,7 @@
     padding: 0 !important;
 }
 
-
-/* ============================================================
-   04 AVENGERS TEAM
-============================================================ */
+/* ============================================================ 04 AVENGERS TEAM ============================================================ */
 
 .avengers-team-page {
     width: 100%;
@@ -646,14 +623,14 @@
 }
 
 
-/* JUDUL SECTION AVENGERS */
+/* ============================================================ JUDUL SECTION AVENGERS ============================================================ */
 
 .avengers-team-page .team-section-title {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 80%;
-    max-width: 1200px;
+    width: 100%;
+    max-width: 1000px;
     margin: 0 auto 22px;
     text-align: center;
 }
@@ -668,7 +645,7 @@
 }
 
 
-/* SECTION UMUM */
+/* ============================================================ SECTION UMUM ============================================================ */
 
 .avengers-team-page .team-history,
 .avengers-team-page .team-video,
@@ -678,17 +655,14 @@
 }
 
 
-/* ============================================================
-   THE BEGINNING
-============================================================ */
+/* ============================================================ THE BEGINNING ============================================================ */
 
 .avengers-team-page .history-box {
     display: grid;
     grid-template-columns: 1fr 3fr;
-    width: 80%;
-    max-width: 1200px;
+    width: 100%;
+    max-width: 1250px;
     min-height: 330px;
-    box-sizing: border-box;
     margin: 0 auto;
     overflow: hidden;
     border-radius: 20px;
@@ -697,7 +671,7 @@
 }
 
 
-/* FOTO SEJARAH */
+/* ============================================================ FOTO SEJARAH ============================================================ */
 
 .avengers-team-page .history-photo {
     width: 100%;
@@ -719,7 +693,7 @@
 }
 
 
-/* KONTEN */
+/* ============================================================ KONTEN ============================================================ */
 
 .avengers-team-page .history-content {
     display: flex;
@@ -753,11 +727,7 @@
 .avengers-team-page .history-label {
     display: block;
     margin-bottom: 1px;
-<<<<<<< Updated upstream
     color: #a72537;
-=======
-    color: #c62828;
->>>>>>> Stashed changes
     font-family: Arial, sans-serif;
     font-size: 20px;
     font-weight: 800;
@@ -794,11 +764,7 @@
     margin: 0;
     color: #4b5563;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 17px;
-=======
-    font-size: 16px;
->>>>>>> Stashed changes
     line-height: 1.5;
     text-align: justify;
 }
@@ -809,15 +775,12 @@
 }
 
 
-/* ============================================================
-   05 VIDEO
-============================================================ */
+/* ============================================================ 05 VIDEO ============================================================ */
 
 .avengers-team-page .video-box {
-    width: 80%;
-    max-width: 1200px;
+    width: 100%;
+    max-width: 1050px;
     height: 500px;
-    box-sizing: border-box;
     margin: 0 auto;
     overflow: hidden;
     border-radius: 5px;
@@ -831,25 +794,19 @@
 }
 
 
-/* ============================================================
-   06 ANGGOTA AVENGERS
-============================================================ */
+/* ============================================================ 06 ANGGOTA AVENGERS ============================================================ */
 
 .avengers-team-page .member-list {
     display: flex;
     flex-direction: column;
-    width: 80%;
-    max-width: 1200px;
-    box-sizing: border-box;
+    width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
     gap: 15px;
 }
 
 
-
-/* ============================================================
-   MEMBER CARD - BOX DIPERBESAR
-============================================================ */
+/* ============================================================ MEMBER CARD ============================================================ */
 
 .avengers-team-page .member-item {
     position: relative;
@@ -857,20 +814,16 @@
     align-items: center;
     width: 100%;
     max-width: 100%;
-    min-height: 230px;
+    min-height: 200px;
     box-sizing: border-box;
     margin: 0 auto;
-    padding: 22px;
+    padding: 15px;
     overflow: hidden;
     border-radius: 18px;
     background: #ffffff;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.3s ease;
-=======
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
->>>>>>> Stashed changes
 }
 
 .avengers-team-page .member-item:hover {
@@ -879,16 +832,14 @@
 }
 
 
-/* ============================================================
-   FOTO MEMBER - UKURAN DIPERBESAR
-============================================================ */
+/* ============================================================ FOTO MEMBER ============================================================ */
 
 .avengers-team-page .member-photo {
     flex-shrink: 0;
-    width: 165px;
-    height: 165px;
+    width: 115px;
+    height: 115px;
     overflow: hidden;
-    border-radius: 16px;
+    border-radius: 14px;
     background: #eeeeee;
 }
 
@@ -897,101 +848,49 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
 }
 
 
-/* ============================================================
-   INFO MEMBER
-============================================================ */
+/* ============================================================ INFO MEMBER ============================================================ */
 
 .avengers-team-page .member-info {
     flex: 1;
     min-width: 0;
-<<<<<<< Updated upstream
     padding: 0 20px;
-=======
-    padding: 0 25px;
->>>>>>> Stashed changes
     font-family: Arial, sans-serif;
 }
 
 .avengers-team-page .member-info h3 {
-    margin: 0 0 6px;
+    margin: 0 0 4px;
     color: #202020;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 21px;
-=======
-    font-size: 22px;
->>>>>>> Stashed changes
     font-weight: 800;
+
     line-height: 1.3;
 }
 
 .avengers-team-page .member-position {
     display: block;
-<<<<<<< Updated upstream
     margin-bottom: 8px;
     color: #a72537;
     font-family: Arial, sans-serif;
     font-size: 11px;
-=======
-    margin-bottom: 10px;
-    color: #c62828;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
->>>>>>> Stashed changes
     font-weight: 700;
     line-height: 1.4;
 }
 
 .avengers-team-page .member-info p {
-    max-width: 100%;
+    max-width: 500px;
     margin: 0;
     color: #666666;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 12px;
     line-height: 1.6;
-=======
-    font-size: 16px;
-    line-height: 1.5;
->>>>>>> Stashed changes
 }
 
 
-/* ============================================================
-   RESPONSIVE
-============================================================ */
-
-@media (max-width: 768px) {
-
-    .avengers-team-page .member-item {
-        min-height: 180px;
-        padding: 15px;
-    }
-
-    .avengers-team-page .member-photo {
-        width: 110px;
-        height: 110px;
-    }
-
-    .avengers-team-page .member-info {
-        padding: 0 12px;
-    }
-
-    .avengers-team-page .member-info h3 {
-        font-size: 18px;
-    }
-
-    .avengers-team-page .member-info p {
-        font-size: 14px;
-    }
-}
-
-
-/* BACA SELENGKAPNYA */
+/* ============================================================ BACA SELENGKAPNYA ============================================================ */
 
 .avengers-team-page .member-detail-btn {
     position: absolute;
@@ -1003,11 +902,7 @@
     padding: 0;
     border: none;
     background: transparent;
-<<<<<<< Updated upstream
     color: #a72537;
-=======
-    color: #c62828;
->>>>>>> Stashed changes
     font-family: Arial, sans-serif;
     font-size: 11px;
     font-weight: 800;
@@ -1025,9 +920,7 @@
 }
 
 
-/* ============================================================
-   POPUP MEMBER
-============================================================ */
+/* ============================================================ POPUP MEMBER ============================================================ */
 
 .member-modal {
     position: fixed;
@@ -1056,7 +949,7 @@
 }
 
 
-/* ISI MODAL */
+/* ============================================================ ISI MODAL ============================================================ */
 
 .member-modal-content {
     position: relative;
@@ -1078,7 +971,7 @@
 }
 
 
-/* CLOSE */
+/* ============================================================ CLOSE ============================================================ */
 
 .member-modal-close {
     position: absolute;
@@ -1107,7 +1000,7 @@
 }
 
 
-/* FOTO MODAL */
+/* ============================================================   FOTO MODAL   ============================================================ */
 
 .member-modal .modal-photo {
     width: 100%;
@@ -1123,7 +1016,7 @@
 }
 
 
-/* INFORMASI MODAL */
+/* ============================================================   INFORMASI MODAL   ============================================================ */
 
 .member-modal .modal-info {
     display: flex;
@@ -1144,11 +1037,7 @@
 }
 
 .member-modal .modal-position {
-<<<<<<< Updated upstream
     color: #a72537;
-=======
-    color: #c62828;
->>>>>>> Stashed changes
     font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -1169,96 +1058,20 @@
     padding-right: 12px;
     color: #555555;
     font-family: Arial, sans-serif;
-<<<<<<< Updated upstream
     font-size: 13px;
     line-height: 1.8;
-=======
-    font-size: 16px;
-    line-height: 1.5;
->>>>>>> Stashed changes
     text-align: justify;
-    margin: 0;
 }
 
-.member-modal .modal-description p {
-    margin: 0 0 10px;
-}
-
-.member-modal .modal-description p:last-child {
-    margin-bottom: 0;
-}
-
-.member-modal .modal-description br + br {
+.member-modal .modal-description br+br {
     line-height: 1;
 }
 
 
-/* BODY MODAL */
+/* ============================================================   BODY  MODAL    ============================================================ */
 
 body.modal-open {
     overflow: hidden;
-}
-
-
-/* ============================================================
-   07 RESPONSIVE
-============================================================ */
-
-@media (max-width: 768px) {
-
-    .profile-section:not(.lembaga-section),
-    .avengers-team-page .history-box,
-    .avengers-team-page .video-box,
-    .avengers-team-page .member-list {
-        width: 94%;
-        max-width: 100%;
-    }
-
-    .profile-section:not(.lembaga-section) {
-        padding: 20px;
-    }
-
-    .profile-content {
-        padding: 20px;
-    }
-
-    .profile-content p,
-    .legalitas-item p,
-    .avengers-team-page .history-content p,
-    .avengers-team-page .member-info p,
-    .member-modal .modal-description {
-        font-size: 15px;
-        line-height: 1.5;
-    }
-
-    .avengers-team-page .team-section-title {
-        width: 94%;
-    }
-
-    .avengers-team-page .history-box {
-        grid-template-columns: 1fr;
-    }
-
-    .avengers-team-page .history-photo {
-        min-height: 250px;
-        height: 250px;
-    }
-
-    .avengers-team-page .history-content {
-        padding: 25px;
-    }
-
-    .avengers-team-page .member-item {
-        padding: 15px;
-    }
-
-    .avengers-team-page .member-info {
-        padding: 0 12px;
-    }
-
-    .avengers-team-page .video-box {
-        height: 300px;
-    }
 }
 
 
@@ -12923,7 +12736,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 
-
 /* ============================================================
    HEADER LITERASI
    ============================================================ */
@@ -16734,8 +16546,6 @@ body:has(.edu-page) {
     object-fit: cover;
 }
 
-
-
 @media (max-width: 900px) {
     #detail-literasi .literasi-activity-grid {
         width: min(calc(100% - 40px), 720px);
@@ -17525,15 +17335,6 @@ textarea {
     font-family: Arial, sans-serif !important;
 }
 
-
-/* Mengatur jarak judul dan deskripsi banner literasi */
-.literasi-banner-content h2 {
-    margin-bottom: 12px !important;
-}
-
-.literasi-banner-content p {
-    margin-top: 0 !important;
-}
 
 /* PERBAIKAN JARAK JUDUL DAN DESKRIPSI DETAIL LITERASI */
 
