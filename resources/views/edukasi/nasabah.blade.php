@@ -1352,7 +1352,7 @@
 
 
 
-    margin-bottom: 15px;
+    margin-bottom: 8px;
 
 }
 
@@ -1426,11 +1426,11 @@
 
 .edu-card h3 {
 
-    margin: 0 0 11px;
+    margin: 0 0 8px;
 
 
 
-    font-size: 20px;
+    font-size: 17px;
 
 
 
@@ -1454,7 +1454,7 @@
 
 
 
-    font-size: 14px;
+    font-size: 15px;
 
 
 
@@ -1478,92 +1478,34 @@
 
 
 
-.edu-card-footer {
-
-    margin-top: 22px;
-
-
-
+.edu-card .edu-card-footer {
+    position: static;
+    width: 100%;
+    margin-top: 18px;
     padding-top: 0;
-
-
-
     display: flex;
-
-
-
     align-items: center;
-
-
-
-    justify-content: space-between;
-
+    justify-content: flex-end !important;
 }
-
-
-
-.edu-card-footer-label {
-
-    font-size: 12px;
-
-
-
-    color: #919a95;
-
-}
-
-
 
 .edu-card-button {
-
     border: 0;
-
-
-
     background: transparent;
-
-
-
     color: var(--green);
-
-
-
     font-size: 13px;
-
-
-
     font-weight: 700;
-
-
-
     cursor: pointer;
-
-
-
     padding: 0;
-
 }
-
-
 
 .edu-card-button i {
-
     margin-left: 4px;
-
-
-
     transition: transform .2s ease;
-
 }
-
-
 
 .edu-card:hover .edu-card-button i {
-
     transform: translateX(4px);
-
 }
-
 
 
 
@@ -2490,7 +2432,7 @@ body.edu-modal-open {
 
     .edu-card {
 
-        min-height: 255px;
+        min-height: 210px;
 
     }
 
@@ -2948,14 +2890,6 @@ cursor: zoom-out;
 
 
                         <div class="edu-card-footer">
-
-
-
-                            <span class="edu-card-footer-label">
-
-                                Materi edukasi
-
-                            </span>
 
 
 
