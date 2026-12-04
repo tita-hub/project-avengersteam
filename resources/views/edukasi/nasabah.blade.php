@@ -1816,15 +1816,16 @@
 
 .edu-modal-close {
 
-    position: absolute;
-    
-    right: 18px;
+    /* Tombol tetap menempel di bagian atas area scroll */
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
 
-    top: 18px;
-
+    /* Posisikan di kanan atas tanpa ikut mendorong isi materi */
+    margin-top: -8px;
     margin-left: auto;
-
-
+    margin-right: -24px;
+    margin-bottom: -38px;
 
     width: 38px;
 

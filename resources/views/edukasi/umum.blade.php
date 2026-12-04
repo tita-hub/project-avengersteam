@@ -1492,6 +1492,53 @@
 
                     </div>
 
+                    {{-- CARD KEGIATAN BERBAGI TAKJIL RAMADHAN --}}
+                    <div class="kegiatan-card">
+
+                        <div class="kegiatan-image">
+                            <img
+                                src="{{ asset('images/berbagi-takjil-utama.jpg') }}"
+                                alt="Kegiatan Berbagi Takjil Ramadhan"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="kegiatan-body">
+                            <h3 class="kegiatan-title">Berbagi Takjil Ramadhan</h3>
+
+                            <p class="kegiatan-description">
+                                Dokumentasi kegiatan Avengers Team Berbagi Takjil Ramadhan
+                                di PT Rifan Financindo Berjangka Semarang.
+                            </p>
+
+                            <div class="kegiatan-info">
+                                <div class="kegiatan-info-item">
+                                    <i class="bi bi-calendar-event"></i>
+                                    <span>Jumat, 11 April 2024</span>
+                                </div>
+
+                                <div class="kegiatan-info-item">
+                                    <i class="bi bi-clock"></i>
+                                    <span>Pukul 15:00 WIB</span>
+                                </div>
+
+                                <div class="kegiatan-info-item">
+                                    <i class="bi bi-geo-alt"></i>
+                                    <span>PT Rifan Financindo Berjangka Semarang</span>
+                                </div>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="kegiatan-detail"
+                                onclick="bukaDetailKegiatan('takjil')"
+                            >
+                                <span>Lihat Detail</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
                 </div>
 
             </div>
@@ -1625,9 +1672,151 @@
 
             </div>
 
+            {{-- ====================================================
+                 DETAIL FOTO BERBAGI TAKJIL RAMADHAN
+            ===================================================== --}}
+            <div
+                id="kegiatanTakjilPage"
+                class="kegiatan-detail-page kegiatan-takjil-page"
+            >
+                <div class="kegiatan-detail-content">
+
+                    {{-- SATU FOTO UTAMA DI BAGIAN ATAS --}}
+                    <div class="kegiatan-takjil-main-photo">
+                        <img
+                            src="{{ asset('images/berbagi-takjil-utama.jpg') }}"
+                            alt="Dokumentasi utama kegiatan Berbagi Takjil Ramadhan"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="kegiatan-detail-body">
+                        <div class="kegiatan-detail-type">
+                            <i class="bi bi-camera-fill"></i>
+                            <span>Dokumentasi Kegiatan</span>
+                        </div>
+
+                        <h2 class="kegiatan-detail-title">Berbagi Takjil Ramadhan</h2>
+
+                        <div class="kegiatan-detail-info">
+                            <div class="kegiatan-detail-info-item">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>Jumat, 11 April 2024</span>
+                            </div>
+
+                            <div class="kegiatan-detail-info-item">
+                                <i class="bi bi-clock"></i>
+                                <span>Pukul 15:00 WIB</span>
+                            </div>
+
+                            <div class="kegiatan-detail-info-item">
+                                <i class="bi bi-geo-alt"></i>
+                                <span>PT Rifan Financindo Berjangka Semarang</span>
+                            </div>
+                        </div>
+
+                        <p class="kegiatan-detail-description">
+                            Foto ini mendokumentasikan kegiatan Avengers Team dalam
+                            berbagi takjil Ramadhan kepada masyarakat dan orang-orang
+                            di sekitar PT Rifan Financindo Berjangka Semarang.
+                            Kegiatan ini menjadi wujud kepedulian dan semangat berbagi
+                            di bulan suci Ramadhan, sekaligus mempererat kebersamaan
+                            antara tim dan lingkungan sekitar.
+                        </p>
+
+                        <p class="kegiatan-detail-description">
+                            Melalui kegiatan sederhana ini, Avengers Team berharap
+                            dapat menghadirkan manfaat bagi sesama serta menumbuhkan
+                            rasa saling peduli. Momen berbagi ini menjadi pengalaman
+                            yang bermakna dan bagian dari upaya membangun hubungan
+                            positif dengan masyarakat sekitar.
+                        </p>
+
+                        <h3 class="kegiatan-dokumentasi-title">Galeri</h3>
+
+                        {{-- TIGA FOTO DI BAGIAN BAWAH --}}
+                        <div class="kegiatan-dokumentasi kegiatan-takjil-gallery">
+                            <div class="kegiatan-dokumentasi-item">
+                                <img
+                                    src="{{ asset('images/berbagi-takjil-1.jpg') }}"
+                                    alt="Dokumentasi pembagian takjil kepada masyarakat"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img
+                                    src="{{ asset('images/berbagi-takjil-2.jpg') }}"
+                                    alt="Dokumentasi Avengers Team membagikan takjil"
+                                    loading="lazy"
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
+
+<style>
+/* Dua kartu kegiatan ditampilkan berdampingan pada layar lebar. */
+#detail-kegiatan .kegiatan-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+#detail-kegiatan .kegiatan-card {
+    width: 100%;
+    min-width: 0;
+}
+
+#detail-kegiatan .kegiatan-takjil-main-photo {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+#detail-kegiatan .kegiatan-takjil-main-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+#detail-kegiatan .kegiatan-takjil-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+#detail-kegiatan .kegiatan-takjil-gallery .kegiatan-dokumentasi-item {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+#detail-kegiatan .kegiatan-takjil-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #detail-kegiatan .kegiatan-takjil-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 
 
             {{-- ============================================================
@@ -1641,83 +1830,42 @@
 ============================================================ */
 
 function bukaDetailKegiatan(jenis) {
+    const listPage = document.getElementById('kegiatanListPage');
+    const videoPage = document.getElementById('kegiatanVideoPage');
+    const takjilPage = document.getElementById('kegiatanTakjilPage');
 
-    const intro =
-    document.getElementById('kegiatanIntro');
-
-    const listPage =
-        document.getElementById('kegiatanListPage');
-
-    const videoPage =
-        document.getElementById('kegiatanVideoPage');
-
-    /* Sembunyikan daftar */
+    if (!listPage || !videoPage || !takjilPage) return;
 
     listPage.style.display = 'none';
-
-
-    /* Sembunyikan semua detail */
-
     videoPage.classList.remove('active');
-
-    /* ========================================================
-       DETAIL VIDEO
-    ======================================================== */
+    takjilPage.classList.remove('active');
 
     if (jenis === 'video') {
-
         videoPage.classList.add('active');
-
+    } else if (jenis === 'takjil') {
+        takjilPage.classList.add('active');
     }
 
-
-    /* Scroll ke atas section */
-
-    document
-        .getElementById('detail-kegiatan')
-        .scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-        });
-
+    document.getElementById('detail-kegiatan').scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
 }
 
-
-/* ============================================================
-   KEMBALI KE LIST KEGIATAN
-============================================================ */
-
+/* Kembali ke daftar seluruh kegiatan */
 function kembaliKeKegiatan() {
+    const listPage = document.getElementById('kegiatanListPage');
+    const videoPage = document.getElementById('kegiatanVideoPage');
+    const takjilPage = document.getElementById('kegiatanTakjilPage');
 
-    const intro =
-    document.getElementById('kegiatanIntro');
+    if (listPage) listPage.style.display = 'block';
+    if (videoPage) videoPage.classList.remove('active');
+    if (takjilPage) takjilPage.classList.remove('active');
 
-    const listPage =
-        document.getElementById('kegiatanListPage');
-
-    const videoPage =
-        document.getElementById('kegiatanVideoPage');
-
-    /* Tampilkan card */
-
-    listPage.style.display = 'block';
-
-    intro.style.display = 'block';
-
-
-    /* Sembunyikan detail */
-
-    videoPage.classList.remove('active');
-
-    /* Scroll kembali */
-
-    document
-        .getElementById('detail-kegiatan')
-        .scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-        });
-
+    document.getElementById('detail-kegiatan').scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
 }
 
 </script>

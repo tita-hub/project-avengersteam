@@ -199,7 +199,7 @@
 
         color: rgba(255, 255, 255, 0.94) !important;
         font-family: Arial, sans-serif !important;
-        font-size: 12x;
+        font-size: 16px;
         line-height: 1.7;
 
         visibility: visible;
@@ -346,7 +346,7 @@
 
         font-family: 'Arial', sans-serif !important;
 
-        font-size: 22px;
+        font-size: 27px;
 
         font-weight: 800;
     }
@@ -357,7 +357,7 @@
 
         color: #6d756f;
 
-        font-size: 12px;
+        font-size: 15px;
 
         line-height: 1.7;
     }
@@ -511,7 +511,7 @@
 
         font-family: 'Arial'sans-serif !important;
 
-        font-size: 16px;
+        font-size: 18px;
 
         font-weight: 800;
     }
@@ -526,7 +526,7 @@
 
         color: #6d756f;
 
-        font-size: 12px;
+        font-size: 15px;
 
         line-height: 1.7;
     }
@@ -801,82 +801,96 @@
             }
         }
         
+        /* =====================================================
+        PENYESUAIAN UKURAN FONT EDUKASI KONSULTAN
+        MENYESUAIKAN EDUKASI NASABAH
+        ===================================================== */
         
-/* ==============================================
-   TYPOGRAPHY EDUKASI KONSULTAN
-   MENGIKUTI EDUKASI NASABAH
-============================================== */
+        /* JUDUL DAN DESKRIPSI BANNER */
+        
+        .edu-page .edu-hero .hero-title {
+            font-size: 42px !important;
+            font-weight: 800 !important;
+            line-height: 1.1 !important;
+            letter-spacing: -0.7px;
+        }
 
-/* JUDUL BANNER */
-.edu-page .edu-hero .hero-title {
-    font-size: 38px !important;
-    font-weight: 800 !important;
-    line-height: 1.15 !important;
-}
+        .edu-page .edu-hero .hero-description {
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+       }
 
-/* DESKRIPSI BANNER */
-.edu-page .edu-hero .hero-description {
-    font-size: 16px !important;
-    line-height: 1.6 !important;
-}
+       /* LABEL BANNER */
+       .edu-page .edu-hero .hero-label {
+        font-size: 11px !important;
+       }
+       
+       /* JUDUL SECTION */
+       .edu-page .section-heading h2 {
+        font-size: clamp(30px, 4vw, 42px) !important;
+        font-weight: 800 !important;
+        line-height: 1.15;
+       }
 
-/* LABEL BANNER */
-.edu-page .edu-hero .hero-label {
-    font-size: 12px !important;
-}
-
-/* JUDUL SECTION */
-.edu-page .section-heading h2 {
-    font-size: 23px !important;
-    font-weight: 800 !important;
-    line-height: 1.2 !important;
-}
-
-/* DESKRIPSI SECTION */
-.edu-page .section-heading p {
-    font-size: 15px !important;
-    line-height: 1.7 !important;
-}
-
-/* JUDUL CARD */
-.edu-page .access-card h3 {
-    font-size: 19px !important;
-    font-weight: 800 !important;
-    line-height: 1.3 !important;
-}
-
-/* DESKRIPSI CARD */
-.edu-page .access-card p {
-    font-size: 15px !important;
-    line-height: 1.6 !important;
-}
-
-/* TOMBOL */
-.edu-page .access-btn {
-    font-size: 13px !important;
-}
-
-/* TABLET */
-@media (max-width: 768px) {
-    .edu-page .edu-hero .hero-title {
-        font-size: 30px !important;
-    }
-
-    .edu-page .edu-hero .hero-description {
+       .edu-page .section-heading p {
+        font-size: 15px !important;
+        line-height: 1.75 !important;
+       }
+       
+       /* JUDUL CARD */
+       .edu-page .access-card h3 {
+        font-size: 20px !important;
+        font-weight: 800 !important;
+        line-height: 1.3;
+       }
+       
+       /* DESKRIPSI CARD */
+       .edu-page .access-card p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+       }
+       
+       /* TOMBOL CARD */
+       .edu-page .access-btn {
         font-size: 13px !important;
+       }
+       
+       /* TABLET */
+       @media (max-width: 768px) {
+        .edu-page .edu-hero .hero-title {
+        font-size: 32px !important;
+       }
+       
+       .edu-page .edu-hero .hero-description {
+        font-size: 13px !important;
+       }
+       
+       .edu-page .section-heading h2 {
+        font-size: 28px !important;
+       }
     }
-}
+        /* HP */
+        @media (max-width: 480px) {
+        .edu-page .edu-hero .hero-title {
+        font-size: 27px !important;
+       }
+       
+       .edu-page .edu-hero .hero-description {
+        font-size: 12px !important;
+       }
+       
+       .edu-page .section-heading h2 {
+        font-size: 24px !important;
+       }
 
-/* HP */
-@media (max-width: 480px) {
-    .edu-page .edu-hero .hero-title {
-        font-size: 26px !important;
-    }
+        .edu-page .access-card h3 {
+        font-size: 17px !important;
+       }
 
-    .edu-page .section-heading h2 {
-        font-size: 21px !important;
+       .edu-page .access-card p {
+        font-size: 12px !important;
+       }
     }
-}
 
 
 </style>
