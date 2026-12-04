@@ -1070,7 +1070,7 @@
 
 
 
-    font-size: 14px;
+    font-size: 15px ! important;
 
 
 
@@ -1172,7 +1172,7 @@
 
 
 
-    font-size: 14px;
+    font-size: 15px;
 
 
 
@@ -1454,11 +1454,11 @@
 
 
 
-    font-size: 15px;
+    font-size: 16px;
 
 
 
-    line-height: 1.6;
+    line-height: 1.7;
 
 
 
@@ -1481,7 +1481,7 @@
 .edu-card .edu-card-footer {
     position: static;
     width: 100%;
-    margin-top: 18px;
+    margin-top: 12px;
     padding-top: 0;
     display: flex;
     align-items: center;
@@ -1728,29 +1728,21 @@
 
 
 
+/* MODAL LEFT */
+
 .edu-modal-number {
 
-    font-size: 12px;
-
-
+    font-size: 15px;
 
     font-weight: 700;
 
-
-
     letter-spacing: 2px;
 
-
-
-    opacity: .7;
-
-
+    opacity: .85;
 
     margin-bottom: 25px;
 
 }
-
-
 
 .edu-modal-icon {
 
@@ -1758,75 +1750,39 @@
 
     height: 64px;
 
-
-
     display: flex;
-
-
 
     align-items: center;
 
     justify-content: center;
 
-
-
     border-radius: 16px;
-
-
 
     background: rgba(255,255,255,.13);
 
-
-
     font-size: 27px;
-
-
 
     margin-bottom: 22px;
 
 }
 
-
-
 .edu-modal-left h3 {
-
     margin: 0;
-
-
-
-    font-size: 27px;
-
-
-
+    font-size: 30px;
     line-height: 1.3;
-
-
-
     font-weight: 700;
-
-
-
     color: #ffffff;
-
 }
-
-
 
 .edu-modal-left p {
 
     margin: 14px 0 0;
 
-
-
-    font-size: 13px;
-
-
+    font-size: 16px;
 
     line-height: 1.7;
 
-
-
-    color: rgba(255,255,255,.84);
+    color: rgba(255,255,255,.95);
 
 }
 
@@ -1852,7 +1808,7 @@
 
 
 
-    padding: 40px 42px;
+    padding: 24px 42px 40px;
 
 }
 
@@ -1860,7 +1816,9 @@
 
 .edu-modal-close {
 
-    position: sticky;
+    position: absolute;
+    
+    right: 18px;
 
     top: 18px;
 
@@ -2044,11 +2002,11 @@
 
 .edu-modal-content {
 
-    font-size: 14px;
+    font-size: 16px;
 
 
 
-    line-height: 1.8;
+    line-height: 1.7;
 
 
 
@@ -2326,7 +2284,7 @@ body.edu-modal-open {
 
     .edu-page {
 
-        padding: 25px 14px 50px;
+        padding: 18px 16px 16px;
 
     }
 
@@ -2358,7 +2316,7 @@ body.edu-modal-open {
 
     .edu-hero p {
 
-        font-size: 13px;
+        font-size: 15px;
 
     }
 
@@ -2396,17 +2354,29 @@ body.edu-modal-open {
 
     .edu-intro-title {
 
-        font-size: 15px;
+    margin: 0 0 4px;
 
-    }
+    font-size: 17px;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+}
 
 
 
     .edu-intro-text {
 
-        font-size: 13px;
+    margin: 0;
 
-    }
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    color: var(--muted);
+
+}
 
 
 
@@ -2432,7 +2402,7 @@ body.edu-modal-open {
 
     .edu-card {
 
-        min-height: 210px;
+        min-height: 175px;
 
     }
 

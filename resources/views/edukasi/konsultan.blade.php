@@ -199,8 +199,8 @@
 
         color: rgba(255, 255, 255, 0.94) !important;
         font-family: Arial, sans-serif !important;
-        font-size: 14px;
-        line-height: 1.6;
+        font-size: 12x;
+        line-height: 1.7;
 
         visibility: visible;
         opacity: 1;
@@ -346,7 +346,7 @@
 
         font-family: 'Arial', sans-serif !important;
 
-        font-size: 27px;
+        font-size: 22px;
 
         font-weight: 800;
     }
@@ -357,9 +357,9 @@
 
         color: #6d756f;
 
-        font-size: 13px;
+        font-size: 12px;
 
-        line-height: 1.6;
+        line-height: 1.7;
     }
 
 
@@ -511,7 +511,7 @@
 
         font-family: 'Arial'sans-serif !important;
 
-        font-size: 18px;
+        font-size: 16px;
 
         font-weight: 800;
     }
@@ -553,7 +553,7 @@
 
         text-decoration: none;
 
-        font-size: 11px;
+        font-size: 13px;
 
         font-weight: 700;
 
@@ -800,6 +800,84 @@
                 transition: none !important;
             }
         }
+        
+        
+/* ==============================================
+   TYPOGRAPHY EDUKASI KONSULTAN
+   MENGIKUTI EDUKASI NASABAH
+============================================== */
+
+/* JUDUL BANNER */
+.edu-page .edu-hero .hero-title {
+    font-size: 38px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+}
+
+/* DESKRIPSI BANNER */
+.edu-page .edu-hero .hero-description {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+
+/* LABEL BANNER */
+.edu-page .edu-hero .hero-label {
+    font-size: 12px !important;
+}
+
+/* JUDUL SECTION */
+.edu-page .section-heading h2 {
+    font-size: 23px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+}
+
+/* DESKRIPSI SECTION */
+.edu-page .section-heading p {
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+}
+
+/* JUDUL CARD */
+.edu-page .access-card h3 {
+    font-size: 19px !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+}
+
+/* DESKRIPSI CARD */
+.edu-page .access-card p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+
+/* TOMBOL */
+.edu-page .access-btn {
+    font-size: 13px !important;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .edu-page .edu-hero .hero-title {
+        font-size: 30px !important;
+    }
+
+    .edu-page .edu-hero .hero-description {
+        font-size: 13px !important;
+    }
+}
+
+/* HP */
+@media (max-width: 480px) {
+    .edu-page .edu-hero .hero-title {
+        font-size: 26px !important;
+    }
+
+    .edu-page .section-heading h2 {
+        font-size: 21px !important;
+    }
+}
+
 
 </style>
 
