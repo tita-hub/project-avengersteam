@@ -1530,11 +1530,12 @@
 
                             <button
                                 type="button"
-                                class="kegiatan-detail"
+                                class="kegiatan-detail kegiatan-detail-takjil"
                                 onclick="bukaDetailKegiatan('takjil')"
+                                aria-label="Lihat detail kegiatan Berbagi Takjil Ramadhan"
                             >
                                 <span>Lihat Detail</span>
-                                <i class="bi bi-arrow-right"></i>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -1750,6 +1751,13 @@
                                     loading="lazy"
                                 >
                             </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img
+                                    src="{{ asset('images/berbagi-takjil-3.jpg') }}"
+                                    alt="Dokumentasi kegiatan berbagi takjil lainnya"
+                                    loading="lazy"
+                                >
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1760,62 +1768,134 @@
 </section>
 
 <style>
-/* Dua kartu kegiatan ditampilkan berdampingan pada layar lebar. */
+/* Kedua card dibuat mengikuti ukuran card Baby Home pada contoh. */
 #detail-kegiatan .kegiatan-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px;
+    grid-template-columns: repeat(2, 330px);
+    justify-content: start;
     align-items: stretch;
+    gap: 28px;
 }
 
 #detail-kegiatan .kegiatan-card {
-    width: 100%;
+    box-sizing: border-box;
+    width: 330px;
     min-width: 0;
-}
-
-#detail-kegiatan .kegiatan-takjil-main-photo {
-    width: 100%;
+    min-height: 508px;
+    height: 508px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
-    border-radius: 14px;
-    margin-bottom: 24px;
 }
 
-#detail-kegiatan .kegiatan-takjil-main-photo img {
+#detail-kegiatan .kegiatan-card .kegiatan-image {
+    width: 100%;
+    height: 164px;
+    flex: 0 0 164px;
+    overflow: hidden;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-image img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    height: 100%;
     object-fit: cover;
 }
 
-#detail-kegiatan .kegiatan-takjil-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
+#detail-kegiatan .kegiatan-card .kegiatan-body {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    flex-direction: column;
 }
 
-#detail-kegiatan .kegiatan-takjil-gallery .kegiatan-dokumentasi-item {
-    width: 100%;
-    overflow: hidden;
-    border-radius: 10px;
-}
-
-#detail-kegiatan .kegiatan-takjil-gallery img {
+/* Ukuran tulisan disamakan dengan contoh card Baby Home Semarang. */
+#detail-kegiatan .kegiatan-card .kegiatan-title {
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 700;
+    height: 60px;
+    min-height: 60px;
+    margin: 0 0 14px;
     display: block;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-description {
+    font-size: 13px;
+    line-height: 1.65;
+    margin: 0 0 12px;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-info-item i {
+    flex: 0 0 14px;
+    font-size: 13px;
+    margin-top: 1px;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-detail {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    min-height: 34px;
+    flex: 0 0 auto;
+    margin-top: auto !important;
+    padding: 9px 0 0;
+    border: 0;
+    border-top: 1px solid #e8e8e8;
+    background: transparent;
+    color: #9b5361;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: left;
+    cursor: pointer;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
 
-@media (max-width: 700px) {
-    #detail-kegiatan .kegiatan-list {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    #detail-kegiatan .kegiatan-takjil-gallery {
-        grid-template-columns: 1fr;
-    }
+#detail-kegiatan .kegiatan-card .kegiatan-detail span,
+#detail-kegiatan .kegiatan-card .kegiatan-detail i {
+    display: inline-block;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
+
+#detail-kegiatan .kegiatan-card .kegiatan-detail i {
+    font-size: 15px;
+    margin-left: 8px;
+}
+
+/* Revisi terbatas: sejajarkan tombol Lihat Detail pada kedua card. */
+#detail-kegiatan .kegiatan-card {
+    position: relative;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-detail {
+    position: absolute !important;
+    left: 28px;
+    right: 28px;
+    bottom: 28px;
+    width: auto !important;
+    margin: 0 !important;
+}
+
 </style>
 
 
