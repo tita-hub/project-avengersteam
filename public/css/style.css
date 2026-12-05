@@ -1751,8 +1751,7 @@ body.modal-open {
 .news-page .news-list-card {
     background: #ffffff;
 
-    border:
-        1px solid #e2e7e4;
+    border: 2px solid #108040;
 
     border-radius:
         18px;
