@@ -26,7 +26,7 @@
         /* Wadah utama Data Historis */
         #data-historis-page .hist-main-card {
             padding: 24px;
-            border: 1px solid var(--hist-border);
+            border: 2px solid #15803d;
             border-radius: 12px;
             background: #fff;
             margin-bottom: 30px;
@@ -260,7 +260,7 @@
         /* Wadah utama Currency Converter */
         #data-historis-page .hist-currency-card {
             padding: 24px;
-            border: 1px solid var(--hist-border);
+            border: 2px solid #15803d;
             border-radius: 12px;
             background: #fff;
             margin-top: 30px;

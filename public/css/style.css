@@ -16475,33 +16475,30 @@ body:has(.edu-page) {
     font-weight: 800;
 }
 
-/* Kindship: narasi zigzag dalam satu halaman */
+/* Kindship Team: galeri foto berdasarkan lokasi */
 
 .kindship-zigzag {
-    width: min(100%, 1100px);
-    margin: 34px auto 10px;
-    padding: 35px;
+    width: min(calc(100% - 40px), 900px);
+    margin: 30px auto 10px;
+    padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 34px;
-
-    /* WADAH UTAMA */
+    gap: 28px;
     background: #ffffff;
     border-radius: 18px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
     box-sizing: border-box;
 }
 
-
 .kindship-zigzag-item {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr);
     align-items: center;
-    gap: clamp(22px, 4vw, 54px);
+    gap: 24px;
 }
 
 .kindship-zigzag-item.image-left {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr);
 }
 
 .kindship-zigzag-item.image-left .kindship-zigzag-copy {
@@ -16514,110 +16511,106 @@ body:has(.edu-page) {
 
 .kindship-zigzag-copy {
     padding: 12px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
 }
 
-.kindship-zigzag-number {
+.kindship-zigzag-eyebrow {
     display: inline-block;
     margin-bottom: 10px;
-    color: #39865a;
-    font-size: 12px;
+    color: #15803d;
+    font-size: 10px;
+    line-height: 1.4;
     font-weight: 800;
     letter-spacing: 2px;
 }
 
 .kindship-zigzag-copy h3 {
-    margin: 0 0 12px;
+    margin: 0;
     color: #203d2c;
-    font-size: clamp(19px, 2.2vw, 27px);
-    line-height: 1.3;
+    font-size: clamp(22px, 2.5vw, 30px);
+    line-height: 1.25;
     font-weight: 800;
 }
 
-.kindship-zigzag-copy p {
-    margin: 0;
+.kindship-zigzag-location {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin: 10px 0 0;
     color: #6f7972;
-    font-size: 14px;
-    line-height: 1.85;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.kindship-zigzag-signature {
+    display: inline-block;
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 2px solid #15803d;
+    color: #7a847d;
+    font-size: 9px;
+    line-height: 1.5;
+    font-weight: 700;
+    letter-spacing: 1.4px;
 }
 
 .kindship-zigzag-photo {
     width: 100%;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    border-radius: 13px;
-    background: #e8f0eb;
-    box-shadow: 0 8px 24px rgba(25, 68, 44, .09);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    align-content: center;
 }
 
 .kindship-zigzag-photo img {
     display: block;
     width: 100%;
-    height: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 180px;
     object-fit: cover;
+    border-radius: 11px;
+    background: #e8f0eb;
+    box-shadow: 0 6px 18px rgba(25, 68, 44, .08);
 }
 
 @media (max-width: 900px) {
-    #detail-literasi .literasi-activity-grid {
-        width: min(calc(100% - 40px), 720px);
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
-    }
-
     .kindship-zigzag {
-        gap: 28px;
+        gap: 24px;
+        padding: 22px;
     }
 
     .kindship-zigzag-item,
     .kindship-zigzag-item.image-left {
-        gap: 22px;
+        gap: 18px;
     }
 
-    .kindship-zigzag-copy p {
-        font-size: 13px;
+    .kindship-zigzag-photo {
+        gap: 8px;
+    }
+
+    .kindship-zigzag-photo img {
+        max-height: 155px;
     }
 }
 
 @media (max-width: 600px) {
-    #detail-literasi .literasi-activity-grid {
-        width: calc(100% - 32px);
-        max-width: 440px;
-        grid-template-columns: minmax(0, 1fr);
-        gap: 14px;
-    }
-
-    #detail-literasi .literasi-activity-card {
-        width: 100%;
-        max-width: 440px;
-    }
-
-    #detail-literasi .literasi-activity-image {
-        aspect-ratio: 16 / 8.5;
-    }
-
-    #detail-literasi .literasi-activity-content {
-        padding: 13px 14px 14px;
-    }
-
-    .lowongan-card-highlights {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 8px;
-    }
-
     .kindship-zigzag {
         width: calc(100% - 32px);
-        margin-top: 25px;
-        padding: 18px;
-        gap: 28px;
+        margin-top: 22px;
+        padding: 16px;
+        gap: 24px;
         border-radius: 14px;
     }
 
     .kindship-zigzag-item,
     .kindship-zigzag-item.image-left {
         grid-template-columns: minmax(0, 1fr);
-        gap: 13px;
+        gap: 12px;
     }
 
-    /* Di HP urutan dibuat deskripsi lalu gambar agar mudah dibaca */
     .kindship-zigzag-item .kindship-zigzag-copy,
     .kindship-zigzag-item.image-left .kindship-zigzag-copy {
         order: 1;
@@ -16628,22 +16621,38 @@ body:has(.edu-page) {
         order: 2;
     }
 
-    .kindship-zigzag-photo {
-        aspect-ratio: 16 / 10;
-        border-radius: 10px;
-    }
-
     .kindship-zigzag-copy {
         padding: 0;
+    }
+
+    .kindship-zigzag-eyebrow {
+        margin-bottom: 6px;
+        font-size: 9px;
     }
 
     .kindship-zigzag-copy h3 {
         font-size: 20px;
     }
 
-    .kindship-zigzag-copy p {
-        font-size: 13px;
-        line-height: 1.75;
+    .kindship-zigzag-signature {
+        margin-top: 11px;
+        padding-top: 7px;
+        font-size: 8px;
+    }
+
+    .kindship-zigzag-location {
+        margin-top: 7px;
+        font-size: 12px;
+    }
+
+    .kindship-zigzag-photo {
+        gap: 7px;
+    }
+
+    .kindship-zigzag-photo img {
+        aspect-ratio: 4 / 3;
+        max-height: 135px;
+        border-radius: 9px;
     }
 }
 
@@ -17257,8 +17266,8 @@ body:has(.edu-page) {
 ========================================================= */
 
 .kindship-banner {
-    width: min(100%, 1100px);
-    margin: 25px auto 35px;
+    width: min(calc(100% - 40px), 900px);
+    margin: 25px auto 28px;
     overflow: hidden;
     background: #ffffff;
     border-radius: 18px;
@@ -17280,7 +17289,7 @@ body:has(.edu-page) {
 }
 
 .kindship-banner-content {
-    padding: 25px 30px 28px;
+    padding: 22px 24px 24px;
     text-align: center;
 }
 
@@ -17309,7 +17318,8 @@ body:has(.edu-page) {
 
 @media (max-width: 768px) {
     .kindship-banner {
-        margin: 20px auto 25px;
+        width: calc(100% - 32px);
+        margin: 20px auto 24px;
         border-radius: 14px;
     }
 
@@ -17318,7 +17328,7 @@ body:has(.edu-page) {
     }
 
     .kindship-banner-content {
-        padding: 22px 18px;
+        padding: 18px 16px 20px;
     }
 
     .kindship-banner-content h2 {

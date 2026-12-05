@@ -2347,7 +2347,7 @@ const dataLiterasi = [
             {
                 heading: '',
                 paragraphs: [
-                    'Kegiatan sosialisasi ke sekolah dan kampus menjadi salah satu bentuk kegiatan literasi yang dilakukan Avengers Team untuk berbagi wawasan dan pengalaman kepada siswa maupun mahasiswa. Melalui kegiatan ini, peserta diajak mengenal lebih dekat dunia kerja dan lingkungan profesional.'
+                    'Kegiatan literasi keuangan di Universitas PGRI Semarang menjadi salah satu bentuk edukasi untuk memperkenalkan pengetahuan dasar mengenai keuangan dan perdagangan berjangka kepada mahasiswa. Melalui kegiatan ini, mahasiswa diajak untuk memahami dunia industri keuangan, menambah wawasan, serta mengenal peluang dan tantangan di bidang tersebut.'                
                 ],
                 image: 'sosialisasi-01.jpg'
             },
@@ -2365,7 +2365,7 @@ const dataLiterasi = [
         id: 'trading',
         label: 'TRADING EXPERIENCE',
         title: 'Universitas Kristen Satya Wacana',
-        excerpt: 'Kegiatan kunjungan untuk mengenalkan lingkungan kerja, aktivitas profesional, dan gambaran dunia industri secara langsung kepada peserta.',
+        excerpt: 'Pengenalan pengalaman trading kepada mahasiswa melalui edukasi mengenai perdagangan berjangka, analisis pasar, serta simulasi aktivitas trading.',
         meta: '',
         coverImage: 'cover-kunjungan-industri.jpg',
         bannerImage: 'banner-kunjungan-industri.jpg',
@@ -2378,15 +2378,15 @@ const dataLiterasi = [
             {
                 heading: '',
                 paragraphs: [
-                    'Kunjungan industri merupakan kegiatan yang memberikan kesempatan kepada peserta untuk mengenal lingkungan kerja secara lebih dekat. Melalui kunjungan ini, peserta dapat memperoleh gambaran mengenai suasana dan aktivitas yang berlangsung di lingkungan industri.'
+                    'Trading Experience merupakan kegiatan literasi edukasi yang memberikan kesempatan kepada mahasiswa Universitas Kristen Satya Wacana untuk mengenal lebih dekat dunia trading dan perdagangan berjangka. Kegiatan ini menjadi sarana untuk memperkenalkan pengetahuan dasar mengenai aktivitas perdagangan serta perkembangan pasar keuangan.'
                 ],
                 image: 'kunjungan-industri-01.jpg'
             },
             {
                 heading: 'Mengenal Lingkungan Kerja Secara Langsung',
                 paragraphs: [
-                    'Selain memperkenalkan lingkungan kerja, kegiatan ini menjadi sarana untuk melihat keterkaitan antara pengetahuan yang diperoleh dengan penerapannya dalam dunia profesional. Peserta juga dapat mengenal aktivitas kerja serta budaya profesional secara langsung.',
-                    'Dengan adanya kegiatan kunjungan industri, diharapkan peserta memperoleh pengalaman dan wawasan tambahan sebagai bekal untuk mengenal dunia kerja.'
+                    'Dalam kegiatan ini, mahasiswa diperkenalkan dengan konsep dasar trading, cara kerja pasar, serta berbagai instrumen perdagangan yang tersedia. Peserta juga mendapatkan wawasan mengenai pentingnya memahami pergerakan harga dan informasi pasar sebelum mengambil keputusan dalam aktivitas trading.',
+                    'Melalui kegiatan Trading Experience, mahasiswa diharapkan dapat memperoleh pengetahuan dan pengalaman baru mengenai dunia perdagangan berjangka serta memahami gambaran aktivitas trading secara lebih dekat.'
                 ],
                 image: 'kunjungan-industri-02.jpg'
             }
@@ -2397,8 +2397,7 @@ const dataLiterasi = [
         id: 'trading-experience',
         label: 'TRADING LITERACY',
         title: 'Media Semarang',
-        excerpt: 'Pengenalan pengalaman trading kepada mahasiswa melalui edukasi mengenai perdagangan berjangka, analisis pasar, serta simulasi aktivitas trading.',
-
+        excerpt: 'Kegiatan kunjungan untuk mengenalkan lingkungan kerja, aktivitas profesional, dan gambaran dunia industri secara langsung kepada peserta.',
         meta: '',
 
         coverImage: 'cover-trading-experience.jpg',
@@ -2414,20 +2413,56 @@ const dataLiterasi = [
             {
                 heading: '',
                 paragraphs: [
-                    'Trading Experience merupakan kegiatan literasi edukasi yang memberikan kesempatan kepada mahasiswa Universitas Kristen Satya Wacana untuk mengenal lebih dekat dunia trading dan perdagangan berjangka. Kegiatan ini menjadi sarana untuk memperkenalkan pengetahuan dasar mengenai aktivitas perdagangan serta perkembangan pasar keuangan.'
+                    'Kunjungan industri merupakan kegiatan yang memberikan kesempatan kepada peserta untuk mengenal lingkungan kerja secara lebih dekat. Melalui kunjungan ini, peserta dapat memperoleh gambaran mengenai suasana dan aktivitas yang berlangsung di lingkungan industri.'
                 ],
                 image: 'trading-experience-01.jpg'
             },
             {
                 heading: 'Mengenal Dunia Trading',
                 paragraphs: [
-                    'Dalam kegiatan ini, mahasiswa diperkenalkan dengan konsep dasar trading, cara kerja pasar, serta berbagai instrumen perdagangan yang tersedia. Peserta juga mendapatkan wawasan mengenai pentingnya memahami pergerakan harga dan informasi pasar sebelum mengambil keputusan dalam aktivitas trading.',
-                    'Melalui kegiatan Trading Experience, mahasiswa diharapkan dapat memperoleh pengetahuan dan pengalaman baru mengenai dunia perdagangan berjangka serta memahami gambaran aktivitas trading secara lebih dekat.'
+                    'Selain memperkenalkan lingkungan kerja, kegiatan ini menjadi sarana untuk melihat keterkaitan antara pengetahuan yang diperoleh dengan penerapannya dalam dunia profesional. Peserta juga dapat mengenal aktivitas kerja serta budaya profesional secara langsung.',
+                    'Dengan adanya kegiatan kunjungan industri, diharapkan peserta memperoleh pengalaman dan wawasan tambahan sebagai bekal untuk mengenal dunia kerja.'
                 ],
                 image: 'trading-experience-02.jpg'
             }
         ]
     },
+
+    {
+        id: 'mou-smk-swadaya',
+        label: 'EDUCATION PARTNERSHIP',
+        title: 'SMK Swadaya Semarang',
+        excerpt: 'Penandatanganan Memorandum of Understanding (MOU) antara SMK Swadaya Semarang dan PT Rifan Financindo Berjangka Semarang sebagai bentuk kerja sama antara dunia pendidikan dan dunia industri.',
+
+        meta: 'Semarang',
+
+        coverImage: 'cover-mou-smk-swadaya.jpg',
+        bannerImage: 'banner-mou-smk-swadaya.jpg',
+
+        gallery: [
+            'mou-smk-swadaya-galeri-01.jpg',
+            'mou-smk-swadaya-galeri-02.jpg',
+            'mou-smk-swadaya-galeri-03.jpg'
+        ],
+
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Penandatanganan Memorandum of Understanding (MOU) antara SMK Swadaya Semarang dan PT Rifan Financindo Berjangka Semarang merupakan bentuk kerja sama antara lembaga pendidikan dan dunia industri. Kegiatan ini menjadi langkah dalam membangun hubungan kerja sama yang mendukung keterkaitan antara pendidikan dan dunia kerja.'
+                ],
+                image: 'mou-smk-swadaya-01.jpg'
+            },
+            {
+                heading: 'Kerja Sama Pendidikan dan Industri',
+                paragraphs: [
+                    'Melalui penandatanganan MOU ini, kedua pihak menjalin kesepahaman untuk membangun hubungan kerja sama dalam bidang pendidikan dan industri. Kerja sama ini diharapkan dapat menjadi sarana pengenalan dunia kerja serta memberikan wawasan mengenai lingkungan industri kepada peserta didik.'
+                ],
+                image: 'mou-smk-swadaya-02.jpg'
+            }
+        ]
+    },
+
 ];
 const jumlahArtikelPerHalaman = 6;
 let halamanLiterasiAktif = 1;
@@ -2949,51 +2984,76 @@ renderDaftarLowongan();
 ;
 
 // =========================================================
-// KINDSHIP TEAM - KONSEP ZIGZAG DALAM SATU HALAMAN
+// KINDSHIP TEAM - GALERI PER LOKASI
 // Simpan foto di public/images/kindship/
-// Isi satu objek untuk setiap momen/kegiatan.
-// image = nama file foto, title = judul, description = deskripsi.
-// Posisi gambar otomatis bergantian: kanan, kiri, kanan, kiri.
+// Format nama file: kindship-01-1.jpg, kindship-01-2.jpg, dst.
+// Angka pertama = nomor lokasi, angka terakhir = urutan foto.
+// Isi properti location dengan kota/alamat lokasi yang sesuai.
 // =========================================================
 const dataKindship = [
     {
-        image: 'kindship-01.jpg',
         title: 'Puncak',
-        description: 'Menikmati perjalanan, menghirup udara segar, dan menyaksikan indahnya pemandangan alam bersama. Bukan cuma soal sampai di puncak, tapi juga tentang kebersamaan, cerita seru, dan pengalaman berharga yang bikin semakin dekat satu sama lain.'
+        location: 'Bogor, Jawa Barat',
+        photos: [
+            'kindship-01-1.jpg',
+            'kindship-01-2.jpg',
+            'kindship-01-3.jpg'
+        ]
     },
     {
-        image: 'kindship-02.jpg',
-        title: 'Billiard',
-        description: 'Menghabiskan waktu bersama dengan bermain billiard sambil seru-seruan dan adu kemampuan memasukkan bola ke lubang. Ada yang serius mengatur strategi, ada juga yang asal pukul tapi tetap percaya diri. Nggak cuma soal siapa yang menang atau kalah, tapi juga tentang canda, tawa, dan kebersamaan yang bikin suasana makin akrab!.'
+        title: 'Asstro Highland',
+        location: 'Bandung, Jawa Barat',
+        photos: [
+            'kindship-02-1.jpg',
+            'kindship-02-2.jpg',
+            'kindship-02-3.jpg'
+        ]
     },
-    {
-        image: 'kindship-03.jpg',
-        title: 'Bandung, Kota Kembang',
-        description: 'Menjelajahi Bandung yang punya banyak tempat menarik, mulai dari suasana kota yang ramai, udara sejuk, sampai pemandangan alam yang memanjakan mata. Setiap sudutnya punya cerita, banyak tempat seru untuk dikunjungi, kuliner yang menggugah selera, dan pastinya jadi tempat yang cocok untuk menikmati waktu bersama serta menciptakan pengalaman baru!.'
-    }
+    
 ];
 
 const kindshipGallery = document.getElementById('kindshipGallery');
 const kindshipEmpty = document.getElementById('kindshipEmpty');
+
 if (kindshipGallery) {
     kindshipGallery.innerHTML = dataKindship.map(function(item, index) {
         const imageOnRight = index % 2 === 0;
+
+        const photosHTML = (item.photos || []).map(function(photo, photoIndex) {
+            return `
+                <img
+                    src="{{ asset('images/kindship') }}/${photo}"
+                    alt="${item.title || 'Dokumentasi Kindship Team'} - foto ${photoIndex + 1}"
+                    loading="lazy"
+                >
+            `;
+        }).join('');
+
         return `
             <article class="kindship-zigzag-item ${imageOnRight ? 'image-right' : 'image-left'}">
                 <div class="kindship-zigzag-copy">
-                    <span class="kindship-zigzag-number">${String(index + 1).padStart(2, '0')}</span>
-                    <h3>${item.title || 'Momen Kebersamaan'}</h3>
-                    <p>${item.description || ''}</p>
+                    <span class="kindship-zigzag-eyebrow">KINDSHIP LOCATION</span>
+                    <h3>${item.title || 'Lokasi Kebersamaan'}</h3>
+                    ${item.location ? `
+                        <p class="kindship-zigzag-location">
+                            <span aria-hidden="true">📍</span>
+                            ${item.location}
+                        </p>
+                    ` : ''}
+                    <span class="kindship-zigzag-signature">MEMORIES</span>
                 </div>
+
                 <div class="kindship-zigzag-photo">
-                    <img src="{{ asset('images/kindship') }}/${item.image}" alt="${item.title || 'Dokumentasi Kindship Team'}" loading="lazy">
+                    ${photosHTML}
                 </div>
-            </article>`;
+            </article>
+        `;
     }).join('');
-    if (kindshipEmpty) kindshipEmpty.hidden = dataKindship.length > 0;
+
+    if (kindshipEmpty) {
+        kindshipEmpty.hidden = dataKindship.length > 0;
+    }
 }
-
-
 
 renderArtikelLiterasi();
 
