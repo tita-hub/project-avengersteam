@@ -22,11 +22,12 @@
 
     /* KOTAK UTAMA */
     .pf-container {
-        width: 100%;
-        padding: 28px;
-        background: #fff;
-        border-radius: 12px;
-    }
+    width: 100%;
+    padding: 28px;
+    background: #fff;
+    border: 2px solid #15803d;
+    border-radius: 12px;
+}
 
     /* JUDUL */
     .pf-title {
