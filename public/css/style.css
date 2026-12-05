@@ -11015,6 +11015,31 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 /* ============================================================
+   HEADER MERAH PADA CONTAINER TAHAPAN
+   ============================================================ */
+.online-section-title:has(+ .online-timeline),
+.transaction-section-title:has(+ .transaction-timeline),
+.withdrawal-section-heading:has(+ .withdrawal-process) {
+    background: #a72537;
+    border-color: #a72537;
+    padding: 22px 30px 20px;
+}
+
+.online-section-title:has(+ .online-timeline) h2,
+.transaction-section-title:has(+ .transaction-timeline) h2,
+.withdrawal-section-heading:has(+ .withdrawal-process) h2 {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.online-section-title:has(+ .online-timeline) > p,
+.transaction-section-title:has(+ .transaction-timeline) > p,
+.withdrawal-section-heading:has(+ .withdrawal-process) > p {
+    color: #f6d9de;
+}
+
+/* ============================================================
    RESPONSIVE
    ============================================================ */
 @media (max-width: 1000px) {
@@ -11124,7 +11149,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .online-section-title:has(+ .online-timeline),
     .transaction-section-title:has(+ .transaction-timeline),
     .withdrawal-section-heading:has(+ .withdrawal-process) {
-        padding: 18px 16px 10px;
+        padding: 18px 16px 16px;
         border-radius: 18px 18px 0 0;
     }
 
@@ -11204,7 +11229,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* =========================================================
    DIANA END
    ========================================================= */
-
 /* =========================================================
        DIANA KASINTA PROSEDUR AKHIR
     ========================================================= */
