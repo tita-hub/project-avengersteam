@@ -8902,11 +8902,11 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .rekening-page {
     font-family: Arial, sans-serif;
-    --maroon: #a72537;
-    --maroon-dark: #a72537;
-    --maroon-soft: #f8eef0;
-    --green: #166534;
-    --green-dark: #166534;
+    --maroon: #166534;
+    --maroon-dark: #166534;
+    --maroon-soft: #f0fdf4;
+    --green: #3d6b57;
+    --green-dark: #315744;
     --green-soft: #eef5f1;
     --text: #292d30;
     --text-soft: #697178;
@@ -8956,7 +8956,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-bottom: 14px;
     border-radius: 30px;
     background: var(--maroon-soft);
-    border: 1px solid rgba(167, 37, 55, .10);
+    border: 1px solid rgba(22, 101, 52, .10);
     color: var(--maroon);
     font-size: 10px;
     font-weight: 800;
@@ -9035,7 +9035,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     justify-content: center;
     border-radius: 12px;
     background: var(--maroon-soft);
-    border: 1px solid rgba(167, 37, 55, .09);
+    border: 1px solid rgba(22, 101, 52, .09);
     color: var(--maroon);
     font-size: 17px;
     font-weight: 900;
@@ -9094,8 +9094,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     align-items: center;
     justify-content: center;
     border-radius: 15px;
-    background: #faf7f7;
-    border: 1px solid #eee5e6;
+    background: #f4faf6;
+    border: 1px solid #dcefe3;
     color: var(--maroon);
     font-size: 25px;
 }
@@ -9238,12 +9238,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .withdrawal-page {
     font-family: Arial, sans-serif;
-    --maroon: #a72537;
-    --maroon-dark: #a72537;
-    --maroon-soft: #f9eef0;
-    --maroon-line: #ead2d6;
-    --green: #166534;
-    --green-dark: #166534;
+    --maroon: #166534;
+    --maroon-dark: #166534;
+    --maroon-soft: #f0fdf4;
+    --maroon-line: #d1e7da;
+    --green: #34715b;
+    --green-dark: #285743;
     --green-soft: #edf6f1;
     --green-line: #d6e8df;
     --text: #252a30;
@@ -9260,42 +9260,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     width: 100%;
     max-width: 1080px;
     margin: auto;
-}
-
-.withdrawal-back {
-    margin-bottom: 12px;
-}
-
-.withdrawal-back a {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--text);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.withdrawal-back a:hover {
-    color: var(--maroon);
-}
-
-.withdrawal-back-icon {
-    width: 35px;
-    height: 35px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10px;
-    background: #fff;
-    border: 1px solid var(--border);
-    color: var(--maroon);
-}
-
-.withdrawal-back a:hover .withdrawal-back-icon {
-    background: var(--maroon);
-    border-color: var(--maroon);
-    color: #fff;
 }
 
 /* ---------- HERO ---------- */
@@ -9370,7 +9334,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-hero-description strong {
-    color: var(--maroon-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 .withdrawal-status {
@@ -9440,7 +9405,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-info strong {
-    color: var(--green-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 .info-badge {
@@ -9561,7 +9527,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #166534;
+    color: #16a34a;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -9614,7 +9580,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-card strong {
-    color: var(--maroon-dark);
+    color: #000000;
     font-weight: 800;
 }
 
@@ -9650,7 +9616,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #166534;
+    color: #16a34a;
 }
 
 .money-flow {
@@ -9715,8 +9681,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     position: relative;
     padding: 16px 26px 17px;
     margin-bottom: 28px;
-    background: #fffafa;
-    border: 1px solid #ecd7da;
+    background: #f7fdf9;
+    border: 1px solid #d1e7da;
     border-left: 4px solid var(--maroon);
     border-radius: 16px;
     overflow: hidden;
@@ -9758,7 +9724,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-warning strong {
-    color: var(--maroon-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 /* ---------- LEGAL ---------- */
@@ -9849,12 +9816,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .transaction-page {
     font-family: Arial, sans-serif;
-    --red: #a72537;
-    --red-dark: #a72537;
-    --red-soft: #f8eef0;
-    --red-border: #ead4d8;
-    --green: #166534;
-    --green-dark: #166534;
+    --red: #166534;
+    --red-dark: #166534;
+    --red-soft: #f0fdf4;
+    --red-border: #d1e7da;
+    --green: #2f6b57;
+    --green-dark: #255443;
     --green-soft: #edf5f1;
     --text: #27313b;
     --text-soft: #5a646f;
@@ -9865,44 +9832,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
-}
-
-.transaction-back {
-    max-width: 1050px;
-    margin: 0 auto 12px;
-}
-
-.transaction-back a {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--text);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.transaction-back a:hover {
-    color: var(--red);
-}
-
-.transaction-back-arrow {
-    width: 35px;
-    height: 35px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10px;
-    background: #fff;
-    border: 1px solid var(--border);
-    color: var(--red);
-    font-size: 17px;
-}
-
-.transaction-back a:hover .transaction-back-arrow {
-    background: var(--red);
-    color: #fff;
-    border-color: var(--red);
 }
 
 /* ---------- HERO ---------- */
@@ -9978,7 +9907,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-header strong {
-    color: var(--red-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 .transaction-status {
@@ -10155,7 +10085,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #166534;
+    color: #16a34a;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -10192,7 +10122,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-card strong {
-    color: var(--red-dark);
+    color: #000000;
     font-weight: 800;
 }
 
@@ -10269,7 +10199,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     position: relative;
     box-sizing: border-box;
     padding: 16px 26px 17px;
-    background: #fffafa;
+    background: #f7fdf9;
     border: 1px solid var(--red-border);
     border-left: 4px solid var(--red);
     border-radius: 16px;
@@ -10308,7 +10238,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-security strong {
-    color: var(--red-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 /* ---------- LEGAL ---------- */
@@ -10405,12 +10336,12 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
    ============================================================ */
 .online-page {
     font-family: Arial, sans-serif;
-    --red: #a72537;
-    --red-dark: #a72537;
-    --red-light: #f8eef0;
-    --red-border: #ead4d8;
-    --green: #166534;
-    --green-dark: #166534;
+    --red: #166534;
+    --red-dark: #166534;
+    --red-light: #f0fdf4;
+    --red-border: #d1e7da;
+    --green: #2f6b57;
+    --green-dark: #255443;
     --green-light: #edf5f1;
     --text: #27313b;
     --text-soft: #5a646f;
@@ -10422,45 +10353,6 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     box-sizing: border-box;
     color: var(--text);
     overflow-x: hidden;
-}
-
-.online-back {
-    width: 100%;
-    max-width: 1210px;
-    margin: 0 auto 12px;
-}
-
-.online-back a {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--text);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.online-back a:hover {
-    color: var(--red);
-}
-
-.online-arrow {
-    width: 35px;
-    height: 35px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10px;
-    background: #fff;
-    border: 1px solid var(--border);
-    color: var(--red);
-    font-size: 17px;
-}
-
-.online-back a:hover .online-arrow {
-    background: var(--red);
-    border-color: var(--red);
-    color: #fff;
 }
 
 /* ---------- HERO ---------- */
@@ -10671,7 +10563,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #166534;
+    color: #16a34a;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -10704,7 +10596,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-step-card strong {
-    color: var(--red-dark);
+    color: #000000;
     font-weight: 800;
 }
 
@@ -10967,7 +10859,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     position: relative;
     box-sizing: border-box;
     padding: 16px 26px 17px;
-    background: #fffafa;
+    background: #f7fdf9;
     border: 1px solid var(--red-border);
     border-left: 4px solid var(--red);
     border-radius: 16px;
@@ -11010,7 +10902,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-warning strong {
-    color: var(--red-dark);
+    color: #000000;
+    font-weight: 800;
 }
 
 /* ============================================================
@@ -11019,8 +10912,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .online-section-title:has(+ .online-timeline),
 .transaction-section-title:has(+ .transaction-timeline),
 .withdrawal-section-heading:has(+ .withdrawal-process) {
-    background: #a72537;
-    border-color: #a72537;
+    background: #166534;
+    border-color: #166534;
     padding: 22px 30px 20px;
 }
 
@@ -11035,7 +10928,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .online-section-title:has(+ .online-timeline) > p,
 .transaction-section-title:has(+ .transaction-timeline) > p,
 .withdrawal-section-heading:has(+ .withdrawal-process) > p {
-    color: #f6d9de;
+    color: #dcfce7;
 }
 
 /* ============================================================
@@ -11228,6 +11121,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* =========================================================
    DIANA END
    ========================================================= */
+
+
 /* =========================================================
        DIANA KASINTA PROSEDUR AKHIR
     ========================================================= */
