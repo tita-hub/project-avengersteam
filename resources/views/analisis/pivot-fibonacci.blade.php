@@ -25,7 +25,7 @@
     width: 100%;
     padding: 28px;
     background: #fff;
-    border: 2px solid #15803d;
+    border: 2px solid #166534;
     border-radius: 12px;
 }
 
@@ -61,12 +61,12 @@
     }
 
     .pf-tab:hover {
-        color: #15803d;
+        color: #166534;
         background: #f0fdf4;
     }
 
     .pf-tab.active {
-        color: #15803d;
+        color: #166534;
     }
 
     .pf-tab.active::after {
@@ -75,7 +75,7 @@
         bottom: -2px;
         left: 0;
         height: 3px;
-        background: #15803d;
+        background: #166534;
         content: "";
     }
 
@@ -116,7 +116,7 @@
     }
 
     .pf-field input:focus {
-        border-color: #15803d;
+        border-color: #166534;
         box-shadow: 0 0 0 3px rgba(21, 128, 61, .1);
     }
 
@@ -132,9 +132,9 @@
         gap: 8px;
         height: 44px;
         padding: 0 20px;
-        border: 1px solid #15803d;
+        border: 1px solid #166534;
         border-radius: 7px;
-        background: #15803d;
+        background: #166534;
         color: #fff;
         font-family: inherit;
         font-size: 13px;

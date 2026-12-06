@@ -12,10 +12,7 @@
     font-family: 'Arial', sans-serif;
 }
 
-
-/* ============================================================
-   HEADER
-   ============================================================ */
+/* HEADER */
 
 .produk-header {
     font-family: 'Arial', sans-serif;
@@ -26,8 +23,7 @@
 }
 
 .produk-header .label {
-    font-family: 'Arial', sans-serif;
-    color: #2d6fd2;
+    color: #166534;
     font-size: 14px;
     font-weight: bold;
     letter-spacing: 1.5px;
@@ -36,25 +32,25 @@
 }
 
 .produk-header h1 {
-    margin: 0 0 15px;
-    color: #173b29;
-    font-family: 'Arial', sans-serif;
-    font-size: 42px;
+    margin: 0;
+    font-size: 38px;
+    font-weight: 900;
+    color: #000000;
+    line-height: 1.2;
+    letter-spacing: .2px;
 }
 
 .produk-header p {
-    font-family: 'Arial', sans-serif;
-    margin: 0;
-    color: #65746b;
-    font-size: 17px;
-    line-height: 1.8;
+    margin: 12px auto 0;
+    max-width: 720px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.75;
+    color: #000000;
+    opacity: .9;
 }
 
-
-/* ============================================================
-   PRODUCT CARDS - PREMIUM REDESIGN
-   Hanya bagian kartu produk yang diperbarui
-   ============================================================ */
+/* PRODUCT CONTAINER */
 
 .produk-container {
     font-family: 'Arial', sans-serif;
@@ -66,54 +62,10 @@
     align-items: stretch;
 }
 
-/* ============================================================
-   JUDUL SECTION PRODUK
-   ============================================================ */
-
-/* ------------------------------------------------------------
-   JUDUL UTAMA : PRODUK PERDAGANGAN
-   ------------------------------------------------------------ */
-
-.produk-header h1 {
-    margin: 0;
-
-    font-size: 38px;
-    font-weight: 900;
-
-    color: #176b4d;
-
-    line-height: 1.2;
-    letter-spacing: .2px;
-}
-
-
-/* ------------------------------------------------------------
-   DESKRIPSI PRODUK PERDAGANGAN
-   ------------------------------------------------------------ */
-
-.produk-header p {
-    margin: 12px auto 0;
-
-    max-width: 720px;
-
-    font-size: 15px;
-    font-weight: 500;
-
-    line-height: 1.75;
-
-    color: #176b4d;
-
-    opacity: .82;
-}
-
-
-/* ------------------------------------------------------------
-   PRODUK UNGGULAN & PRODUK LAINNYA
-   ------------------------------------------------------------ */
+/* SECTION HEADING */
 
 .produk-section-heading {
     text-align: center;
-
     margin-bottom: 32px;
 }
 
@@ -123,47 +75,30 @@
 
 .produk-section-heading h2 {
     margin: 0;
-
     font-size: 28px;
     font-weight: 750;
-
-    color: #176b4d;
-
+    color: #171717;
     line-height: 1.25;
     letter-spacing: .2px;
 }
 
-
-/* ------------------------------------------------------------
-   GARIS AKSEN
-   ------------------------------------------------------------ */
-
 .produk-section-heading h2::after {
     content: "";
-
     display: block;
-
     width: 42px;
     height: 3px;
-
     margin: 11px auto 0;
-
     border-radius: 999px;
-
-    background: #176b4d;
+    background: #166534;
 }
 
-
-/* ============================================================
-   PRODUCT CARD
-   ============================================================ */
+/* PRODUCT CARD */
 
 .produk-card {
     --card-bg: #ffffff;
 
-    background:
-        linear-gradient(145deg, rgba(255,255,255,.98), rgba(248,250,252,.96));
-    border: 1px solid rgba(226,232,240,.92);
+    background: linear-gradient(145deg, #ffffff, #f9fafb);
+    border: 1px solid #e5e7eb;
     border-radius: 26px;
     padding: 26px 25px 22px;
     box-shadow:
@@ -172,7 +107,8 @@
 
     display: flex;
     flex-direction: column;
-    min-height: 620px;
+    min-height: 0;
+    height: auto;
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
@@ -198,8 +134,7 @@
     animation-delay: .28s;
 }
 
-
-/* premium accent line */
+/* ACCENT LINE */
 
 .produk-card::before {
     content: "";
@@ -226,10 +161,10 @@
 
 .produk-card:hover {
     transform: translateY(-12px);
-    border-color: color-mix(in srgb, var(--produk-color) 28%, #e2e8f0);
+    border-color: #166534;
     box-shadow:
         0 24px 55px rgba(15,23,42,.12),
-        0 8px 22px color-mix(in srgb, var(--produk-color) 12%, transparent);
+        0 8px 22px rgba(22,101,52,.12);
 }
 
 .produk-card:hover::before {
@@ -242,76 +177,23 @@
     opacity: .09;
 }
 
-
-/* ============================================================
-   NUMBER BADGE
-   ============================================================ */
-
-   /*
-.produk-card:nth-child(1)::marker {
-    display: none;
-}
-
-.produk-card:nth-child(1) .produk-category::before,
-.produk-card:nth-child(2) .produk-category::before,
-.produk-card:nth-child(3) .produk-category::before {
-    content: attr(data-number);
-}
-
-.produk-card:nth-child(1) .produk-category::before {
-    content: "01";
-}
-
-.produk-card:nth-child(2) .produk-category::before {
-    content: "02";
-}
-
-.produk-card:nth-child(3) .produk-category::before {
-    content: "03";
-}
-
-.produk-category::before {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 25px;
-    height: 25px;
-    margin-right: 8px;
-    border-radius: 50%;
-    background: color-mix(in srgb, var(--produk-color) 10%, white);
-    border: 1px solid color-mix(in srgb, var(--produk-color) 24%, white);
-    font-size: 10px;
-    letter-spacing: .5px;
-}
-/*
-
-
-/* ============================================================
-   IMAGE AREA - PRODUCT RECTANGULAR IMAGE
-   ============================================================ */
+/* IMAGE AREA */
 
 .produk-image-wrapper {
     width: 100% !important;
     aspect-ratio: 1.45 / 1 !important;
     height: auto !important;
-
     margin: 4px auto 22px;
     padding: 0;
-
     border-radius: 14px;
-    background: #f8fafc;
-
+    background: #f9fafb;
     display: block;
     position: relative;
     overflow: hidden;
-
-    border: 1px solid #e2e8f0;
+    border: 1px solid #e5e7eb;
     box-shadow: 0 8px 22px rgba(15, 23, 42, .08);
-
     transform: none !important;
 }
-
-/* Hilangkan dekorasi lingkaran */
 
 .produk-image-wrapper::before,
 .produk-image-wrapper::after {
@@ -319,46 +201,32 @@
     content: none !important;
 }
 
-/* Gambar utama */
-
 .produk-image-wrapper > img:not(.produk-currency-badge) {
     display: block;
-
     width: 100% !important;
     height: 100% !important;
-
     max-width: 100%;
     max-height: 100%;
-
     object-fit: contain !important;
     object-position: center;
-
     border-radius: 0 !important;
     clip-path: none !important;
-
     transform: none !important;
     transition: none !important;
     filter: none !important;
 }
 
-/* Logo mata uang AUD/USD */
-
 .produk-image-wrapper .produk-currency-badge {
     position: absolute;
     top: 10px;
     right: 10px;
-
     width: 65px !important;
     height: auto !important;
-
     object-fit: contain !important;
     border-radius: 0 !important;
-
     z-index: 5;
     transform: none !important;
 }
-
-/* Hilangkan efek zoom */
 
 .produk-card:hover .produk-image-wrapper,
 .produk-card:hover .produk-image-wrapper img {
@@ -366,25 +234,14 @@
     filter: none !important;
 }
 
-/* Responsive */
-
-@media (max-width: 650px) {
-    .produk-image-wrapper {
-        aspect-ratio: 1.45 / 1 !important;
-    }
-}
-
-
-/* ============================================================
-   CATEGORY
-   ============================================================ */
+/* CATEGORY */
 
 .produk-category {
     text-align: center;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1.8px;
-    color: var(--produk-color);
+    color: #166534;
     margin-bottom: 7px;
     min-height: 25px;
     display: flex;
@@ -393,14 +250,11 @@
     text-transform: uppercase;
 }
 
-
-/* ============================================================
-   TITLE
-   ============================================================ */
+/* TITLE */
 
 .produk-card h2 {
     font-family: 'Arial', sans-serif;
-    color: #111827;
+    color: #171717;
     text-align: center;
     font-size: 29px;
     line-height: 1.25;
@@ -416,25 +270,20 @@
 }
 
 .produk-card:hover h2 {
-    color: #172033;
+    color: #166534;
     transform: translateY(-2px);
 }
 
-
-/* ============================================================
-   DECORATION LINE
-   ============================================================ */
+/* DECORATION LINE */
 
 .produk-line {
     width: 42px;
     height: 3px;
     border-radius: 20px;
-    background: var(--produk-color);
+    background: #166534;
     margin: 0 auto 20px;
     flex-shrink: 0;
-    box-shadow:
-        0 3px 10px
-        color-mix(in srgb, var(--produk-color) 28%, transparent);
+    box-shadow: 0 3px 10px rgba(22,101,52,.18);
     transition:
         width .4s cubic-bezier(.2,.8,.2,1),
         box-shadow .4s ease;
@@ -442,18 +291,13 @@
 
 .produk-card:hover .produk-line {
     width: 78px;
-    box-shadow:
-        0 5px 16px
-        color-mix(in srgb, var(--produk-color) 38%, transparent);
+    box-shadow: 0 5px 16px rgba(22,101,52,.25);
 }
 
-
-/* ============================================================
-   DESCRIPTION
-   ============================================================ */
+/* DESCRIPTION */
 
 .produk-description {
-    color: #64748b;
+    color: #737373;
     text-align: center;
     font-size: 14px;
     line-height: 1.8;
@@ -465,24 +309,16 @@
     flex-shrink: 0;
 }
 
-
-/* ============================================================
-   PRODUCT INFO
-   ============================================================ */
+/* PRODUCT INFO */
 
 .produk-info {
     margin-top: 4px;
     padding: 15px 17px;
     border-radius: 15px;
-    background:
-        linear-gradient(
-            135deg,
-            color-mix(in srgb, var(--produk-color) 4%, #f8fafc),
-            #ffffff
-        );
-    border: 1px solid rgba(226,232,240,.75);
-    border-left: 3px solid var(--produk-color);
-    color: #64748b;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-left: 3px solid #166534;
+    color: #737373;
     font-size: 13px;
     line-height: 1.7;
     min-height: 100px;
@@ -496,40 +332,26 @@
 
 .produk-card:hover .produk-info {
     transform: translateY(-3px);
-    box-shadow:
-        0 9px 22px rgba(15,23,42,.06);
-    background:
-        linear-gradient(
-            135deg,
-            color-mix(in srgb, var(--produk-color) 7%, #f8fafc),
-            #ffffff
-        );
+    box-shadow: 0 9px 22px rgba(15,23,42,.06);
+    background: #ffffff;
 }
 
 .produk-info strong {
-    color: #263238;
+    color: #171717;
     display: inline-block;
     margin-bottom: 2px;
     font-size: 13px;
 }
 
-
-/* ============================================================
-   BUTTON
-   ============================================================ */
-.produk-card {
-    min-height: 0;
-    height: auto;
-}
+/* BUTTON */
 
 .btn-detail {
     width: 100%;
     height: 50px;
     border-radius: 13px;
-    border: 1px solid
-        color-mix(in srgb, var(--produk-color) 70%, #ffffff);
+    border: 1px solid #166534;
     background: #ffffff;
-    color: var(--produk-color);
+    color: #166534;
     font-size: 14px;
     font-weight: 800;
     letter-spacing: .15px;
@@ -550,9 +372,8 @@
     top: 0;
     width: 0;
     height: 100%;
-    background: var(--produk-color);
-    transition:
-        width .4s cubic-bezier(.2,.8,.2,1);
+    background: #166534;
+    transition: width .4s cubic-bezier(.2,.8,.2,1);
     z-index: 0;
 }
 
@@ -578,12 +399,10 @@
 }
 
 .btn-detail:hover {
-    color: white;
-    border-color: var(--produk-color);
+    color: #ffffff;
+    border-color: #166534;
     transform: translateY(-3px);
-    box-shadow:
-        0 10px 24px
-        color-mix(in srgb, var(--produk-color) 22%, transparent);
+    box-shadow: 0 10px 24px rgba(22,101,52,.18);
 }
 
 .btn-detail:active {
@@ -595,10 +414,7 @@
     z-index: 2;
 }
 
-
-/* ============================================================
-   SCROLL REVEAL
-   ============================================================ */
+/* SCROLL REVEAL */
 
 @keyframes productCardReveal {
     0% {
@@ -616,13 +432,9 @@
     }
 }
 
+/* RESPONSIVE */
 
-/* ============================================================
-   RESPONSIVE - CARD AREA
-   ============================================================ */
-
-@media(max-width: 1050px) {
-
+@media (max-width: 1050px) {
     .produk-container {
         grid-template-columns: 1fr;
         max-width: 560px;
@@ -632,11 +444,9 @@
     .produk-card {
         min-height: auto;
     }
-
 }
 
-@media(max-width: 650px) {
-
+@media (max-width: 650px) {
     .produk-container {
         gap: 20px;
     }
@@ -647,9 +457,7 @@
     }
 
     .produk-image-wrapper {
-        width: 138px;
-        height: 138px;
-        margin-bottom: 19px;
+        aspect-ratio: 1.45 / 1 !important;
     }
 
     .produk-card h2 {
@@ -664,11 +472,9 @@
     .produk-info {
         min-height: 96px;
     }
-
 }
 
-@media(prefers-reduced-motion: reduce) {
-
+@media (prefers-reduced-motion: reduce) {
     .produk-card,
     .produk-card *,
     .produk-card::before,
@@ -676,375 +482,206 @@
         animation: none !important;
         transition: none !important;
     }
-
 }
-
 
 /* ============================================================
    MODAL
    ============================================================ */
 
 .produk-modal {
-
     font-family: 'Arial', sans-serif;
-
     position: fixed;
-
     inset: 0;
-
     background: rgba(10, 20, 35, 0.55);
-
     backdrop-filter: blur(5px);
-
     display: none;
-
     align-items: center;
-
     justify-content: center;
-
     padding: 25px;
-
     z-index: 9999;
-
     opacity: 0;
 }
-
 
 .produk-modal.active {
-
     display: flex;
-
-    animation:
-        modalBackground 0.3s ease forwards;
-
+    animation: modalBackground 0.3s ease forwards;
 }
 
-
-/* ============================================================
-   MODAL BOX
-   ============================================================ */
+/* MODAL BOX */
 
 .produk-modal-box {
-
     font-family: 'Arial', sans-serif;
-
     width: min(900px, 100%);
-
     max-height: 90vh;
-
     overflow-y: auto;
-
-    background: white;
-
+    background: #ffffff;
     border-radius: 22px;
-
-    box-shadow:
-        0 25px 70px rgba(0,0,0,0.25);
-
+    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
     position: relative;
-
     transform: scale(0.85);
-
     opacity: 0;
-
-    animation:
-        modalOpen 0.35s ease forwards;
-
+    animation: modalOpen 0.35s ease forwards;
 }
 
-
-/* ============================================================
-   MODAL HEADER
-   ============================================================ */
+/* MODAL HEADER */
 
 .modal-header {
-
     display: flex;
-
     align-items: center;
-
     gap: 25px;
-
     padding: 30px;
-
-    border-bottom:
-        1px solid #edf0f3;
-
+    border-bottom: 1px solid #e5e7eb;
 }
-
 
 .modal-image {
-
     width: 125px;
-
     height: 125px;
-
     border-radius: 50%;
-
     object-fit: cover;
-
-    box-shadow:
-        0 8px 25px rgba(0,0,0,0.10);
-
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
     flex-shrink: 0;
-
 }
-
 
 .modal-title {
-
     flex: 1;
-
 }
-
 
 .modal-title small {
-
     display: block;
-
-    color: var(--produk-color);
-
+    color: #166534;
     font-weight: bold;
-
     margin-bottom: 7px;
-
     text-transform: uppercase;
-
 }
-
 
 .modal-title h2 {
-
     font-family: 'Arial', sans-serif;
-
     margin: 0;
-
-    color: #173b29;
-
+    color: #171717;
     font-size: 32px;
-
 }
 
-
-/* ============================================================
-   CLOSE BUTTON
-   ============================================================ */
-
-
-
+/* CLOSE BUTTON */
 
 .modal-close {
-
     position: sticky;
-
     top: 18px;
-
     margin-left: auto;
-
     margin-right: 20px;
-
     margin-bottom: -38px;
-
     width: 38px;
-
     height: 38px;
-
     border: none;
-
     border-radius: 50%;
-
-    background: #f1f4f7;
-
-    color: #444;
-
+    background: #f3f4f6;
+    color: #171717;
     font-size: 23px;
-
     cursor: pointer;
-
     transition:
         background 0.25s ease,
         transform 0.25s ease;
-
     z-index: 20;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
 }
 
 .modal-close:hover {
-
-    background: #e4e8ed;
-
-    transform:
-        rotate(90deg);
-
+    background: #e5e7eb;
+    transform: rotate(90deg);
 }
 
-
-/* ============================================================
-   MODAL CONTENT
-   ============================================================ */
+/* MODAL CONTENT */
 
 .modal-content {
-
     padding: 30px;
-
 }
 
 .modal-content h3 {
-
-    color: #173b29;
-
+    color: #171717;
     font-family: 'Arial', sans-serif;
-
     margin-top: 0;
-
     margin-bottom: 20px;
-
 }
 
-
-/* ============================================================
-   INFORMATION TABLE
-   ============================================================ */
+/* INFORMATION TABLE */
 
 .informasi-produk {
-
     display: grid;
-
-    grid-template-columns:
-        1fr 1.5fr;
-
-    border:
-        1px solid #e7ebef;
-
+    grid-template-columns: 1fr 1.5fr;
+    border: 1px solid #e5e7eb;
     border-radius: 14px;
-
     overflow: hidden;
-
     margin-bottom: 25px;
-
 }
 
 .info-label,
 .info-value {
-
     padding: 13px 16px;
-
-    border-bottom:
-        1px solid #edf0f3;
-
+    border-bottom: 1px solid #e5e7eb;
     font-size: 14px;
-
 }
 
 .info-label {
-
-    background: #f8fafc;
-
+    background: #f9fafb;
     font-weight: bold;
-
-    color: #53606d;
-
+    color: #737373;
 }
 
 .info-value {
-
-    color: #263238;
-
-    background: white;
-
+    color: #171717;
+    background: #ffffff;
 }
 
+/* RISK BOX */
 
-/* ============================================================
-   RISK BOX
-   ============================================================ */
-
-/* JARAK ANTARA CATATAN DAN CATATAN RISIKO */
 .produk-detail-note + .risk-box {
     margin-top: 18px !important;
 }
 
 .risk-box {
-
     padding: 18px 20px;
-
-    background: #fff8eb;
-
-    border:
-        1px solid #f4dfb3;
-
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
     border-radius: 13px;
-
-    color: #765b25;
-
+    color: #737373;
     font-size: 14px;
-
     line-height: 1.7;
-
 }
 
 .risk-box strong {
-
     display: block;
-
     margin-bottom: 5px;
-
+    color: #171717;
 }
 
-
-/* ============================================================
-   ANIMATION
-   ============================================================ */
+/* ANIMATION */
 
 @keyframes fadeDown {
-
     from {
-
         opacity: 0;
-
-        transform:
-            translateY(-25px);
+        transform: translateY(-25px);
     }
 
     to {
-
         opacity: 1;
-
-        transform:
-            translateY(0);
+        transform: translateY(0);
     }
-
 }
-
 
 @keyframes cardAppear {
-
     from {
-
         opacity: 0;
-
-        transform:
-            translateY(35px);
+        transform: translateY(35px);
     }
 
     to {
-
         opacity: 1;
-
-        transform:
-            translateY(0);
+        transform: translateY(0);
     }
-
 }
-
 
 @keyframes modalBackground {
-
     from {
         opacity: 0;
     }
@@ -1052,479 +689,570 @@
     to {
         opacity: 1;
     }
-
 }
-
 
 @keyframes modalOpen {
-
     from {
-
         opacity: 0;
-
-        transform:
-            scale(0.85)
-            translateY(20px);
+        transform: scale(0.85) translateY(20px);
     }
 
     to {
-
         opacity: 1;
-
-        transform:
-            scale(1)
-            translateY(0);
+        transform: scale(1) translateY(0);
     }
-
 }
 
+/* RESPONSIVE MODAL */
 
-/* ============================================================
-   RESPONSIVE
-   ============================================================ */
-
-@media(max-width: 1050px) {
-
+@media (max-width: 1050px) {
     .produk-container {
-
         grid-template-columns: 1fr;
-
         max-width: 550px;
-
     }
-
 }
 
-
-@media(max-width: 650px) {
-
+@media (max-width: 650px) {
     .produk-wrapper {
-
-        padding:
-            30px 20px 50px;
-
+        padding: 30px 20px 50px;
     }
 
     .produk-header h1 {
-
         font-size: 32px;
-
     }
 
     .produk-header p {
-
         font-size: 15px;
-
     }
 
     .produk-card {
-
         min-height: auto;
-
         padding: 25px;
-
     }
 
     .produk-description {
-
         height: auto;
-
         min-height: 100px;
-
     }
 
     .produk-info {
-
         height: auto;
-
         min-height: 100px;
-
     }
 
     .modal-header {
-
         flex-direction: column;
-
         text-align: center;
-
-        padding:
-            35px 25px 25px;
-
+        padding: 35px 25px 25px;
     }
 
     .modal-title h2 {
-
         font-size: 27px;
-
     }
 
     .informasi-produk {
-
         grid-template-columns: 1fr;
-
     }
-
 }
 
-
-/* ============================================================
-   BODY LOCK SAAT MODAL TERBUKA
-   ============================================================ */
+/* BODY LOCK */
 
 body.modal-open {
-
     overflow: hidden;
-
 }
-
 
 /* ============================================================
    DETAIL PRODUK - GOLD / NIKKEI / AUD
    ============================================================ */
 
 .produk-detail-modern {
-
     padding: 0 30px 35px;
-
 }
 
 .produk-detail-hero {
-
     text-align: center;
-
     padding: 10px 0 25px;
-
 }
 
 .produk-detail-hero img {
-
     width: 150px;
-
     height: 150px;
-
     object-fit: cover;
-
     border-radius: 50%;
-
     display: block;
-
     margin: 0 auto 22px;
-
-    border: 8px solid #fff;
-
+    border: 8px solid #ffffff;
     box-shadow: 0 12px 30px rgba(0,0,0,0.12);
-
 }
 
 .produk-detail-hero .detail-label {
-
     display: inline-block;
-
     padding: 6px 13px;
-
     border-radius: 999px;
-
-    background: #f7f8fa;
-
-    color: var(--produk-color);
-
+    background: #f3f4f6;
+    color: #166534;
     font-size: 12px;
-
     font-weight: 800;
-
     letter-spacing: 1px;
-
     text-transform: uppercase;
-
     margin-bottom: 10px;
-
 }
 
 .produk-detail-hero h2 {
-
     margin: 0;
-
-    color: #173b29;
-
+    color: #171717;
     font-family: 'Arial', sans-serif;
-
     font-size: 30px;
-
     line-height: 1.3;
-
 }
 
 .produk-detail-description {
-
     margin: 0 0 30px;
-
     padding: 22px 24px;
-
-    background: linear-gradient(135deg, #f8fafc, #ffffff);
-
-    border: 1px solid #e8edf1;
-
-    border-left: 4px solid var(--produk-color);
-
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #166534;
     border-radius: 15px;
-
-    color: #596579;
-
+    color: #737373;
     font-size: 15px;
-
     line-height: 1.9;
-
     text-align: justify;
+}
 
+.produk-detail-description p {
+    margin: 0;
 }
 
 .produk-spec-heading {
-
     display: flex;
-
     align-items: center;
-
     gap: 12px;
-
     margin: 0 0 15px;
-
 }
 
 .produk-spec-heading::before {
-
     content: "";
-
     width: 5px;
-
     height: 28px;
-
     border-radius: 8px;
-
-    background: var(--produk-color);
-
+    background: #166534;
     flex-shrink: 0;
-
 }
 
 .produk-spec-heading h3 {
-
     margin: 0 !important;
-
     font-size: 24px;
-
+    color: #171717;
 }
 
 .produk-table-title {
-
     margin: 0 0 12px;
-
-    color: #354152;
-
+    color: #171717;
     font-size: 14px;
-
     font-weight: 800;
-
     line-height: 1.6;
-    
-
 }
 
 .produk-table-wrapper {
-
     width: 100%;
-
     overflow-x: auto;
-
-    border: 1px solid #e4e9ee;
-
+    border: 1px solid #e5e7eb;
     border-radius: 15px;
-
     box-shadow: 0 8px 22px rgba(15,23,42,0.05);
-
     margin-bottom: 18px;
-
     -webkit-overflow-scrolling: touch;
-
 }
 
 .produk-detail-table {
-
     width: 100%;
-
     min-width: 720px;
-
     border-collapse: collapse;
-
-    background: #fff;
-
+    background: #ffffff;
     font-size: 13px;
-
 }
 
 .produk-detail-table th,
 .produk-detail-table td {
-
     padding: 12px 14px;
-
-    border-bottom: 1px solid #edf0f3;
-
+    border-bottom: 1px solid #e5e7eb;
     vertical-align: middle;
-
     line-height: 1.55;
-
 }
 
 .produk-detail-table thead th {
-
-    background: #173b29;
-
-    color: #fff;
-
+    background: #166534;
+    color: #ffffff;
     font-weight: 800;
-
     text-align: center;
-
     white-space: nowrap;
-
 }
 
 .produk-detail-table thead th:first-child {
-
     text-align: left;
-
     width: 34%;
-
 }
 
 .produk-detail-table tbody td:first-child {
-
-    color: #344054;
-
+    color: #171717;
     font-weight: 700;
-
-    background: #fafbfc;
-
+    background: #f9fafb;
 }
 
 .produk-detail-table tbody td:not(:first-child) {
-
-    color: #596579;
-
+    color: #737373;
 }
 
 .produk-detail-table tbody tr:last-child td {
-
     border-bottom: none;
-
 }
 
 .produk-detail-table tbody tr:hover td {
-
-    background: #fffdf6;
-
+    background: #f0fdf4;
 }
 
 .produk-detail-table .group-row td {
-
     padding-top: 8px;
-
     padding-bottom: 8px;
-
-    background: #f5f7f9;
-
-    color: #98a2b3;
-
+    background: #f3f4f6;
+    color: #737373;
     font-weight: 700;
-
     text-align: center;
-
 }
 
 .produk-detail-note {
-
     margin-top: 18px;
-
     padding: 15px 18px;
-
     border-radius: 12px;
-
-    background: #fffaf0;
-
-    border: 1px solid #f1dfb7;
-
-    color: #765b25;
-
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    color: #737373;
     font-size: 13px;
-
     line-height: 1.7;
-
 }
 
 .produk-detail-note strong {
-
-    color: #5f481d;
-
+    color: #171717;
 }
 
 .produk-risk-modern {
-
     margin-top: 18px;
-
 }
 
-@media(max-width: 650px) {
+/* RESPONSIVE DETAIL */
 
+@media (max-width: 650px) {
     .produk-detail-modern {
-
         padding: 0 20px 28px;
-
     }
 
     .produk-detail-hero img {
-
         width: 125px;
-
         height: 125px;
-
     }
 
     .produk-detail-hero h2 {
-
         font-size: 25px;
-
     }
 
     .produk-detail-description {
-
         padding: 18px;
-
         font-size: 14px;
-
         line-height: 1.8;
-
     }
 
     .produk-spec-heading h3 {
-
         font-size: 21px;
-
     }
 
     .produk-detail-table {
-
         min-width: 680px;
-
         font-size: 12px;
-
     }
 
     .produk-detail-table th,
     .produk-detail-table td {
-
         padding: 10px 11px;
+    }
+}
 
+/* SAMAKAN WARNA AKSEN SEMUA KARTU PRODUK */
+
+.produk-card {
+    --produk-color: #166534 !important;
+}
+
+.produk-card::before {
+    display: none !important;
+}
+
+/* ============================================================
+   DETAIL PRODUK - DESAIN SERAGAM SEMUA MODAL
+   ============================================================ */
+
+.produk-modal-box {
+    --produk-color: #166534;
+    background: #ffffff;
+    color: #171717;
+}
+
+/* KONTEN */
+
+.produk-detail-modern {
+    padding: 0 30px 35px;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.produk-detail-hero {
+    text-align: center;
+    padding: 10px 0 25px;
+}
+
+.produk-detail-hero img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 22px;
+    border: 8px solid #ffffff;
+    box-shadow: 0 12px 30px rgba(0,0,0,.10);
+}
+
+/* LABEL KATEGORI */
+
+.produk-detail-hero .detail-label {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: #f0fdf4;
+    color: #166534;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* JUDUL */
+
+.produk-detail-hero h2 {
+    margin: 0;
+    color: #171717;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    line-height: 1.3;
+    font-weight: 750;
+}
+
+/* KODE INSTRUMEN */
+
+.produk-kode {
+    display: block;
+    margin-top: 6px;
+    color: #737373;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* DESKRIPSI */
+
+.produk-detail-description {
+    margin: 0 0 30px;
+    padding: 22px 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #166534;
+    border-radius: 15px;
+    color: #737373;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* JUDUL SPESIFIKASI */
+
+.produk-spec-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 15px;
+}
+
+.produk-spec-heading::before {
+    content: "";
+    width: 5px;
+    height: 28px;
+    border-radius: 8px;
+    background: #166534;
+    flex-shrink: 0;
+}
+
+.produk-spec-heading h3 {
+    margin: 0 !important;
+    font-size: 24px;
+    color: #171717;
+}
+
+/* JUDUL TABEL */
+
+.produk-table-title {
+    margin: 0 0 12px;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.6;
+}
+
+/* PEMBUNGKUS TABEL */
+
+.produk-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    box-shadow: 0 8px 22px rgba(15,23,42,.05);
+    margin-bottom: 18px;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* TABEL */
+
+.produk-detail-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+.produk-detail-table th,
+.produk-detail-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+    line-height: 1.55;
+}
+
+.produk-detail-table thead th {
+    background: #166534;
+    color: #ffffff;
+    font-weight: 800;
+    text-align: center;
+}
+
+.produk-detail-table tbody td:first-child {
+    color: #171717;
+    font-weight: 700;
+    background: #f9fafb;
+}
+
+.produk-detail-table tbody td:not(:first-child) {
+    color: #737373;
+}
+
+.produk-detail-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.produk-detail-table tbody tr:hover td {
+    background: #f0fdf4;
+}
+
+/* BARIS PEMISAH */
+
+.produk-detail-table .group-row td,
+.produk-detail-table .table-separator td {
+    background: #f3f4f6;
+    color: #737373;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* CATATAN */
+
+.produk-detail-note {
+    margin-top: 18px;
+    padding: 15px 18px;
+    border-radius: 12px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    color: #737373;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.produk-detail-note strong {
+    color: #171717;
+}
+
+/* RISIKO */
+
+.risk-box {
+    margin-top: 18px;
+    padding: 18px 20px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 13px;
+    color: #737373;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.risk-box strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #171717;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .produk-detail-modern {
+        padding: 0 20px 28px;
     }
 
+    .produk-detail-hero img {
+        width: 125px;
+        height: 125px;
+    }
+
+    .produk-detail-hero h2 {
+        font-size: 25px;
+    }
+
+    .produk-detail-description {
+        padding: 18px;
+        font-size: 14px;
+    }
+
+    .produk-spec-heading h3 {
+        font-size: 21px;
+    }
+
+    .produk-detail-table {
+        min-width: 680px;
+        font-size: 12px;
+    }
+
+    .produk-detail-table th,
+    .produk-detail-table td {
+        padding: 10px 11px;
+    }
+}
+
+.produk-detail-modern .detail-label {
+    display: inline-block !important;
+    padding: 6px 13px !important;
+    border-radius: 999px !important;
+    background: #f0fdf4 !important;
+    color: #166534 !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
 }
 
 </style>
@@ -1621,7 +1349,8 @@ body.modal-open {
 
             </div>
 
-            <div class="produk-modal" id="modalEmas" onclick="tutupJikaBackground(event)">
+            
+<div class="produk-modal" id="modalEmas" onclick="tutupJikaBackground(event)">
     <div class="produk-modal-box">
 
         <button class="modal-close" onclick="tutupProduk()">
@@ -1630,15 +1359,22 @@ body.modal-open {
 
         <div class="produk-detail-modern">
 
+            <!-- HEADER PRODUK -->
             <div class="produk-detail-hero">
-                <img src="{{ asset('images/produk/emas.png') }}" alt="Emas Gold">
-                <div>
-                    <span>KOMODITAS</span>
-                    <h2>Emas (Gold)</h2>
-                    <strong>XUL10 &amp; XULF</strong>
-                </div>
+
+                <img
+                    src="{{ asset('images/produk/emas.png') }}"
+                    alt="Emas Gold"
+                >
+
+                <span class="detail-label">KOMODITAS</span>
+
+                <h2>Emas (Gold)</h2>
+
             </div>
 
+
+            <!-- DESKRIPSI PRODUK -->
             <div class="produk-detail-description">
 
                 <p>
@@ -1668,18 +1404,25 @@ body.modal-open {
 
             </div>
 
+
+            <!-- SPESIFIKASI PRODUK -->
             <div class="produk-spec-heading">
                 <h3>Spesifikasi Produk</h3>
             </div>
 
-            <div class="produk-detail-table">
 
-                <h4>
-                    Tabel Spesifikasi Kontrak Gulir Harian Emas Loco London
-                    (XUL10 &amp; XULF)
-                </h4>
+            <!-- JUDUL TABEL -->
+            <div class="produk-table-title">
+                Tabel Spesifikasi Kontrak Gulir Harian Emas Loco London
+                (XUL10 &amp; XULF)
+            </div>
 
-                <table>
+
+            <!-- TABEL SPESIFIKASI -->
+            <div class="produk-table-wrapper">
+
+                <table class="produk-detail-table">
+
                     <thead>
                         <tr>
                             <th>Items</th>
@@ -1841,23 +1584,34 @@ body.modal-open {
                         </tr>
 
                     </tbody>
+
                 </table>
 
             </div>
 
+
+            <!-- CATATAN -->
             <div class="produk-detail-note">
+
                 <strong>* Catatan:</strong>
+
                 Perubahan biaya PPN menjadi 11%
                 (Efektif Pertanggal 01 April 2022)
+
             </div>
 
+
+            <!-- CATATAN RISIKO -->
             <div class="risk-box">
+
                 <strong>⚠️ Catatan Risiko</strong>
+
                 <p>
                     Perdagangan berjangka memiliki risiko dan dapat menyebabkan
                     kerugian. Pastikan memahami karakteristik dan risiko produk
                     sebelum melakukan transaksi.
                 </p>
+
             </div>
 
         </div>
@@ -2885,21 +2639,19 @@ body.modal-open {
                 >
 
                 <div>
-                    <div class="produk-category">
+                    <div class="detail-label">
                         KOMODITAS
                     </div>
 
                     <h2>Brent Crude Oil</h2>
 
-                    <p>
-                        BCO10_BBJ &amp; BCOF_BBJ
-                    </p>
+                    
                 </div>
             </div>
 
 
             <div class="produk-detail-description">
-
+                
                 <p>
                     Produk Derivatif Brent Crude Oil merupakan instrumen
                     perdagangan berbasis harga minyak mentah Brent, salah
@@ -2908,9 +2660,6 @@ body.modal-open {
                     energi internasional, harga Brent mencerminkan kondisi
                     geopolitik, level produksi global, serta dinamika
                     permintaan dan penawaran energi dunia.
-                </p>
-
-                <p>
                     Instrumen derivatif ini memberikan kesempatan bagi
                     investor untuk berpartisipasi dalam pergerakan harga
                     minyak tanpa perlu memiliki aset fisiknya. Volatilitas
@@ -2919,9 +2668,6 @@ body.modal-open {
                     yang memburu peluang capital gain maupun yang
                     membutuhkan sarana lindung nilai (hedging) dari risiko
                     fluktuasi harga minyak.
-                </p>
-
-                <p>
                     Dengan likuiditas kuat dan transparansi harga yang
                     mengikuti pasar global, Produk Derivatif Brent Crude
                     Oil dapat dimanfaatkan untuk strategi jangka pendek
@@ -2930,9 +2676,6 @@ body.modal-open {
                     secara efisien dan terstruktur, sekaligus merespons
                     perubahan-perubahan fundamental yang mempengaruhi
                     harga minyak dunia.
-                </p>
-
-                <p>
                     Produk ini menjadi salah satu instrumen unggulan bagi
                     pelaku pasar yang ingin memanfaatkan potensi besar di
                     sektor energi global yang terus bergerak cepat dan
@@ -3175,15 +2918,11 @@ body.modal-open {
 
                 <div>
 
-                    <div class="produk-category">
+                    <div class="detail-label">
                         FOREX
                     </div>
 
                     <h2>GBP/USD</h2>
-
-                    <p>
-                        GU10F_BBJ &amp; GU1010_BBJ
-                    </p>
 
                 </div>
 
@@ -3198,31 +2937,19 @@ body.modal-open {
                     Pergerakannya kerap bertenaga, dipengaruhi oleh
                     dinamika ekonomi Inggris dan Amerika Serikat yang
                     sama-sama punya pengaruh besar di kancah global.
-                </p>
-
-                <p>
                     Bagi trader yang menyukai peluang dengan ritme cepat
                     namun terukur, pasangan ini menjadi arena strategis.
                     Dengan volatilitas yang menarik, GBP/USD menawarkan
                     ruang bagi Anda untuk memanfaatkan rilis data ekonomi,
                     perubahan kebijakan moneter, hingga sentimen pasar
                     yang bergeser dari waktu ke waktu.
-                </p>
-
-                <p>
                     Fluktuasi Pound terhadap Dolar sering kali menghadirkan
                     momentum yang bisa dimaksimalkan melalui strategi yang
                     tepat.
-                </p>
-
-                <p>
                     Melalui platform kami, Anda mendapatkan akses pada
                     eksekusi yang responsif, chart real-time, serta
                     transparansi harga yang memudahkan Anda membaca pola
                     dan peluang.
-                </p>
-
-                <p>
                     Baik ketika Pound menguat karena prospek ekonomi yang
                     solid, maupun saat Dolar mengambil alih panggung
                     berkat data fundamental yang kuat—setiap fase membawa
@@ -3501,15 +3228,11 @@ body.modal-open {
 
                 <div>
 
-                    <div class="produk-category">
+                    <div class="detail-label">
                         FOREX
                     </div>
 
                     <h2>EUR/USD</h2>
-
-                    <p>
-                        EU1010_BBJ &amp; EU10F_BBJ
-                    </p>
 
                 </div>
 
@@ -3525,29 +3248,17 @@ body.modal-open {
                     dua ekonomi raksasa—zona Euro dan Amerika Serikat—
                     yang setiap gerak datanya bisa membuka peluang baru
                     bagi trader yang sigap.
-                </p>
-
-                <p>
                     Dengan likuiditas tinggi, spread yang kompetitif,
                     dan akses informasi yang melimpah, EUR/USD menjadi
                     instrumen yang cocok untuk trader yang ingin
                     memanfaatkan dinamika ekonomi global.
-                </p>
-
-                <p>
                     Rilis data inflasi, kebijakan suku bunga, hingga
                     sentimen pasar internasional sering kali menjadi
                     pemantik pergerakan harga yang menarik untuk
                     ditangkap.
-                </p>
-
-                <p>
                     Melalui platform kami, Anda bisa menikmati eksekusi
                     cepat, analisis real-time, serta fleksibilitas untuk
                     membuka posisi dalam berbagai kondisi pasar.
-                </p>
-
-                <p>
                     Baik saat Euro menguat karena optimisme ekonomi,
                     maupun ketika Dolar menunjukkan taringnya lewat
                     data tenaga kerja—setiap momentum adalah kesempatan.
@@ -3817,15 +3528,11 @@ body.modal-open {
 
                 <div>
 
-                    <div class="produk-category">
+                    <div class="detail-label">
                         FOREX
                     </div>
 
                     <h2>USD/CHF</h2>
-
-                    <p>
-                        UC10F_BBJ &amp; UC1010_BBJ
-                    </p>
 
                 </div>
 
@@ -3839,36 +3546,21 @@ body.modal-open {
                     menjadi arena yang mencerminkan pertarungan antara
                     dorongan pertumbuhan ekonomi Amerika Serikat dan
                     ketenangan Franc Swiss sebagai aset pelindung nilai.
-                </p>
-
-                <p>
                     Pasangan ini ibarat dialog antara ekspansi dan
                     kehati-hatian—di mana setiap rilis data, perubahan
                     kebijakan moneter, atau gejolak geopolitik dapat
                     memicu peluang bagi trader yang peka terhadap
                     sentimen.
-                </p>
-
-                <p>
                     Dengan karakter pergerakan yang relatif stabil,
                     likuiditas yang solid, serta spread yang kompetitif,
                     USD/CHF cocok bagi trader yang mengutamakan presisi
                     dan manajemen risiko.
-                </p>
-
-                <p>
                     Data inflasi AS, arah suku bunga The Fed, hingga
                     aliran dana menuju safe haven sering menjadi katalis
                     utama pergerakan harga.
-                </p>
-
-                <p>
                     Melalui platform kami, Anda dapat memanfaatkan
                     eksekusi cepat, analisis real-time, dan fleksibilitas
                     strategi di berbagai kondisi pasar.
-                </p>
-
-                <p>
                     Baik saat Dolar AS menguat karena data ekonomi yang
                     solid, maupun ketika Franc Swiss mengambil peran
                     utama di tengah ketidakpastian global—setiap
@@ -4141,15 +3833,11 @@ body.modal-open {
 
                 <div>
 
-                    <div class="produk-category">
+                    <div class="detail-label">
                         FOREX
                     </div>
 
                     <h2>USD/JPY</h2>
-
-                    <p>
-                        UJ1010_BBJ &amp; UJ10F_BBJ
-                    </p>
 
                 </div>
 
@@ -4166,26 +3854,17 @@ body.modal-open {
                     menciptakan ritme harga yang sering membuka peluang
                     menarik—baik bagi trader agresif maupun yang bermain
                     strategi berlapis.
-                </p>
-
-                <p>
                     Ketika sentimen risiko dunia berubah, USD/JPY
                     biasanya bergerak terlebih dahulu. Dolar menguat
                     saat ekonomi AS menunjukkan keperkasaannya,
                     sementara Yen mengambil alih panggung ketika pasar
                     membutuhkan perlindungan.
-                </p>
-
-                <p>
                     Pergantian tempo inilah yang kerap menjadi ruang
                     bagi trader untuk memaksimalkan momentum. Dengan
                     akses ke eksekusi cepat, transparansi harga, dan
                     analisis real-time, Anda dapat membaca transisi
                     sentimen dan mengubahnya menjadi keputusan yang
                     lebih tajam.
-                </p>
-
-                <p>
                     Pergerakan harian USD/JPY menawarkan kombinasi
                     keseimbangan dan dinamika—cukup stabil untuk dibaca,
                     cukup aktif untuk dimanfaatkan.
@@ -4439,147 +4118,206 @@ body.modal-open {
 ============================================================= --}}
 
 
+
 <div
-
     id="modalNikkei"
-
     class="produk-modal"
-
     onclick="tutupJikaBackground(event)"
-
 >
+    <div class="produk-modal-box">
 
-    <div
-
-        class="produk-modal-box"
-
-        style="--produk-color: #8d2634;"
-
-    >
-
-        <button
-
-            class="modal-close"
-
-            onclick="tutupProduk()"
-
-        >
-
-            ×
-
+        <button class="modal-close" onclick="tutupProduk()">
+            &times;
         </button>
-
-
 
         <div class="produk-detail-modern">
 
+            <!-- HEADER PRODUK -->
             <div class="produk-detail-hero">
 
                 <img
-
                     src="{{ asset('images/produk/nikkei.png') }}"
-
                     alt="Nikkei 225"
-
                 >
 
-
-
-                <span class="detail-label">Indeks Saham</span>
+                <span class="detail-label">INDEKS SAHAM</span>
 
                 <h2>Produk Derivatif Indeks Nikkei 225 (SGX)</h2>
 
             </div>
 
 
+            <!-- DESKRIPSI PRODUK -->
+            <div class="produk-detail-description">
 
-            <p class="produk-detail-description">
+                <p>
+                    Produk Derivatif Indeks Nikkei 225 (SGX) merupakan instrumen perdagangan berbasis pergerakan Indeks Nikkei 225, salah satu indeks saham paling berpengaruh di dunia yang merefleksikan kinerja 225 perusahaan besar Jepang. Diperdagangkan melalui Singapore Exchange (SGX), kontrak derivatif ini menawarkan akses yang stabil, likuid, dan terstandarisasi bagi investor yang ingin berpartisipasi dalam dinamika pasar saham Jepang. Sebagai barometer utama ekonomi Jepang, pergerakan Nikkei 225 dipengaruhi oleh sentimen global, kebijakan moneter Jepang, perkembangan teknologi, hingga kondisi industri manufaktur. Fluktuasi harga yang dinamis tersebut memberikan peluang strategis bagi pelaku pasar untuk memperoleh capital gain, sekaligus menjadi instrumen lindung nilai (hedging) terhadap risiko portofolio. Melalui Produk Derivatif Indeks Nikkei 225 yang diperdagangkan di SGX, investor dapat memanfaatkan keunggulan transparansi harga, efisiensi eksekusi, dan likuiditas yang kuat. Instrumen ini menjadi pilihan menarik bagi mereka yang ingin memanfaatkan potensi pertumbuhan ekonomi Jepang dan pergerakan pasar Asia secara terstruktur dan fleksibel.
+                </p>
 
-                Produk Derivatif Indeks Nikkei 225 (SGX) merupakan instrumen perdagangan berbasis pergerakan Indeks Nikkei 225, salah satu indeks saham paling berpengaruh di dunia yang merefleksikan kinerja 225 perusahaan besar Jepang. Diperdagangkan melalui Singapore Exchange (SGX), kontrak derivatif ini menawarkan akses yang stabil, likuid, dan terstandarisasi bagi investor yang ingin berpartisipasi dalam dinamika pasar saham Jepang. Sebagai barometer utama ekonomi Jepang, pergerakan Nikkei 225 dipengaruhi oleh sentimen global, kebijakan moneter Jepang, perkembangan teknologi, hingga kondisi industri manufaktur. Fluktuasi harga yang dinamis tersebut memberikan peluang strategis bagi pelaku pasar untuk memperoleh capital gain, sekaligus menjadi instrumen lindung nilai (hedging) terhadap risiko portofolio. Melalui Produk Derivatif Indeks Nikkei 225 yang diperdagangkan di SGX, investor dapat memanfaatkan keunggulan transparansi harga, efisiensi eksekusi, dan likuiditas yang kuat. Instrumen ini menjadi pilihan menarik bagi mereka yang ingin memanfaatkan potensi pertumbuhan ekonomi Jepang dan pergerakan pasar Asia secara terstruktur dan fleksibel.
-
-            </p>
+            </div>
 
 
-
+            <!-- SPESIFIKASI PRODUK -->
             <div class="produk-spec-heading">
-
                 <h3>Spesifikasi Produk</h3>
-
             </div>
 
 
-
+            <!-- JUDUL TABEL -->
             <div class="produk-table-title">
-
-                Tabel Periodik Spesifikasi Kontrak Gulir Indeks Saham Jepang (JPK50_BBJ &amp; JPK5U_BBJ)
-
+                Tabel Periodik Spesifikasi Kontrak Gulir Indeks Saham Jepang
+                (JPK50_BBJ &amp; JPK5U_BBJ)
             </div>
 
 
-
+            <!-- TABEL SPESIFIKASI -->
             <div class="produk-table-wrapper">
 
                 <table class="produk-detail-table">
 
                     <thead>
-
                         <tr>
-
                             <th>Items</th>
-
                             <th>JPK50_BBJ</th>
-
                             <th>JPK5U_BBJ</th>
-
                         </tr>
-
                     </thead>
 
                     <tbody>
 
-                        <tr><td>Kode Kontrak</td><td>JPK50_BBJ</td><td>JPK5U_BBJ</td></tr>
+                        <tr>
+                            <td>Kode Kontrak</td>
+                            <td>JPK50_BBJ</td>
+                            <td>JPK5U_BBJ</td>
+                        </tr>
 
-                        <tr><td>Kurs</td><td>Tetap (USD 1 = IDR 10,000)</td><td>Mengambang (USD)</td></tr>
+                        <tr>
+                            <td>Kurs</td>
+                            <td>Tetap (USD 1 = IDR 10,000)</td>
+                            <td>Mengambang (USD)</td>
+                        </tr>
 
-                        <tr><td>Kode Kontrak</td><td>IDR 50,000 / poin</td><td>USD 5 / poin</td></tr>
+                        <tr>
+                            <td>Kode Kontrak</td>
+                            <td>IDR 50,000 / poin</td>
+                            <td>USD 5 / poin</td>
+                        </tr>
 
-                        <tr><td>Jam Perdagangan</td><td>Senin - Jum'at<br>Sesi I : 06:30 – 13:55 WIB<br>Sesi II : 14:10 – 03:45 WIB</td><td>Senin - Jum'at<br>Sesi I : 06:30 – 13:55 WIB<br>Sesi II : 14:10 – 03:45 WIB</td></tr>
+                        <tr>
+                            <td>Jam Perdagangan</td>
+                            <td>
+                                Senin - Jum'at<br>
+                                Sesi I : 06:30 – 13:55 WIB<br>
+                                Sesi II : 14:10 – 03:45 WIB
+                            </td>
+                            <td>
+                                Senin - Jum'at<br>
+                                Sesi I : 06:30 – 13:55 WIB<br>
+                                Sesi II : 14:10 – 03:45 WIB
+                            </td>
+                        </tr>
 
-                        <tr class="group-row"><td colspan="3">.</td></tr>
+                        <tr class="group-row">
+                            <td colspan="3">.</td>
+                        </tr>
 
-                        <tr><td>Margin untuk Transaksi Harian</td><td>IDR 10,000,000 / lot</td><td>USD 1,000 / lot</td></tr>
+                        <tr>
+                            <td>Margin untuk Transaksi Harian</td>
+                            <td>IDR 10,000,000 / lot</td>
+                            <td>USD 1,000 / lot</td>
+                        </tr>
 
-                        <tr><td>Margin untuk Transaksi Menginap</td><td>IDR 20,000,000 / lot</td><td>USD 2,000 / lot</td></tr>
+                        <tr>
+                            <td>Margin untuk Transaksi Menginap</td>
+                            <td>IDR 20,000,000 / lot</td>
+                            <td>USD 2,000 / lot</td>
+                        </tr>
 
-                        <tr><td>Komisi</td><td>IDR 150,000 / lot / sisi</td><td>USD 15 / lot / sisi</td></tr>
+                        <tr>
+                            <td>Komisi</td>
+                            <td>IDR 150,000 / lot / sisi</td>
+                            <td>USD 15 / lot / sisi</td>
+                        </tr>
 
-                        <tr><td>Biaya Menginap untuk Jual / Beli</td><td>IDR 20,000 / lot / malam</td><td>USD 2 / lot / malam</td></tr>
+                        <tr>
+                            <td>Biaya Menginap untuk Jual / Beli</td>
+                            <td>IDR 20,000 / lot / malam</td>
+                            <td>USD 2 / lot / malam</td>
+                        </tr>
 
-                        <tr><td>PPN*</td><td>11 % dari Komisi dan Biaya Menginap untuk Jual/Beli</td><td>11 % dari Komisi dan Biaya Menginap untuk Jual/Beli</td></tr>
+                        <tr>
+                            <td>PPN*</td>
+                            <td>11 % dari Komisi dan Biaya Menginap untuk Jual/Beli</td>
+                            <td>11 % dari Komisi dan Biaya Menginap untuk Jual/Beli</td>
+                        </tr>
 
-                        <tr><td>Maintenance Margin</td><td>70% dari Kebutuhan Margin</td><td>70% dari Kebutuhan Margin</td></tr>
+                        <tr>
+                            <td>Maintenance Margin</td>
+                            <td>70% dari Kebutuhan Margin</td>
+                            <td>70% dari Kebutuhan Margin</td>
+                        </tr>
 
-                        <tr><td>Auto Liquidasi</td><td>30% dari Kebutuhan Margin</td><td>30% dari Kebutuhan Margin</td></tr>
+                        <tr>
+                            <td>Auto Liquidasi</td>
+                            <td>30% dari Kebutuhan Margin</td>
+                            <td>30% dari Kebutuhan Margin</td>
+                        </tr>
 
-                        <tr class="group-row"><td colspan="3">.</td></tr>
+                        <tr class="group-row">
+                            <td colspan="3">.</td>
+                        </tr>
 
-                        <tr><td>Sumber Harga</td><td>Winquote / Telequote</td><td>Winquote / Telequote</td></tr>
+                        <tr>
+                            <td>Sumber Harga</td>
+                            <td>Winquote / Telequote</td>
+                            <td>Winquote / Telequote</td>
+                        </tr>
 
-                        <tr><td>Harga Acuan</td><td>Last Trade</td><td>Last Trade</td></tr>
+                        <tr>
+                            <td>Harga Acuan</td>
+                            <td>Last Trade</td>
+                            <td>Last Trade</td>
+                        </tr>
 
-                        <tr><td>Spread Kuotasi Harga Minimum</td><td>10 Poin/sisi</td><td>10 Poin/sisi</td></tr>
+                        <tr>
+                            <td>Spread Kuotasi Harga Minimum</td>
+                            <td>10 Poin/sisi</td>
+                            <td>10 Poin/sisi</td>
+                        </tr>
 
-                        <tr><td>Spread Kuotasi Harga Hectic</td><td>Based on market</td><td>Based on market</td></tr>
+                        <tr>
+                            <td>Spread Kuotasi Harga Hectic</td>
+                            <td>Based on market</td>
+                            <td>Based on market</td>
+                        </tr>
 
-                        <tr><td>Pergerakan Harga Minimum</td><td>5 Poin</td><td>5 Poin</td></tr>
+                        <tr>
+                            <td>Pergerakan Harga Minimum</td>
+                            <td>5 Poin</td>
+                            <td>5 Poin</td>
+                        </tr>
 
-                        <tr><td>Rentang Harga untuk Limit dan Stop Order</td><td>20 – 500 Poin</td><td>20 – 500 Poin</td></tr>
+                        <tr>
+                            <td>Rentang Harga untuk Limit dan Stop Order</td>
+                            <td>20 – 500 Poin</td>
+                            <td>20 – 500 Poin</td>
+                        </tr>
 
-                        <tr><td>Rentang Harga Hectic untuk Limit dan Stop Order</td><td>Berdasarkan harga pasar</td><td>Berdasarkan harga pasar</td></tr>
+                        <tr>
+                            <td>Rentang Harga Hectic untuk Limit dan Stop Order</td>
+                            <td>Berdasarkan harga pasar</td>
+                            <td>Berdasarkan harga pasar</td>
+                        </tr>
 
-                        <tr><td>Penyelesaian</td><td>Cash Settlement</td><td>Cash Settlement</td></tr>
+                        <tr>
+                            <td>Penyelesaian</td>
+                            <td>Cash Settlement</td>
+                            <td>Cash Settlement</td>
+                        </tr>
 
-                        <tr class="group-row"><td colspan="3">.</td></tr>
+                        <tr class="group-row">
+                            <td colspan="3">.</td>
+                        </tr>
 
                     </tbody>
 
@@ -4588,7 +4326,7 @@ body.modal-open {
             </div>
 
 
-
+            <!-- CATATAN -->
             <div class="produk-detail-note">
 
                 <strong>Catatan:</strong><br>
@@ -4602,19 +4340,20 @@ body.modal-open {
             </div>
 
 
-
+            <!-- CATATAN RISIKO -->
             <div class="risk-box produk-risk-modern">
 
                 <strong>⚠️ Catatan Risiko</strong>
 
-                Perdagangan indeks memiliki risiko. Pergerakan pasar dapat menyebabkan keuntungan maupun kerugian.
+                <p>
+                    Perdagangan indeks memiliki risiko. Pergerakan pasar dapat menyebabkan keuntungan maupun kerugian.
+                </p>
 
             </div>
 
         </div>
 
     </div>
-
 </div>
 
 
