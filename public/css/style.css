@@ -381,7 +381,7 @@
     margin: 0 auto 35px;
     padding: 30px;
     background: #ffffff;
-    border: 3px solid #a72537;
+    border: 3px solid #166534;
     border-radius: 18px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
 }
@@ -473,7 +473,7 @@
     justify-content: center;
     border-radius: 10px;
     background: #f0fdf4;
-    color: #16a34a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -557,7 +557,7 @@
 
 .certificate-title {
     margin: 0 0 6px;
-    color: #16a34a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -1131,7 +1131,7 @@ body.modal-open {
     left: 0;
     width: 100%;
     height: 4px;
-    background: linear-gradient(90deg, #198754 33%, #ffffff 33%, #ffffff 66%, #a72537 66%);
+    background: linear-gradient(90deg, #166534 33%, #ffffff 33%, #ffffff 66%, #a72537 66%);
 }
 
 
@@ -1316,7 +1316,7 @@ body.modal-open {
 }
 
 .email-link {
-    color: #176b4d;
+    color: #166534;
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
@@ -1338,7 +1338,7 @@ body.modal-open {
     border: none;
     border-radius: 6px;
     background: transparent;
-    color: #176b4d;
+    color: #166534;
     padding: 0;
     cursor: pointer;
     font-size: 15px;
@@ -1574,7 +1574,7 @@ body.modal-open {
 
     text-decoration: none;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 12px;
 
@@ -1660,7 +1660,7 @@ body.modal-open {
 .news-card h3 {
     margin: 0 0 8px;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 14px;
 
@@ -1706,7 +1706,7 @@ body.modal-open {
 
     border-radius: 4px;
 
-    background: #00a84f;
+    background: #166534;
 
     color: #ffffff;
 
@@ -1723,7 +1723,7 @@ body.modal-open {
 }
 
 .read-btn:hover {
-    background: #008b41;
+    background: #166534;
 
     transform: translateY(-2px);
 
@@ -1751,7 +1751,7 @@ body.modal-open {
 .news-page .news-list-card {
     background: #ffffff;
 
-    border: 2px solid #108040;
+    border: 2px solid #166534;
 
     border-radius:
         18px;
@@ -1836,13 +1836,13 @@ body.modal-open {
 }
 
 .source-btn {
-    background: #00a84f;
+    background: #166534;
 
     color: #ffffff;
 }
 
 .source-btn:hover {
-    background: #008b41;
+    background: #166534;
 }
 
 
@@ -1873,7 +1873,7 @@ body.modal-open {
 
     margin-bottom: 10px;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 10px;
 
@@ -1966,9 +1966,9 @@ body.modal-open {
 
     background:
         linear-gradient(100deg,
-            #0f5835,
+            #166534,
             #1ca32e 55%,
-            #1d7845);
+            #166534);
 
     border-radius: 10px;
 
@@ -2219,7 +2219,7 @@ body.modal-open {
 
     border-radius: 3px;
 
-    background: #00a84f;
+    background: #166534;
 
     animation:
         underlineGrow 0.6s ease both;
@@ -2463,7 +2463,7 @@ body.modal-open {
     width: 100%;
     height: 6px;
     margin-bottom: 34px;
-    background: #00a84f;
+    background: #166534;
 }
 
 
@@ -2570,7 +2570,7 @@ body.modal-open {
 
 .footer-social a:hover {
     color: #ffffff;
-    background: #00a84f;
+    background: #166534;
     transform: translateY(-3px);
 }
 
@@ -2634,13 +2634,13 @@ body.modal-open {
 /* HOVER */
 
 .footer-links a:hover {
-    color: #00a84f;
+    color: #166534;
     transform: translateX(3px);
 }
 
 
 .footer-links a:hover i {
-    color: #00a84f;
+    color: #166534;
     transform: translateX(2px);
 }
 
@@ -3010,7 +3010,7 @@ body.modal-open {
     top: 0;
     width: 100%;
     height: 3px;
-    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #2f6b57 100%);
+    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #166534 100%);
 }
 
 .top-header-inner {
@@ -3418,7 +3418,7 @@ body.nav-dark-mode .top-header {
 }
 
 body.nav-dark-mode .top-header::before {
-    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #4c8b72 100%);
+    background: linear-gradient(90deg, #a72537 0%, #a72537 72%, #166534 100%);
 }
 
 body.nav-dark-mode .top-nav .nav-item {
@@ -4338,7 +4338,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .dashboard-page .hero-candlestick-bg .candle.up path {
-    stroke: #00a84f;
+    stroke: #166534;
     fill: rgba(0, 168, 79, 0.12);
 }
 
@@ -4392,7 +4392,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .hero-market-line path {
     fill: none;
 
-    stroke: #00a84f;
+    stroke: #166534;
 
     stroke-width: 2.2;
 
@@ -4467,7 +4467,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border:
         1px solid rgba(0, 168, 79, 0.22);
 
-    color: #007f3d;
+    color: #166534;
 
     font-size: 10px;
 
@@ -4486,7 +4486,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 50%;
 
-    background: #00a84f;
+    background: #166534;
 
     box-shadow:
         0 0 0 5px rgba(0, 168, 79, 0.10);
@@ -4609,7 +4609,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .hero-btn-primary {
-    background: #00a84f;
+    background: #166534;
 
     color: #ffffff;
 
@@ -4618,7 +4618,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .hero-btn-primary:hover {
-    background: #008d43;
+    background: #166534;
 
     color: #ffffff;
 
@@ -4692,7 +4692,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         rgba(0, 168, 79, 0.08);
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 14px;
 }
@@ -4891,7 +4891,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 4px;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 9px;
 
@@ -4921,7 +4921,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .hero-market-badge small i {
-    color: #00a84f;
+    color: #166534;
 }
 
 
@@ -4974,7 +4974,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .hero-card-price span {
-    color: #00a84f;
+    color: #166534;
 
     font-size: 8px;
 
@@ -5015,7 +5015,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .hero-card-trend>i {
-    color: #00a84f;
+    color: #166534;
 
     font-size: 17px;
 }
@@ -5066,7 +5066,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 50%;
 
-    background: #00a84f;
+    background: #166534;
 
     box-shadow:
         0 0 0 6px rgba(0, 168, 79, 0.08);
@@ -5113,8 +5113,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         linear-gradient(90deg,
             #a72537 0%,
             #a72537 26%,
-            #00a84f 57%,
-            #00a84f 100%);
+            #166534 57%,
+            #166534 100%);
 
     opacity: 0.9;
 }
@@ -5418,7 +5418,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 7px;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 10px;
 
@@ -5438,7 +5438,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 50%;
 
-    background: #00a84f;
+    background: #166534;
 
     box-shadow:
         0 0 0 5px rgba(0, 168, 79, 0.10);
@@ -5511,7 +5511,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         rgba(0, 168, 79, 0.05);
 
-    color: #08783d;
+    color: #166534;
 
     font-size: 9px;
 
@@ -5527,7 +5527,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 50%;
 
-    background: #00a84f;
+    background: #166534;
 
     box-shadow:
         0 0 0 5px rgba(0, 168, 79, 0.10);
@@ -5638,7 +5638,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 3px;
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 8px;
 
@@ -5682,7 +5682,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         rgba(0, 168, 79, 0.07);
 
-    color: #08783d;
+    color: #166534;
 
     font-size: 8px;
 
@@ -5700,7 +5700,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     border-radius: 50%;
 
-    background: #00a84f;
+    background: #166534;
 
     animation:
         marketPulse 1.8s ease-in-out infinite;
@@ -5844,7 +5844,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .dashboard-page .market-data-note i {
 
-    color: #00a84f;
+    color: #166534;
 
     font-size: 12px;
 
@@ -6023,7 +6023,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         linear-gradient(90deg,
             #a72537,
-            #00a84f);
+            #166534);
 
 }
 
@@ -6049,7 +6049,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     background:
         rgba(0, 168, 79, 0.045);
 
-    color: #008f44;
+    color: #166534;
 
     font-size: 10px;
 
@@ -6066,13 +6066,13 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .dashboard-page .see-all-news:hover {
 
     background:
-        #00a84f;
+        #166534;
 
     color:
         #ffffff;
 
     border-color:
-        #00a84f;
+        #166534;
 
     transform:
         translateX(2px);
@@ -6204,7 +6204,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         rgba(255, 255, 255, 0.92);
 
     color:
-        #00a84f;
+        #166534;
 
     font-size:
         7px;
@@ -6275,7 +6275,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .dashboard-page .news-card:hover h3 {
 
     color:
-        #00a84f;
+        #166534;
 
 }
 
@@ -6322,7 +6322,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         #f5faf7;
 
     color:
-        #008f44;
+        #166534;
 
     font-size:
         9px;
@@ -6342,7 +6342,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .dashboard-page .news-card .read-btn:hover {
 
     background:
-        #00a84f;
+        #166534;
 
     color:
         #ffffff;
@@ -6492,7 +6492,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         #f1faf5;
 
     color:
-        #008f44;
+        #166534;
 
     transform:
         translateY(-1px);
@@ -6505,10 +6505,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .news-page .news-page-number.active {
 
     border-color:
-        #00a84f;
+        #166534;
 
     background:
-        #00a84f;
+        #166534;
 
     color:
         #ffffff;
@@ -6715,7 +6715,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-bottom: 7px;
 
     color:
-        #00a84f;
+        #166534;
 
     font-family:
         Arial, sans-serif;
@@ -6922,7 +6922,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         rgba(0, 168, 79, 0.08);
 
     color:
-        #008f44;
+        #166534;
 
     font-size:
         10px;
@@ -6944,7 +6944,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
         50%;
 
     background:
-        #00a84f;
+        #166534;
 
     box-shadow:
         0 0 0 4px rgba(0, 168, 79, 0.10);
@@ -7076,7 +7076,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .dashboard-page .market-data-note i {
 
     color:
-        #00a84f;
+        #166534;
 
     font-size:
         11px;
@@ -8905,8 +8905,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     --maroon: #a72537;
     --maroon-dark: #a72537;
     --maroon-soft: #f8eef0;
-    --green: #3d6b57;
-    --green-dark: #315744;
+    --green: #166534;
+    --green-dark: #166534;
     --green-soft: #eef5f1;
     --text: #292d30;
     --text-soft: #697178;
@@ -9242,8 +9242,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     --maroon-dark: #a72537;
     --maroon-soft: #f9eef0;
     --maroon-line: #ead2d6;
-    --green: #34715b;
-    --green-dark: #285743;
+    --green: #166534;
+    --green-dark: #166534;
     --green-soft: #edf6f1;
     --green-line: #d6e8df;
     --text: #252a30;
@@ -9561,7 +9561,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #16a34a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -9650,7 +9650,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #16a34a;
+    color: #166534;
 }
 
 .money-flow {
@@ -9853,8 +9853,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     --red-dark: #a72537;
     --red-soft: #f8eef0;
     --red-border: #ead4d8;
-    --green: #2f6b57;
-    --green-dark: #255443;
+    --green: #166534;
+    --green-dark: #166534;
     --green-soft: #edf5f1;
     --text: #27313b;
     --text-soft: #5a646f;
@@ -10155,7 +10155,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #16a34a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -10409,8 +10409,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     --red-dark: #a72537;
     --red-light: #f8eef0;
     --red-border: #ead4d8;
-    --green: #2f6b57;
-    --green-dark: #255443;
+    --green: #166534;
+    --green-dark: #166534;
     --green-light: #edf5f1;
     --text: #27313b;
     --text-soft: #5a646f;
@@ -10671,7 +10671,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     border-radius: 10px;
     background: #f0fdf4;
     border: none;
-    color: #16a34a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 15px;
     font-weight: 700;
@@ -11239,9 +11239,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .edu-page {
     font-family: Arial, sans-serif;
 
-    --green: #176b4d;
-    --green-dark: #124f39;
-    --green-light: #23805d;
+    --green: #166534;
+    --green-dark: #166534;
+    --green-light: #166534;
     --green-soft: #eaf5ef;
 
     --red: #a72537;
@@ -11332,9 +11332,9 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background:
         linear-gradient(120deg,
-            #124f39 0%,
-            #176b4d 60%,
-            #23805d 100%);
+            #166534 0%,
+            #166534 60%,
+            #166534 100%);
 
     box-shadow:
         0 9px 22px rgba(23, 107, 77, .11);
@@ -12328,6 +12328,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 
+
 /* =========================================================
    CTA PENDAFTARAN MAGANG
 ========================================================= */
@@ -12341,26 +12342,26 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-top: 45px;
     padding: 55px 40px;
 
-    border: 1px solid #f0d8d8;
+    border: 1px solid #166534;
     border-radius: 24px;
 
     background:
         radial-gradient(
             circle at 0% 0%,
-            rgba(167, 37, 55, 0.10),
+            rgba(255, 255, 255, 0.10),
             transparent 35%
         ),
         radial-gradient(
             circle at 100% 100%,
-            rgba(23, 107, 77, 0.09),
+            rgba(255, 255, 255, 0.10),
             transparent 32%
         ),
-        linear-gradient(135deg, #fffaf8, #f9eeee);
+        linear-gradient(135deg, #166534, #166534);
 
-    color: #252525;
+    color: #ffffff;
     text-align: center;
 
-    box-shadow: 0 12px 35px rgba(167, 37, 55, 0.08);
+    box-shadow: 0 12px 35px rgba(21, 128, 61, 0.15);
 }
 
 /* Aksen dekoratif */
@@ -12381,14 +12382,14 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     top: -105px;
     left: -65px;
 
-    background: rgba(167, 37, 55, 0.09);
+    background: rgba(255, 255, 255, 0.10);
 }
 
 .magang-cta-content::after {
     right: -90px;
     bottom: -115px;
 
-    background: rgba(23, 107, 77, 0.10);
+    background: rgba(255, 255, 255, 0.12);
 }
 
 /* Label */
@@ -12400,11 +12401,11 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     margin-bottom: 18px;
     padding: 9px 18px;
 
-    border: 1px solid #efd0d2;
+    border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 30px;
 
-    background: #f7e4e4;
-    color: #a72537;
+    background: rgba(255, 255, 255, 0.10);
+    color: #ffffff;
 
     font-size: 12px;
     font-weight: 800;
@@ -12415,11 +12416,13 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .magang-cta-content h2 {
     margin: 0 0 16px;
 
-    color: #a72537;
+    color: #ffffff !important;
 
     font-size: 34px;
     font-weight: 800;
     line-height: 1.3;
+    opacity: 1;
+    visibility: visible;
 }
 
 /* Deskripsi */
@@ -12428,7 +12431,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin: 0 auto;
 
-    color: #55514f;
+    color: #ffffff;
 
     font-size: 15px;
     line-height: 1.8;
@@ -12484,41 +12487,46 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .magang-cta-btn i {
     font-size: 18px;
+    color: inherit !important;
 }
 
 /* Tombol WhatsApp */
 .magang-cta-btn.whatsapp {
-    background: #176b4d;
-    border-color: #176b4d;
-    color: #ffffff;
-    box-shadow: 0 6px 15px rgba(23, 107, 77, 0.17);
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #166534 !important;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.10);
+}
+
+.magang-cta-btn.whatsapp i {
+    color: #166534 !important;
 }
 
 .magang-cta-btn.whatsapp:hover {
-    background: #10543c;
-    border-color: #10543c;
-    color: #ffffff;
+    background: #eaf6ee;
+    border-color: #eaf6ee;
+    color: #166534 !important;
 
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(23, 107, 77, 0.23);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
 }
 
 /* Tombol Email */
 .magang-cta-btn.email {
-    background: #ffffff;
-    border-color: #a72537;
-    color: #a72537;
+    background: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
 
-    box-shadow: 0 6px 15px rgba(167, 37, 55, 0.08);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
 }
 
 .magang-cta-btn.email:hover {
-    background: #a72537;
-    border-color: #a72537;
-    color: #ffffff;
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #166534;
 
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(167, 37, 55, 0.18);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
 }
 
 /* Tampilan HP */
@@ -12893,7 +12901,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     background: #eaf5ef;
 
-    color: #176b4d;
+    color: #166534;
 
     font-size: 23px;
 }
@@ -12919,7 +12927,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     margin-bottom: 7px;
 
-    color: #176b4d;
+    color: #166534;
 
     font-size: 11px;
 
@@ -13000,7 +13008,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card-info i {
-    color: #176b4d;
+    color: #166534;
 
     font-size: 14px;
 }
@@ -13021,7 +13029,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     gap: 8px;
 
-    color: #176b4d;
+    color: #166534;
 
     font-size: 12px;
 
@@ -13035,7 +13043,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .literasi-card-link:hover {
-    color: #124f39;
+    color: #166534;
 
     transform: translateX(4px);
 }
@@ -13064,7 +13072,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     width: 5px;
 
-    background: #176b4d;
+    background: #166534;
 
     border-radius: 20px 0 0 20px;
 }
@@ -14019,7 +14027,7 @@ body.literasi-modal-open {
     position: relative;
     height: 300px;
     overflow: hidden;
-    background: linear-gradient(135deg, #176b4d, #0d4936);
+    background: linear-gradient(135deg, #166534, #166534);
 }
 
 .literasi-modal-image-wrap img {
@@ -14127,7 +14135,7 @@ body.literasi-modal-open {
 }
 
 .literasi-modal-meta i {
-    color: #176b4d;
+    color: #166534;
 }
 
 .literasi-modal-columns {
@@ -14158,7 +14166,7 @@ body.literasi-modal-open {
     place-items: center;
     border-radius: 11px;
     background: #eaf5ef;
-    color: #176b4d;
+    color: #166534;
 }
 
 .literasi-modal-section-title small {
@@ -14200,7 +14208,7 @@ body.literasi-modal-open {
 .literasi-modal-points i {
     flex: 0 0 auto;
     margin-top: 2px;
-    color: #176b4d;
+    color: #166534;
     font-size: 13px;
 }
 
@@ -14211,7 +14219,7 @@ body.literasi-modal-open {
     margin-top: 18px;
     padding: 17px 19px;
     border-radius: 15px;
-    background: linear-gradient(135deg, #176b4d, #23805d);
+    background: linear-gradient(135deg, #166534, #166534);
     color: #fff;
 }
 
@@ -14556,7 +14564,7 @@ body.literasi-modal-open {
     height: auto;
     flex: 0 0 auto;
     background: transparent;
-    color: #176b4d;
+    color: #166534;
 }
 
 .edu-page .literasi-modal-highlight {
@@ -14572,7 +14580,7 @@ body.literasi-modal-open {
 
 .edu-page .literasi-modal-highlight-icon {
     background: transparent;
-    color: #176b4d;
+    color: #166534;
 }
 
 .edu-page .literasi-modal-highlight span {
@@ -14709,7 +14717,7 @@ body {
 
 .edu-page #literasiModal .literasi-modal-content h3 {
     margin: 8px 0 12px;
-    color: #176b4d;
+    color: #166534;
     font-size: 22px;
     line-height: 1.4;
 }
@@ -14729,12 +14737,12 @@ body {
 }
 
 .edu-page #literasiModal .literasi-detail-meta i {
-    color: #176b4d;
+    color: #166534;
 }
 
 .edu-page #literasiModal .literasi-modal-content h4 {
     margin: 15px 0 5px;
-    color: #176b4d;
+    color: #166534;
     font-size: 13px;
     font-weight: 700;
 }
@@ -14752,7 +14760,7 @@ body {
 }
 
 .edu-page #literasiModal .literasi-detail-points li::marker {
-    color: #176b4d;
+    color: #166534;
 }
 
 /* RESPONSIVE TABLET DAN HP */
@@ -15278,7 +15286,7 @@ body {
 /* JUDUL BIDANG */
 .jurusan-content h3 {
     margin: 0 0 12px;
-    color: #155b43;
+    color: #166534;
     font-size: 18px;
     font-weight: 750;
     line-height: 1.35;
@@ -15723,7 +15731,7 @@ body {
 }
 
 .news-page .news-search:focus-within {
-    border-color: #00a84f;
+    border-color: #166534;
     box-shadow: 0 0 0 3px rgba(0, 168, 79, .10);
 }
 
@@ -15773,7 +15781,7 @@ body {
     height: 100%;
     padding: 0 18px;
     border: 0;
-    background: #00a84f;
+    background: #166534;
     color: #ffffff;
     font-family: Arial, sans-serif;
     font-size: 12px;
@@ -15783,7 +15791,7 @@ body {
 }
 
 .news-page .news-search button:hover {
-    background: #008b41;
+    background: #166534;
 }
 
 /* Info hasil pencarian */
@@ -15899,7 +15907,7 @@ body:has(.edu-page) {
 #detail-literasi .literasi-intro-label,
 #detail-literasi .literasi-detail-page-label {
     display: inline-block;
-    color: #27834f;
+    color: #166534;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1.8px;
@@ -16010,7 +16018,7 @@ body:has(.edu-page) {
 #detail-literasi .literasi-activity-date {
     display: inline-block;
     margin-bottom: 9px;
-    color: #39865a;
+    color: #166534;
     font-size: 10px;
     line-height: 1.4;
     font-weight: 800;
@@ -16038,7 +16046,7 @@ body:has(.edu-page) {
     align-items: center;
     gap: 7px;
     margin-top: auto;
-    color: #27834f;
+    color: #166534;
     font-size: 12px;
     font-weight: 800;
 }
@@ -16064,7 +16072,7 @@ body:has(.edu-page) {
     border: 1px solid #cfe0d4;
     border-radius: 7px;
     background: #ffffff;
-    color: #28794a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -16073,8 +16081,8 @@ body:has(.edu-page) {
 }
 
 #detail-literasi .literasi-pagination button:hover:not(:disabled) {
-    border-color: #28794a;
-    background: #28794a;
+    border-color: #166534;
+    background: #166534;
     color: #ffffff;
 }
 
@@ -16101,7 +16109,7 @@ body:has(.edu-page) {
     border: 1px solid #d7e5db;
     border-radius: 7px;
     background: #ffffff;
-    color: #28794a;
+    color: #166534;
     font-family: Arial, sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -16464,7 +16472,7 @@ body:has(.edu-page) {
 }
 
 .lowongan-card-highlights > span i {
-    color: #328253;
+    color: #166534;
     font-size: 15px;
 }
 
@@ -16519,7 +16527,7 @@ body:has(.edu-page) {
 .kindship-zigzag-eyebrow {
     display: inline-block;
     margin-bottom: 10px;
-    color: #15803d;
+    color: #166534;
     font-size: 10px;
     line-height: 1.4;
     font-weight: 800;
@@ -16548,7 +16556,7 @@ body:has(.edu-page) {
     display: inline-block;
     margin-top: 18px;
     padding-top: 10px;
-    border-top: 2px solid #15803d;
+    border-top: 2px solid #166534;
     color: #7a847d;
     font-size: 9px;
     line-height: 1.5;
@@ -17097,7 +17105,7 @@ body:has(.edu-page) {
 }
 
 .lowongan-card-date {
-    color: #27834a;
+    color: #166534;
     font-size: 12px;
     font-weight: 600;
 }
@@ -17385,3 +17393,166 @@ textarea {
 .kindship-banner-content span {
     color: #a72537 !important;
 }
+
+
+/* =========================================================
+   PENYESUAIAN WARNA EDUKASI UMUM
+   Perubahan visual saja — tidak mengubah fungsi
+========================================================= */
+
+/* Informasi lowongan pekerjaan */
+.lowongan-heading .lowongan-eyebrow,
+.lowongan-card-label,
+.lowongan-card button,
+.lowongan-card button:hover,
+#lowonganDetailLabel,
+#lowonganDetailBody h3 {
+    color: #166534;
+}
+
+.lowongan-card-label {
+    background: #eaf6ee;
+}
+
+.lowongan-card button,
+.lowongan-card button:hover {
+    background: #166534;
+    color: #ffffff;
+}
+
+.lowongan-card-date {
+    color: #000000;
+    font-weight: 700;
+}
+
+/* Kartu hasil input pengalaman magang yang memuat profil peserta */
+.experience-card {
+    border-color: #166534;
+    background: #166534;
+    box-shadow: 0 5px 18px rgba(21, 128, 61, 0.12);
+}
+
+.experience-card-identity small {
+    color: #d9f4e2;
+}
+
+.experience-card-identity h3 {
+    color: #ffffff;
+}
+
+.experience-card-identity p,
+.experience-card-identity .experience-institution {
+    color: #e7f7ec !important;
+}
+
+.experience-card-content {
+    border-top-color: rgba(255, 255, 255, 0.22);
+}
+
+.experience-card-content p {
+    color: #f1fbf4;
+}
+
+.experience-read-more {
+    border-color: #c7e8d1;
+    background: #eaf6ee;
+    color: #166534;
+}
+
+/* Pendaftaran magang */
+.magang-cta-label {
+    border-color: #b9dfc5;
+    background: #eaf6ee;
+    color: #166534;
+}
+
+.magang-cta-content h2 {
+    color: #166534;
+}
+
+.magang-cta-btn,
+.magang-cta-btn:hover {
+    background: #166534;
+    border-color: #166534;
+    color: #ffffff;
+}
+
+/* Radius seragam pada bidang input dan tombol kirim pengalaman */
+.experience-form-group input,
+.experience-form-group textarea,
+.experience-form-submit {
+    border-radius: 8px;
+}
+
+/* Radius seragam pada bidang input dan tombol kirim lamaran */
+#lowonganApplyForm input,
+#lowonganApplyForm select,
+#lowonganApplyForm .lowongan-apply-button {
+    border-radius: 8px;
+}
+
+/* Warna hijau untuk aksen formulir lamaran lowongan */
+#lowonganApplyForm input:focus,
+#lowonganApplyForm select:focus {
+    border-color: #166534;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09);
+}
+
+#lowonganApplyForm .lowongan-apply-button,
+#lowonganApplyForm .lowongan-apply-button:hover {
+    background: #166534;
+}
+
+
+/* =========================================================
+   FINAL OVERRIDE — AKSEN LOWONGAN PEKERJAAN
+   Mengganti sisa aksen merah menjadi hijau #166534.
+   CSS visual saja; tidak mengubah fungsi atau JavaScript.
+========================================================= */
+
+/* Garis vertikal di samping semua subjudul detail lowongan */
+#lowonganDetailBody h3 {
+    border-left: 3px solid #166534 !important;
+    color: #166534 !important;
+}
+
+/* Panel "Tertarik dengan posisi ini?" */
+#lowonganDetail .lowongan-apply-panel {
+    border: 2px solid #166534 !important;
+}
+
+/* Tombol Lam ar Sekarang dan tombol kirim di dalam modal */
+#lowonganDetail .lowongan-apply-button,
+#lowonganApplyModal .lowongan-apply-button,
+#lowonganDetail .lowongan-apply-button:hover,
+#lowonganApplyModal .lowongan-apply-button:hover {
+    background: #166534 !important;
+    border-color: #166534 !important;
+    color: #ffffff !important;
+    box-shadow: 0 5px 14px rgba(21, 128, 61, 0.18);
+}
+
+/* Aksen merah pada judul kecil formulir lamaran */
+#lowonganApplyModal .lowongan-eyebrow {
+    color: #166534 !important;
+}
+
+/* Hover tombol tutup modal */
+#lowonganApplyModal .lowongan-modal-close:hover {
+    background: #166534 !important;
+    color: #ffffff !important;
+}
+
+/* Fokus input formulir */
+#lowonganApplyModal #lowonganApplyForm input:focus,
+#lowonganApplyModal #lowonganApplyForm select:focus {
+    border-color: #166534 !important;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09) !important;
+}
+
+
+/* Warna teks PENDAFTARAN MAGANG */
+.magang-cta-label {
+    color: #000000 !important;
+}
+

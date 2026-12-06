@@ -8,7 +8,7 @@
 
     <style>
         #data-historis-page {
-            --hist-green: #15803d;
+            --hist-green: #166534;
             --hist-border: #e2e8f0;
             --hist-muted: #64748b;
             padding: 28px 24px 48px;
@@ -26,7 +26,7 @@
         /* Wadah utama Data Historis */
         #data-historis-page .hist-main-card {
             padding: 24px;
-            border: 2px solid #15803d;
+            border: 2px solid #166534;
             border-radius: 12px;
             background: #fff;
             margin-bottom: 30px;
@@ -260,7 +260,7 @@
         /* Wadah utama Currency Converter */
         #data-historis-page .hist-currency-card {
             padding: 24px;
-            border: 2px solid #15803d;
+            border: 2px solid #166534;
             border-radius: 12px;
             background: #fff;
             margin-top: 30px;
