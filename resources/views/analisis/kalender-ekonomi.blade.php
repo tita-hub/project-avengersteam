@@ -244,15 +244,15 @@
 }
 
     .economic-calendar-reset {
-        width: 100%;
-        min-height: 39px;
-        background: #e2e8f0;
-        color: #008f44;
-    }
+    width: 100%;
+    min-height: 39px;
+    background: #008f44;
+    color: #fff;
+}
 
-    .economic-calendar-reset:hover {
-        background: #cbd5e1;
-    }
+.economic-calendar-reset:hover {
+    background: #007638;
+}
 
     .economic-calendar-result-info {
         display: flex;
@@ -622,6 +622,196 @@
     letter-spacing: 1px;
     font-weight: 900;
 }
+
+.economic-calendar-content { min-height: 600px; }
+
+.country-picker { position: relative; }
+
+.country-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    min-height: 39px;
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #172b4d;
+    font-size: 13px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.country-trigger span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.country-trigger:focus-visible { outline: 2px solid #008f44; outline-offset: 1px; }
+
+.country-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 50;
+    width: min(760px, calc(100vw - 40px));
+    max-height: 480px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.18);
+    box-sizing: border-box;
+}
+
+.country-panel[hidden] { display: none; }
+
+.country-search {
+    width: 100%;
+    height: 42px;
+    padding: 0 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.country-search:focus { outline: 2px solid #008f44; outline-offset: 1px; }
+
+.country-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0 8px;
+    font-size: 12px;
+}
+
+.country-count { color: #64748b; }
+
+.country-toolbar button {
+    border: 0;
+    background: none;
+    color: #008f44;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.country-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    max-height: 68px;
+    overflow-y: auto;
+    margin-bottom: 8px;
+}
+
+.country-chips:empty { display: none; }
+
+.country-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.country-chip button {
+    border: 0;
+    background: none;
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.country-chip button:hover { color: #ef4444; }
+
+.country-list {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.country-group-title {
+    margin: 14px 0 6px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.country-group-title small { color: #94a3b8; font-weight: 500; }
+
+.country-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+}
+
+.country-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #1e293b;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.country-item:hover { background: #f8fafc; }
+
+.country-item.selected { background: #e8f5ee; }
+
+.country-item .check {
+    margin-left: auto;
+    color: #008f44;
+    font-weight: 900;
+    visibility: hidden;
+}
+
+.country-item.selected .check { visibility: visible; }
+
+.cp-flag {
+    width: 20px;
+    height: 14px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.country-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.country-empty { padding: 20px; text-align: center; color: #94a3b8; font-size: 13px; }
+
+@media (max-width: 900px) {
+    .country-panel { position: static; width: 100%; margin-top: 6px; }
+    .country-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+    .country-grid { grid-template-columns: 1fr; }
+}
+
+@media print { .country-panel { display: none !important; } }
 </style>
 
 <div class="economic-calendar-page">
@@ -679,11 +869,41 @@
                 </div>
 
                 <div class="economic-calendar-filter-group">
-                    <label for="calendarCountry">Negara</label>
-                    <select id="calendarCountry">
-                        <option value="">Semua Negara</option>
-                    </select>
+    <label>Negara</label>
+
+    <div class="country-picker" id="countryPicker">
+        <button type="button" class="country-trigger" id="countryTrigger">
+            <span id="countryTriggerText">Semua Negara</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </button>
+
+        <div class="country-panel" id="countryPanel" hidden>
+            <input type="search" id="countrySearch" class="country-search"
+                placeholder="Cari negara...">
+
+            <div class="country-toolbar">
+                <span class="country-count" id="countryCount">Semua negara</span>
+                <div>
+                    <button type="button" id="countrySelectAll">Pilih Semua</button>
+                    <button type="button" id="countryClearAll">Hapus Semua</button>
                 </div>
+            </div>
+
+            <div class="country-chips" id="countryChips"></div>
+
+            <div class="country-list" id="countryList"></div>
+
+            <div class="country-footer">
+                <button type="button" class="calendar-btn calendar-btn-primary"
+                    id="countryApply">Terapkan</button>
+            </div>
+        </div>
+    </div>
+</div>
 
                 <div class="economic-calendar-filter-group">
                     <label for="calendarCurrency">Mata uang</label>
@@ -803,6 +1023,150 @@ let economicCalendarEvents = [];
 let calendarRequestNumber = 0;
 let calendarSearchTimer = null;
 
+const COUNTRY_GROUPS = [
+    { name: 'Eropa', items: [
+        ['eu','Zona Euro'],['de','Jerman'],['fr','Prancis'],['it','Italia'],['es','Spanyol'],
+        ['gb','Inggris'],['ch','Swiss'],['nl','Belanda'],['be','Belgia'],['at','Austria'],
+        ['ie','Irlandia'],['pt','Portugal'],['gr','Yunani'],['fi','Finlandia'],['se','Swedia'],
+        ['no','Norwegia'],['dk','Denmark'],['pl','Polandia'],['cz','Republik Ceko'],
+        ['hu','Hungaria'],['ru','Rusia'],['tr','Turki']
+    ]},
+    { name: 'Amerika', items: [
+        ['us','Amerika Serikat'],['ca','Kanada'],['mx','Meksiko'],['br','Brasil'],
+        ['ar','Argentina'],['cl','Chili'],['co','Kolombia'],['pe','Peru']
+    ]},
+    { name: 'Asia', items: [
+        ['id','Indonesia'],['cn','Tiongkok'],['jp','Jepang'],['kr','Korea Selatan'],
+        ['in','India'],['sg','Singapura'],['hk','Hong Kong'],['tw','Taiwan'],
+        ['th','Thailand'],['my','Malaysia'],['ph','Filipina'],['vn','Vietnam']
+    ]},
+    { name: 'Pasifik', items: [['au','Australia'],['nz','Selandia Baru']] },
+    { name: 'Timur Tengah', items: [['sa','Arab Saudi'],['ae','Uni Emirat Arab'],['il','Israel']] },
+    { name: 'Afrika', items: [['za','Afrika Selatan'],['ng','Nigeria'],['eg','Mesir'],['ke','Kenya']] }
+];
+
+const COUNTRY_NAMES = Object.fromEntries(
+    COUNTRY_GROUPS.flatMap(g => g.items)
+);
+
+const selectedCountries = new Set();
+
+function countryFlag(code) {
+    return `<img class="cp-flag" src="https://flagcdn.com/w20/${code}.png"
+        alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+}
+
+function updateCountryTrigger() {
+    const text = document.getElementById('countryTriggerText');
+    const count = document.getElementById('countryCount');
+    const n = selectedCountries.size;
+
+    if (n === 0) {
+        text.textContent = 'Semua Negara';
+        count.textContent = 'Semua negara';
+    } else if (n <= 2) {
+        text.textContent = [...selectedCountries]
+            .map(c => COUNTRY_NAMES[c] || c.toUpperCase()).join(', ');
+        count.textContent = n + ' negara dipilih';
+    } else {
+        text.textContent = n + ' negara dipilih';
+        count.textContent = n + ' negara dipilih';
+    }
+}
+
+function renderCountryPicker() {
+    const keyword = document.getElementById('countrySearch').value.trim().toLowerCase();
+    const list = document.getElementById('countryList');
+    const chips = document.getElementById('countryChips');
+
+    chips.innerHTML = [...selectedCountries].map(code => `
+        <span class="country-chip">
+            ${countryFlag(code)} ${code.toUpperCase()}
+            <button type="button" data-remove="${code}" aria-label="Hapus">&times;</button>
+        </span>
+    `).join('');
+
+    let html = '';
+
+    COUNTRY_GROUPS.forEach(group => {
+        const items = group.items.filter(([code, name]) =>
+            !keyword || name.toLowerCase().includes(keyword) || code.includes(keyword)
+        );
+
+        if (!items.length) return;
+
+        html += `
+            <div class="country-group-title">${group.name}
+                <small>(${items.length})</small></div>
+            <div class="country-grid">
+                ${items.map(([code, name]) => `
+                    <button type="button"
+                        class="country-item ${selectedCountries.has(code) ? 'selected' : ''}"
+                        data-code="${code}">
+                        ${countryFlag(code)}
+                        <span>${name}</span>
+                        <span class="check">&#10003;</span>
+                    </button>
+                `).join('')}
+            </div>
+        `;
+    });
+
+    list.innerHTML = html || '<div class="country-empty">Negara tidak ditemukan.</div>';
+    updateCountryTrigger();
+}
+
+function setupCountryPicker() {
+    const picker = document.getElementById('countryPicker');
+    const panel = document.getElementById('countryPanel');
+
+    document.getElementById('countryTrigger').addEventListener('click', () => {
+        panel.hidden = !panel.hidden;
+        if (!panel.hidden) document.getElementById('countrySearch').focus();
+    });
+
+    document.getElementById('countrySearch').addEventListener('input', renderCountryPicker);
+
+    document.getElementById('countryList').addEventListener('click', e => {
+        const btn = e.target.closest('[data-code]');
+        if (!btn) return;
+        const code = btn.dataset.code;
+        selectedCountries.has(code) ? selectedCountries.delete(code) : selectedCountries.add(code);
+        renderCountryPicker();
+    });
+
+    document.getElementById('countryChips').addEventListener('click', e => {
+        const btn = e.target.closest('[data-remove]');
+        if (!btn) return;
+        selectedCountries.delete(btn.dataset.remove);
+        renderCountryPicker();
+    });
+
+    document.getElementById('countrySelectAll').addEventListener('click', () => {
+        COUNTRY_GROUPS.forEach(g => g.items.forEach(([c]) => selectedCountries.add(c)));
+        renderCountryPicker();
+    });
+
+    document.getElementById('countryClearAll').addEventListener('click', () => {
+        selectedCountries.clear();
+        renderCountryPicker();
+    });
+
+    document.getElementById('countryApply').addEventListener('click', () => {
+        panel.hidden = true;
+        loadEconomicCalendar();
+    });
+
+    document.addEventListener('click', e => {
+        if (!picker.contains(e.target) && !panel.hidden) {
+            panel.hidden = true;
+            loadEconomicCalendar();
+        }
+    });
+
+    renderCountryPicker();
+}
+
 function escapeCalendarHTML(value) {
     return String(value ?? '-').replace(/[&<>"']/g, char => ({
         '&': '&amp;',
@@ -856,7 +1220,7 @@ function getCalendarFilters() {
         date: document.getElementById('calendarDate').value,
         start_date: document.getElementById('calendarStartDate').value,
         end_date: document.getElementById('calendarEndDate').value,
-        country: document.getElementById('calendarCountry').value,
+        country: [...selectedCountries].join(','),
         currency: document.getElementById('calendarCurrency').value,
         impact: document.getElementById('calendarImpact').value,
         search: document.getElementById('calendarSearch').value.trim()
@@ -892,30 +1256,15 @@ async function fetchCalendarData(filters = {}) {
 }
 
 async function loadCalendarFilterOptions() {
-    const countrySelect = document.getElementById('calendarCountry');
     const currencySelect = document.getElementById('calendarCurrency');
 
     const result = await fetchCalendarData();
-
-    const countries = [...new Set(
-        result.data.map(event =>
-            String(event.countryCode ?? '').trim().toLowerCase()
-        ).filter(Boolean)
-    )].sort();
 
     const currencies = [...new Set(
         result.data.map(event =>
             String(event.currency ?? '').trim().toUpperCase()
         ).filter(Boolean)
     )].sort();
-
-    countrySelect.innerHTML =
-        '<option value="">Semua Negara</option>' +
-        countries.map(country => `
-            <option value="${escapeCalendarHTML(country)}">
-                ${escapeCalendarHTML(country.toUpperCase())}
-            </option>
-        `).join('');
 
     currencySelect.innerHTML =
         '<option value="">Semua Mata Uang</option>' +
@@ -1169,7 +1518,8 @@ function resetEconomicCalendarFilters() {
     document.getElementById('calendarStartDate').value = '';
     document.getElementById('calendarEndDate').value = '';
 
-    document.getElementById('calendarCountry').value = '';
+    selectedCountries.clear();
+    renderCountryPicker();
     document.getElementById('calendarCurrency').value = '';
     document.getElementById('calendarImpact').value = '';
     document.getElementById('calendarSearch').value = '';
@@ -1339,22 +1689,17 @@ function downloadEconomicCalendarCSV() {
     URL.revokeObjectURL(link.href);
 }
 
-document.getElementById('calendarSearch').addEventListener('keydown', event => {
-    if (event.key === 'Enter') {
-        searchEconomicCalendar();
-    }
-});
-
 // Event filter.
 document.addEventListener('DOMContentLoaded', async function () {
     const filterIds = [
         'calendarDate',
         'calendarStartDate',
         'calendarEndDate',
-        'calendarCountry',
         'calendarCurrency',
         'calendarImpact',
     ];
+
+    setupCountryPicker();
 
     filterIds.forEach(id => {
     document.getElementById(id).addEventListener('change', () => {
@@ -1372,6 +1717,12 @@ document.addEventListener('DOMContentLoaded', async function () {
         calendarSearchTimer = setTimeout(() => {
             loadEconomicCalendar();
         }, 400);
+    });
+
+    document.getElementById('calendarSearch').addEventListener('keydown', event => {
+        if (event.key === 'Enter') {
+            searchEconomicCalendar();
+        }
     });
 
     document.addEventListener('keydown', event => {

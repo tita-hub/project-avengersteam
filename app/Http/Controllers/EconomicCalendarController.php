@@ -98,8 +98,11 @@ class EconomicCalendarController extends Controller
                 $events = array_filter($events, fn ($e) => ($e['date'] ?? '') <= $rangeEnd);
             }
 
-            if ($country !== '') {
-                $events = array_filter($events, fn ($e) => strtolower($e['countryCode'] ?? '') === $country);
+            $countries = array_values(array_filter(array_map('trim', explode(',', $country))));
+
+            if ($countries) {
+                $events = array_filter($events, fn ($e) =>
+                    in_array(strtolower($e['countryCode'] ?? ''), $countries, true));
             }
 
             if ($currency !== '') {
