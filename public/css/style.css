@@ -11777,13 +11777,16 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     text-transform: uppercase;
 }
 
-#detail-magang .jurusan-list {
-    font-size: 18px;
-    line-height: 1.9;
+.jurusan-list {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
 }
 
-#detail-magang .jurusan-list li {
-    font-size: 18px;
+.jurusan-list li {
+    padding-left: 3px;
 }
 
 /* =========================================================
@@ -16387,103 +16390,193 @@ body:has(.edu-page) {
     font-weight: 800;
 }
 
-/* =========================================================
-   KINDSHIP TEAM - INSTAGRAM STYLE LOCATION GRID
-========================================================= */
-.kindship-grid {
-    width: min(calc(100% - 40px), 1040px);
+/* Kindship Team: galeri foto berdasarkan jenis kegiatan */
+
+.kindship-zigzag {
+    width: min(calc(100% - 48px), 1240px);
     margin: 30px auto 10px;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
+    box-sizing: border-box;
 }
 
-.kindship-location-card {
-    display: block;
+.kindship-zigzag-item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.kindship-zigzag-item.image-left {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr);
+}
+
+.kindship-zigzag-item.image-left .kindship-zigzag-copy {
+    order: 2;
+}
+
+.kindship-zigzag-item.image-left .kindship-zigzag-photo {
+    order: 1;
+}
+
+.kindship-zigzag-copy {
+    padding: 12px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.kindship-zigzag-copy h3 {
+    margin: 0;
+    color: #203d2c;
+    font-size: clamp(22px, 2.5vw, 30px);
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+.kindship-zigzag-location {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin: 10px 0 0;
+    color: #6f7972;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.kindship-zigzag-signature {
+    display: inline-block;
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 2px solid #166534;
+    color: #7a847d;
+    font-size: 9px;
+    line-height: 1.5;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.kindship-zigzag-photo {
+    position: relative;
     width: 100%;
     padding: 0;
     border: 0;
     background: transparent;
-    color: inherit;
-    text-align: left;
     cursor: pointer;
+    display: block;
+    text-align: left;
+    border-radius: 13px;
 }
 
-.kindship-location-cover {
-    position: relative;
+.kindship-zigzag-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 1 / 1;
-    overflow: hidden;
-    border-radius: 12px;
-    background: #e8f0eb;
-}
-
-.kindship-location-cover img {
-    display: block;
-    width: 100%;
-    height: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 280px;
     object-fit: cover;
-    transition: transform .35s ease;
+    border-radius: 13px;
+    background: #e8f0eb;
+    box-shadow: 0 6px 18px rgba(25, 68, 44, .08);
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
-.kindship-location-card:hover .kindship-location-cover img {
-    transform: scale(1.06);
+.kindship-zigzag-photo:hover img {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(25, 68, 44, .15);
 }
 
-.kindship-location-overlay {
+.kindship-zigzag-count {
     position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
-    padding: 12px;
-    background: linear-gradient(180deg, transparent 45%, rgba(0,0,0,.48));
-    opacity: 0;
-    transition: opacity .25s ease;
-}
-
-.kindship-location-card:hover .kindship-location-overlay,
-.kindship-location-card:focus-visible .kindship-location-overlay {
-    opacity: 1;
-}
-
-.kindship-location-count {
+    right: 12px;
+    bottom: 12px;
+    padding: 7px 12px;
+    border-radius: 20px;
     color: #fff;
-    font-size: 13px;
+    background: rgba(20, 48, 32, .82);
+    font-size: 12px;
     font-weight: 700;
 }
 
-.kindship-location-title {
-    display: block;
-    margin-top: 10px;
-    color: #203d2c;
-    font-size: 16px;
-    line-height: 1.4;
-    font-weight: 750;
-}
-
-.kindship-location-card:focus-visible {
-    outline: 3px solid #15803d;
-    outline-offset: 4px;
-    border-radius: 12px;
-}
-
-@media (max-width: 700px) {
-    .kindship-grid {
-        width: calc(100% - 30px);
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
+@media (max-width: 900px) {
+    .kindship-zigzag {
+        gap: 24px;
+        padding: 22px;
     }
-    .kindship-location-cover { border-radius: 9px; }
-    .kindship-location-title { margin-top: 7px; font-size: 14px; }
-    .kindship-location-overlay { opacity: 1; padding: 8px; }
-    .kindship-location-count { font-size: 11px; }
+
+    .kindship-zigzag-item,
+    .kindship-zigzag-item.image-left {
+        gap: 18px;
+    }
+
+    .kindship-zigzag-photo {
+        gap: 8px;
+    }
+
+    .kindship-zigzag-photo img {
+        max-height: 155px;
+    }
 }
 
-@media (max-width: 380px) {
-    .kindship-grid { gap: 10px; }
+@media (max-width: 600px) {
+    .kindship-zigzag {
+        width: calc(100% - 32px);
+        margin-top: 22px;
+        padding: 16px;
+        gap: 24px;
+        border-radius: 14px;
+    }
+
+    .kindship-zigzag-item,
+    .kindship-zigzag-item.image-left {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .kindship-zigzag-item .kindship-zigzag-copy,
+    .kindship-zigzag-item.image-left .kindship-zigzag-copy {
+        order: 1;
+    }
+
+    .kindship-zigzag-item .kindship-zigzag-photo,
+    .kindship-zigzag-item.image-left .kindship-zigzag-photo {
+        order: 2;
+    }
+
+    .kindship-zigzag-copy {
+        padding: 0;
+    }
+.kindship-zigzag-copy h3 {
+        font-size: 20px;
+    }
+
+    .kindship-zigzag-signature {
+        margin-top: 11px;
+        padding-top: 7px;
+        font-size: 8px;
+    }
+
+    .kindship-zigzag-location {
+        margin-top: 7px;
+        font-size: 12px;
+    }
+
+    .kindship-zigzag-photo {
+        gap: 7px;
+    }
+
+    .kindship-zigzag-photo img {
+        aspect-ratio: 4 / 3;
+        max-height: 135px;
+        border-radius: 9px;
+    }
 }
+
 
 /* Foto artikel Literasi yang dihubungkan melalui properti image */
 #detail-literasi .literasi-article-photo-slot {
@@ -17094,8 +17187,8 @@ body:has(.edu-page) {
 ========================================================= */
 
 .kindship-banner {
-    width: min(calc(100% - 40px), 1040px);
-    margin: 0 auto 28px;
+    width: min(calc(100% - 48px), 1240px);
+    margin: 25px auto 28px;
     overflow: hidden;
     background: #ffffff;
     border-radius: 18px;
@@ -17104,7 +17197,7 @@ body:has(.edu-page) {
 
 .kindship-banner-image {
     width: 100%;
-    height: 350px;
+    height: clamp(320px, 34vw, 460px);
     overflow: hidden;
 }
 
@@ -17145,9 +17238,9 @@ body:has(.edu-page) {
 }
 
 @media (max-width: 768px) {
-    .kindship-banner {
+   .kindship-banner {
         width: calc(100% - 32px);
-        margin: 0 auto 24px;
+        margin: 20px auto 24px;
         border-radius: 14px;
     }
 
@@ -17378,224 +17471,148 @@ textarea {
 }
 
 
-<<<<<<< HEAD
+
+
 
 /* =========================================================
-   KINDSHIP TEAM - FULLSCREEN LIGHTBOX GALLERY
+   KINDSHIP TEAM - PENYESUAIAN DETAIL GALERI DAN LEBAR LAYOUT
 ========================================================= */
-
-.kindship-lightbox[hidden] {
-    display: none !important;
-}
-
-.kindship-lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(0, 0, 0, 0.96);
-    padding: 60px 80px;
-    box-sizing: border-box;
-}
-
-.kindship-lightbox-content {
+#detail-kindship .kindship-page {
     width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
-    overflow: hidden;
-}
-
-.kindship-lightbox-image-wrap {
-    width: 100%;
-    height: calc(100% - 35px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    touch-action: none;
-}
-
-.kindship-lightbox-image-wrap img {
-    display: block;
     max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    transform-origin: center center;
-    transition: transform 0.15s ease;
-    user-select: none;
-    -webkit-user-drag: none;
+    margin: 0 auto;
 }
 
-.kindship-lightbox-counter {
-    color: #ffffff;
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 1px;
+#detail-kindship .kindship-banner,
+#detail-kindship .kindship-zigzag {
+    width: min(calc(100% - 48px), 1240px);
 }
 
-.kindship-lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 28px;
-    z-index: 2;
-    width: 45px;
-    height: 45px;
-    border: none;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
-    font-size: 32px;
-    line-height: 1;
-    cursor: pointer;
+#detail-kindship .kindship-zigzag {
+    padding: clamp(26px, 3vw, 42px);
+    gap: clamp(32px, 4vw, 48px);
 }
 
-.kindship-lightbox-nav {
-    position: absolute;
-    top: 50%;
-    z-index: 2;
-    width: 48px;
-    height: 58px;
-    border: none;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.14);
-    color: #ffffff;
-    font-size: 42px;
-    line-height: 1;
-    cursor: pointer;
-    transform: translateY(-50%);
-    transition: background 0.2s ease;
+#detail-kindship .kindship-zigzag-item {
+    gap: clamp(28px, 4vw, 54px);
 }
 
-.kindship-lightbox-nav:hover,
-.kindship-lightbox-close:hover {
-    background: #15803d;
+#detail-kindship .kindship-zigzag-photo img {
+    max-height: 360px;
 }
 
-.kindship-lightbox-nav.prev {
-    left: 20px;
+#detail-kindship .kindship-page.is-detail .kindship-banner {
+    display: none;
 }
 
-.kindship-lightbox-nav.next {
-    right: 20px;
+#detail-kindship .kindship-event-detail {
+    width: min(calc(100% - 48px), 1240px);
+    margin: 34px auto 64px;
 }
 
-
-
-/* RESPONSIVE LIGHTBOX */
-@media (max-width: 600px) {
-    .kindship-lightbox {
-        padding: 65px 48px;
-    }
-
-    .kindship-lightbox-close {
-        top: 12px;
-        right: 12px;
-        width: 40px;
-        height: 40px;
-    }
-
-    .kindship-lightbox-nav {
-        width: 34px;
-        height: 48px;
-        font-size: 32px;
-    }
-
-    .kindship-lightbox-nav.prev {
-        left: 5px;
-    }
-
-    .kindship-lightbox-nav.next {
-        right: 5px;
-    }
-
-   
-
-   
-
-    .kindship-lightbox-counter {
-        font-size: 12px;
-    }
+#detail-kindship .kindship-event-heading {
+    margin: 0 0 28px;
+    text-align: left;
 }
-=======
-/* ============================================================
-   REVISI TYPOGRAPHY PROGRAM MAGANG
-   - Judul dan deskripsi section dibuat rata tengah
-   - Tulisan pada enam kartu manfaat diperbesar
-   ============================================================ */
 
-#detail-magang .magang-section-title {
-    text-align: center;
+#detail-kindship .kindship-event-heading h3 {
+    margin: 0 0 12px;
+    color: #203d2c;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+#detail-kindship .kindship-event-heading p {
     max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-#detail-magang .magang-section-title h3 {
-    text-align: center;
-    font-size: 29px;
-    line-height: 1.35;
-    font-weight: 700;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-#detail-magang .magang-section-title > p {
-    max-width: 820px;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-    font-size: 17px;
+    margin: 0 0 10px;
+    color: #626d65;
+    font-size: 16px;
     line-height: 1.75;
 }
 
-#detail-magang .benefit-card h4 {
-    font-size: 18px;
-    line-height: 1.4;
-    font-weight: 700;
+#detail-kindship .kindship-event-heading .kindship-detail-location {
+    color: #65766a;
+    font-size: 14px;
 }
 
-#detail-magang .benefit-card p {
-    font-size: 15.5px;
-    line-height: 1.7;
+#detail-kindship .kindship-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
 }
 
-@media (max-width: 768px) {
-    #detail-magang .magang-section-title h3 {
-        font-size: 24px;
-    }
+#detail-kindship .kindship-photo-item {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #edf2ee;
+    box-shadow: 0 5px 18px rgba(25, 68, 44, .09);
+}
 
-    #detail-magang .magang-section-title > p {
-        font-size: 15.5px;
-    }
+#detail-kindship .kindship-photo-item img {
+    display: block;
+    width: 100%;
+    height: clamp(190px, 20vw, 270px);
+    object-fit: cover;
+    pointer-events: none;
+    user-select: none;
+}
 
-    #detail-magang .benefit-card h4 {
-        font-size: 17px;
+@media (max-width: 900px) {
+    #detail-kindship .kindship-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
     }
-
-    #detail-magang .benefit-card p {
-        font-size: 14.5px;
+    #detail-kindship .kindship-photo-item img {
+        height: clamp(180px, 28vw, 240px);
     }
 }
 
-#detail-magang .magang-section:has(.faq-list) .magang-section-title {
-    text-align: left;
+@media (max-width: 600px) {
+    #detail-kindship .kindship-banner,
+    #detail-kindship .kindship-zigzag,
+    #detail-kindship .kindship-event-detail {
+        width: calc(100% - 28px);
+    }
+    #detail-kindship .kindship-zigzag {
+        padding: 18px;
+    }
+    #detail-kindship .kindship-banner-image {
+        height: 230px;
+    }
+    #detail-kindship .kindship-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    #detail-kindship .kindship-photo-item img {
+        height: 230px;
+    }
+    #detail-kindship .kindship-event-detail {
+        margin-top: 24px;
+    }
 }
 
-#detail-magang .magang-section:has(.faq-list) .magang-section-title h3,
-#detail-magang .magang-section:has(.faq-list) .magang-section-title p {
-    text-align: left;
+
+/* =========================================================
+   PROGRAM MAGANG — PERATAAN JUDUL DAN WARNA FAQ
+   Hanya berlaku di area detail Program Magang.
+========================================================= */
+#detail-magang .magang-title-centered {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+#detail-magang .magang-title-centered h3,
+#detail-magang .magang-title-centered p {
+    text-align: center;
 }
 
 #detail-magang .faq-question,
 #detail-magang .faq-question span {
-    color: #000000;
+    color: #000000 !important;
 }
->>>>>>> 148f42e (update)
