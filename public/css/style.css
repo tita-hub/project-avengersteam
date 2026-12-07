@@ -9328,14 +9328,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .withdrawal-hero-description {
     margin: 0;
     max-width: 820px;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 18.5px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .withdrawal-hero-description strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .withdrawal-status {
@@ -9399,14 +9400,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .withdrawal-info p {
     margin: 0;
-    color: #55645c;
+    color: #000000;
     font-size: 13.5px;
     line-height: 1.5;
+    font-weight: 400;
 }
 
 .withdrawal-info strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .info-badge {
@@ -9574,14 +9576,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .withdrawal-card p {
     margin: 0;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 17px;
     line-height: 1.55;
+    font-weight: 400;
 }
 
 .withdrawal-card strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .step-items {
@@ -9714,9 +9717,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .withdrawal-warning p {
     margin: 0 0 6px;
-    color: #5f6872;
+    color: #000000;
     font-size: 14px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .withdrawal-warning p:last-child {
@@ -9725,7 +9729,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .withdrawal-warning strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 /* ---------- LEGAL ---------- */
@@ -9901,14 +9905,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .transaction-header p {
     margin: 0;
     max-width: 820px;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 18.5px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .transaction-header strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .transaction-status {
@@ -9970,9 +9975,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .demo-info p {
     margin: 0;
-    color: #55645c;
+    color: #000000;
     font-size: 13.5px;
     line-height: 1.5;
+    font-weight: 400;
 }
 
 /* ---------- JUDUL SEKSI ---------- */
@@ -10112,9 +10118,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .transaction-card p {
     margin: 0;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 17px;
     line-height: 1.55;
+    font-weight: 400;
 }
 
 .transaction-card p + p {
@@ -10123,7 +10130,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .transaction-card strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .check-list {
@@ -10232,14 +10239,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .transaction-security p {
     margin: 0;
-    color: #5f6872;
+    color: #000000;
     font-size: 14px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .transaction-security strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 /* ---------- LEGAL ---------- */
@@ -10424,9 +10432,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 .online-hero-description {
     max-width: 820px;
     margin: 0;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 18.5px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .online-status {
@@ -10590,14 +10599,15 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .online-step-card p {
     margin: 0;
-    color: var(--text-soft);
+    color: #000000;
     font-size: 17px;
     line-height: 1.55;
+    font-weight: 400;
 }
 
 .online-step-card strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 .online-document-list {
@@ -10892,9 +10902,10 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .online-warning p {
     margin: 0 0 6px;
-    color: #5f6872;
+    color: #000000;
     font-size: 14px;
     line-height: 1.6;
+    font-weight: 400;
 }
 
 .online-warning p:last-child {
@@ -10903,7 +10914,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 .online-warning strong {
     color: #000000;
-    font-weight: 800;
+    font-weight: 600;
 }
 
 /* ============================================================
@@ -11121,6 +11132,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* =========================================================
    DIANA END
    ========================================================= */
+
 
 
 /* =========================================================
