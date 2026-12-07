@@ -77,7 +77,7 @@
     margin: 0;
     font-size: 28px;
     font-weight: 750;
-    color: #171717;
+    color: #166534;
     line-height: 1.25;
     letter-spacing: .2px;
 }
@@ -1255,6 +1255,59 @@ body.modal-open {
     margin-bottom: 10px;
 }
 
+/* ============================================================
+   GREEN HEADER - PRODUK PERDAGANGAN
+   ============================================================ */
+
+.produk-header {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto 65px;
+    padding: 42px 35px;
+    box-sizing: border-box;
+
+    background: #166534;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 22px rgba(23, 107, 69, 0.12);
+}
+
+/* Bingkai luar */
+.produk-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1.5px solid #166534;
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+/* Judul putih */
+.produk-header h1,
+.produk-header h2,
+.produk-header .title {
+    color: #ffffff !important;
+}
+
+/* Deskripsi putih */
+.produk-header p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+
+/* Mengatur jarak setelah header produk */
+.produk-header {
+    margin-bottom: 35px !important;
+}
+
+/* Mengatur jarak judul Instrumen Unggulan */
+.produk-section-title {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+
 </style>
 
 <div class="produk-wrapper">
@@ -1271,9 +1324,7 @@ body.modal-open {
         </h1>
 
         <p>
-            RFB Semarang menyediakan berbagai produk investasi
-            melalui Bursa Berjangka Jakarta (BBJ). Kenali
-            karakteristik setiap produk sebelum melakukan transaksi.
+            RFB Semarang menyediakan berbagai pilihan produk perdagangan berjangka melalui Bursa Berjangka Jakarta (BBJ). Kenali karakteristik setiap produk untuk memahami peluang dan risiko sebelum melakukan transaksi.
         </p>
 
     </div>
