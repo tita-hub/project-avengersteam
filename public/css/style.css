@@ -414,12 +414,13 @@
     width: 100%;
     box-sizing: border-box;
     margin: 0;
-    background: #e5e7eb;
+    background: #ffffff;
     border-radius: 18px;
     padding: 30px;
     border: 1px solid #e5e7eb;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 4px 10px rgba(75, 85, 99, 0.12);
     font-family: Arial, sans-serif;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .profile-content p {
@@ -16389,187 +16390,103 @@ body:has(.edu-page) {
     font-weight: 800;
 }
 
-/* Kindship Team: galeri foto berdasarkan lokasi */
-
-.kindship-zigzag {
-    width: min(calc(100% - 40px), 900px);
+/* =========================================================
+   KINDSHIP TEAM - INSTAGRAM STYLE LOCATION GRID
+========================================================= */
+.kindship-grid {
+    width: min(calc(100% - 40px), 1040px);
     margin: 30px auto 10px;
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
-    background: #ffffff;
-    border-radius: 18px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
-    box-sizing: border-box;
-}
-
-.kindship-zigzag-item {
     display: grid;
-    grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr);
-    align-items: center;
-    gap: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
 }
 
-.kindship-zigzag-item.image-left {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr);
-}
-
-.kindship-zigzag-item.image-left .kindship-zigzag-copy {
-    order: 2;
-}
-
-.kindship-zigzag-item.image-left .kindship-zigzag-photo {
-    order: 1;
-}
-
-.kindship-zigzag-copy {
-    padding: 12px 4px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-}
-
-.kindship-zigzag-eyebrow {
-    display: inline-block;
-    margin-bottom: 10px;
-    color: #166534;
-    font-size: 10px;
-    line-height: 1.4;
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-.kindship-zigzag-copy h3 {
-    margin: 0;
-    color: #203d2c;
-    font-size: clamp(22px, 2.5vw, 30px);
-    line-height: 1.25;
-    font-weight: 800;
-}
-
-.kindship-zigzag-location {
-    display: flex;
-    align-items: flex-start;
-    gap: 6px;
-    margin: 10px 0 0;
-    color: #6f7972;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.kindship-zigzag-signature {
-    display: inline-block;
-    margin-top: 18px;
-    padding-top: 10px;
-    border-top: 2px solid #166534;
-    color: #7a847d;
-    font-size: 9px;
-    line-height: 1.5;
-    font-weight: 700;
-    letter-spacing: 1.4px;
-}
-
-.kindship-zigzag-photo {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    align-content: center;
-}
-
-.kindship-zigzag-photo img {
+.kindship-location-card {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
-    max-height: 180px;
-    object-fit: cover;
-    border-radius: 11px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.kindship-location-cover {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 12px;
     background: #e8f0eb;
-    box-shadow: 0 6px 18px rgba(25, 68, 44, .08);
 }
 
-@media (max-width: 900px) {
-    .kindship-zigzag {
-        gap: 24px;
-        padding: 22px;
-    }
-
-    .kindship-zigzag-item,
-    .kindship-zigzag-item.image-left {
-        gap: 18px;
-    }
-
-    .kindship-zigzag-photo {
-        gap: 8px;
-    }
-
-    .kindship-zigzag-photo img {
-        max-height: 155px;
-    }
+.kindship-location-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease;
 }
 
-@media (max-width: 600px) {
-    .kindship-zigzag {
-        width: calc(100% - 32px);
-        margin-top: 22px;
-        padding: 16px;
-        gap: 24px;
-        border-radius: 14px;
-    }
-
-    .kindship-zigzag-item,
-    .kindship-zigzag-item.image-left {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 12px;
-    }
-
-    .kindship-zigzag-item .kindship-zigzag-copy,
-    .kindship-zigzag-item.image-left .kindship-zigzag-copy {
-        order: 1;
-    }
-
-    .kindship-zigzag-item .kindship-zigzag-photo,
-    .kindship-zigzag-item.image-left .kindship-zigzag-photo {
-        order: 2;
-    }
-
-    .kindship-zigzag-copy {
-        padding: 0;
-    }
-
-    .kindship-zigzag-eyebrow {
-        margin-bottom: 6px;
-        font-size: 9px;
-    }
-
-    .kindship-zigzag-copy h3 {
-        font-size: 20px;
-    }
-
-    .kindship-zigzag-signature {
-        margin-top: 11px;
-        padding-top: 7px;
-        font-size: 8px;
-    }
-
-    .kindship-zigzag-location {
-        margin-top: 7px;
-        font-size: 12px;
-    }
-
-    .kindship-zigzag-photo {
-        gap: 7px;
-    }
-
-    .kindship-zigzag-photo img {
-        aspect-ratio: 4 / 3;
-        max-height: 135px;
-        border-radius: 9px;
-    }
+.kindship-location-card:hover .kindship-location-cover img {
+    transform: scale(1.06);
 }
 
+.kindship-location-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 12px;
+    background: linear-gradient(180deg, transparent 45%, rgba(0,0,0,.48));
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+
+.kindship-location-card:hover .kindship-location-overlay,
+.kindship-location-card:focus-visible .kindship-location-overlay {
+    opacity: 1;
+}
+
+.kindship-location-count {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.kindship-location-title {
+    display: block;
+    margin-top: 10px;
+    color: #203d2c;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 750;
+}
+
+.kindship-location-card:focus-visible {
+    outline: 3px solid #15803d;
+    outline-offset: 4px;
+    border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+    .kindship-grid {
+        width: calc(100% - 30px);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+    .kindship-location-cover { border-radius: 9px; }
+    .kindship-location-title { margin-top: 7px; font-size: 14px; }
+    .kindship-location-overlay { opacity: 1; padding: 8px; }
+    .kindship-location-count { font-size: 11px; }
+}
+
+@media (max-width: 380px) {
+    .kindship-grid { gap: 10px; }
+}
 
 /* Foto artikel Literasi yang dihubungkan melalui properti image */
 #detail-literasi .literasi-article-photo-slot {
@@ -17180,8 +17097,8 @@ body:has(.edu-page) {
 ========================================================= */
 
 .kindship-banner {
-    width: min(calc(100% - 40px), 900px);
-    margin: 25px auto 28px;
+    width: min(calc(100% - 40px), 1040px);
+    margin: 0 auto 28px;
     overflow: hidden;
     background: #ffffff;
     border-radius: 18px;
@@ -17233,7 +17150,7 @@ body:has(.edu-page) {
 @media (max-width: 768px) {
     .kindship-banner {
         width: calc(100% - 32px);
-        margin: 20px auto 24px;
+        margin: 0 auto 24px;
         border-radius: 14px;
     }
 
@@ -17463,3 +17380,149 @@ textarea {
     color: #000000 !important;
 }
 
+
+
+/* =========================================================
+   KINDSHIP TEAM - FULLSCREEN LIGHTBOX GALLERY
+========================================================= */
+
+.kindship-lightbox[hidden] {
+    display: none !important;
+}
+
+.kindship-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.96);
+    padding: 60px 80px;
+    box-sizing: border-box;
+}
+
+.kindship-lightbox-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    overflow: hidden;
+}
+
+.kindship-lightbox-image-wrap {
+    width: 100%;
+    height: calc(100% - 35px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    touch-action: none;
+}
+
+.kindship-lightbox-image-wrap img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transform-origin: center center;
+    transition: transform 0.15s ease;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.kindship-lightbox-counter {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.kindship-lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 28px;
+    z-index: 2;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.kindship-lightbox-nav {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 48px;
+    height: 58px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    font-size: 42px;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background 0.2s ease;
+}
+
+.kindship-lightbox-nav:hover,
+.kindship-lightbox-close:hover {
+    background: #15803d;
+}
+
+.kindship-lightbox-nav.prev {
+    left: 20px;
+}
+
+.kindship-lightbox-nav.next {
+    right: 20px;
+}
+
+
+
+/* RESPONSIVE LIGHTBOX */
+@media (max-width: 600px) {
+    .kindship-lightbox {
+        padding: 65px 48px;
+    }
+
+    .kindship-lightbox-close {
+        top: 12px;
+        right: 12px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .kindship-lightbox-nav {
+        width: 34px;
+        height: 48px;
+        font-size: 32px;
+    }
+
+    .kindship-lightbox-nav.prev {
+        left: 5px;
+    }
+
+    .kindship-lightbox-nav.next {
+        right: 5px;
+    }
+
+   
+
+   
+
+    .kindship-lightbox-counter {
+        font-size: 12px;
+    }
+}

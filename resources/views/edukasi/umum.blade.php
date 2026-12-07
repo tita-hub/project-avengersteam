@@ -337,11 +337,38 @@
                 </div>
 
                 {{-- GALERI KINDSHIP TEAM --}}
-                <div class="kindship-zigzag" id="kindshipGallery"></div>
+                <div class="kindship-grid" id="kindshipGallery"></div>
 
                 <p class="kindship-empty" id="kindshipEmpty">
                     Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.
                 </p>
+
+                <!-- LIGHTBOX KINDSHIP -->
+                <div class="kindship-lightbox" id="kindshipLightbox" hidden>
+                    <button type="button" class="kindship-lightbox-close" id="kindshipClose" aria-label="Tutup">
+                        &times;
+                    </button>
+
+                    <button type="button" class="kindship-lightbox-nav prev" id="kindshipPrev" aria-label="Foto sebelumnya">
+                        &#8249;
+                    </button>
+
+                    <div class="kindship-lightbox-content">
+                        <div class="kindship-lightbox-image-wrap" id="kindshipImageWrap">
+                            <img src="" alt="" id="kindshipLightboxImage">
+                        </div>
+
+                        <div class="kindship-lightbox-counter" id="kindshipCounter">
+                            1 / 1
+                        </div>
+                    </div>
+
+                    <button type="button" class="kindship-lightbox-nav next" id="kindshipNext" aria-label="Foto berikutnya">
+                        &#8250;
+                    </button>
+
+                </div>
+
 
             </div>
         </div>
@@ -2543,6 +2570,41 @@ const dataLiterasi = [
         ]
     },
 
+    {
+        id: 'alsa-business-financial-development',
+        label: 'FINANCIAL LITERACY',
+        title: 'Universitas Diponegoro X OJK Literasi',
+        excerpt: 'Kegiatan literasi keuangan yang melibatkan Universitas Diponegoro bersama OJK Literasi sebagai upaya meningkatkan wawasan mengenai dunia bisnis dan keuangan.',
+
+        meta: 'Universitas Diponegoro',
+
+        coverImage: 'cover-alsa-business-financial-development.jpg',
+        bannerImage: 'banner-alsa-business-financial-development.jpg',
+
+        gallery: [
+            'alsa-business-financial-development-galeri-01.jpg',
+            'alsa-business-financial-development-galeri-02.jpg',
+            'alsa-business-financial-development-galeri-03.jpg'
+        ],
+
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Kegiatan ALSA Business and Financial Development yang melibatkan Universitas Diponegoro bersama OJK Literasi menjadi salah satu bentuk edukasi untuk memperluas wawasan mengenai dunia bisnis dan keuangan. Kegiatan ini menghadirkan kesempatan bagi peserta untuk mengenal lebih jauh pentingnya pemahaman keuangan dalam kehidupan sehari-hari maupun dunia profesional.'
+                ],
+                image: 'alsa-business-financial-development-01.jpg'
+            },
+            {
+                heading: 'Meningkatkan Wawasan Bisnis dan Keuangan',
+                paragraphs: [
+                    'Melalui kegiatan literasi ini, peserta diajak untuk memperluas pengetahuan mengenai bidang bisnis dan keuangan serta memahami pentingnya literasi keuangan dalam mengambil keputusan. Kolaborasi bersama OJK Literasi juga menjadi bagian dari upaya memperkenalkan wawasan keuangan kepada lingkungan akademis.'
+                ],
+                image: 'alsa-business-financial-development-02.jpg'
+            }
+        ]
+    },
+
 ];
 const jumlahArtikelPerHalaman = 6;
 let halamanLiterasiAktif = 1;
@@ -3064,76 +3126,243 @@ renderDaftarLowongan();
 ;
 
 // =========================================================
-// KINDSHIP TEAM - GALERI PER LOKASI
-// Simpan foto di public/images/kindship/
-// Format nama file: kindship-01-1.jpg, kindship-01-2.jpg, dst.
-// Angka pertama = nomor lokasi, angka terakhir = urutan foto.
-// Isi properti location dengan kota/alamat lokasi yang sesuai.
+// KINDSHIP TEAM - INSTAGRAM STYLE GALLERY OTOMATIS
+// Folder: all_nama-lokasi (contoh: all_bandung)
 // =========================================================
-const dataKindship = [
-    {
-        title: 'Puncak',
-        location: 'Bogor, Jawa Barat',
-        photos: [
-            'kindship-01-1.jpg',
-            'kindship-01-2.jpg',
-            'kindship-01-3.jpg'
-        ]
-    },
-    {
-        title: 'Asstro Highland',
-        location: 'Bandung, Jawa Barat',
-        photos: [
-            'kindship-02-1.jpg',
-            'kindship-02-2.jpg',
-            'kindship-02-3.jpg'
-        ]
-    },
-    
-];
+@php
+    $kindshipPath = public_path('images/kindship');
+    $dataKindship = [];
+    $extensionsKindship = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
+
+    if (\Illuminate\Support\Facades\File::isDirectory($kindshipPath)) {
+        $folders = \Illuminate\Support\Facades\File::directories($kindshipPath);
+        sort($folders, SORT_NATURAL | SORT_FLAG_CASE);
+
+        foreach ($folders as $folder) {
+            $folderName = basename($folder);
+            $namaLokasi = preg_replace('/^all_/i', '', $folderName);
+            $namaLokasi = str_replace(['_', '-'], ' ', $namaLokasi);
+            $namaLokasi = ucwords(trim($namaLokasi));
+            $photos = [];
+
+            $files = \Illuminate\Support\Facades\File::files($folder);
+            usort($files, function ($a, $b) {
+                return strnatcasecmp($a->getFilename(), $b->getFilename());
+            });
+
+            foreach ($files as $file) {
+                $extension = strtolower($file->getExtension());
+
+                if (in_array($extension, $extensionsKindship)) {
+                    $photos[] = [
+                        'url' => asset('images/kindship') . '/' . rawurlencode($folderName) . '/' . rawurlencode($file->getFilename()),
+                        'alt' => 'Dokumentasi Kindship Team di ' . $namaLokasi,
+                    ];
+                }
+            }
+
+            if (count($photos) > 0) {
+                $dataKindship[] = [
+                    'title' => $namaLokasi ?: 'Dokumentasi Kindship Team',
+                    'cover' => $photos[0],
+                    'photos' => $photos,
+                ];
+            }
+        }
+    }
+@endphp
+
+const dataKindship = @json($dataKindship);
 
 const kindshipGallery = document.getElementById('kindshipGallery');
 const kindshipEmpty = document.getElementById('kindshipEmpty');
+const kindshipLightbox = document.getElementById('kindshipLightbox');
+const kindshipLightboxImage = document.getElementById('kindshipLightboxImage');
+const kindshipCounter = document.getElementById('kindshipCounter');
+const kindshipClose = document.getElementById('kindshipClose');
+const kindshipPrev = document.getElementById('kindshipPrev');
+const kindshipNext = document.getElementById('kindshipNext');
 
+let fotoKindshipAktif = [];
+let kindshipCurrentIndex = 0;
+let kindshipZoom = 1;
+let kindshipPositionX = 0;
+let kindshipPositionY = 0;
+let kindshipDragging = false;
+let kindshipStartX = 0;
+let kindshipStartY = 0;
+let kindshipSwipeStartX = 0;
+let kindshipSwipeStartY = 0;
+
+// Buat satu kartu highlight untuk setiap folder lokasi.
 if (kindshipGallery) {
-    kindshipGallery.innerHTML = dataKindship.map(function(item, index) {
-        const imageOnRight = index % 2 === 0;
+    kindshipGallery.innerHTML = '';
 
-        const photosHTML = (item.photos || []).map(function(photo, photoIndex) {
-            return `
-                <img
-                    src="{{ asset('images/kindship') }}/${photo}"
-                    alt="${item.title || 'Dokumentasi Kindship Team'} - foto ${photoIndex + 1}"
-                    loading="lazy"
-                >
-            `;
-        }).join('');
+    dataKindship.forEach(function(item) {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'kindship-location-card';
+        card.setAttribute('aria-label', 'Buka galeri ' + item.title);
 
-        return `
-            <article class="kindship-zigzag-item ${imageOnRight ? 'image-right' : 'image-left'}">
-                <div class="kindship-zigzag-copy">
-                    <span class="kindship-zigzag-eyebrow">KINDSHIP LOCATION</span>
-                    <h3>${item.title || 'Lokasi Kebersamaan'}</h3>
-                    ${item.location ? `
-                        <p class="kindship-zigzag-location">
-                            <span aria-hidden="true">📍</span>
-                            ${item.location}
-                        </p>
-                    ` : ''}
-                    <span class="kindship-zigzag-signature">MEMORIES</span>
-                </div>
+        const imageWrap = document.createElement('span');
+        imageWrap.className = 'kindship-location-cover';
 
-                <div class="kindship-zigzag-photo">
-                    ${photosHTML}
-                </div>
-            </article>
-        `;
-    }).join('');
+        const image = document.createElement('img');
+        image.src = item.cover.url;
+        image.alt = item.cover.alt || ('Dokumentasi ' + item.title);
+        image.loading = 'lazy';
+        imageWrap.appendChild(image);
+
+        const overlay = document.createElement('span');
+        overlay.className = 'kindship-location-overlay';
+        overlay.innerHTML = '<span class="kindship-location-count"><i class="bi bi-images"></i> ' + item.photos.length + ' foto</span>';
+        imageWrap.appendChild(overlay);
+
+        const title = document.createElement('span');
+        title.className = 'kindship-location-title';
+        title.textContent = item.title;
+
+        card.appendChild(imageWrap);
+        card.appendChild(title);
+        card.addEventListener('click', function() {
+            bukaGaleriLokasiKindship(item);
+        });
+
+        kindshipGallery.appendChild(card);
+    });
 
     if (kindshipEmpty) {
         kindshipEmpty.hidden = dataKindship.length > 0;
     }
 }
+
+function bukaGaleriLokasiKindship(item) {
+    fotoKindshipAktif = item.photos || [];
+    kindshipCurrentIndex = 0;
+    updateKindshipImage();
+    kindshipLightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+}
+
+function updateKindshipImage() {
+    const foto = fotoKindshipAktif[kindshipCurrentIndex];
+    if (!foto) return;
+
+    kindshipLightboxImage.src = foto.url;
+    kindshipLightboxImage.alt = foto.alt || 'Dokumentasi Kindship Team';
+    kindshipCounter.textContent = (kindshipCurrentIndex + 1) + ' / ' + fotoKindshipAktif.length;
+    resetKindshipZoom();
+}
+
+function tutupKindshipLightbox() {
+    kindshipLightbox.hidden = true;
+    document.body.style.overflow = '';
+    fotoKindshipAktif = [];
+    resetKindshipZoom();
+}
+
+function resetKindshipZoom() {
+    kindshipZoom = 1;
+    kindshipPositionX = 0;
+    kindshipPositionY = 0;
+    updateKindshipTransform();
+}
+
+function updateKindshipTransform() {
+    kindshipLightboxImage.style.transform =
+        `translate(${kindshipPositionX}px, ${kindshipPositionY}px) scale(${kindshipZoom})`;
+    kindshipLightboxImage.style.cursor = kindshipZoom > 1 ? 'grab' : 'default';
+}
+
+function zoomInKindship() {
+    kindshipZoom = Math.min(kindshipZoom + 0.25, 4);
+    updateKindshipTransform();
+}
+
+function zoomOutKindship() {
+    kindshipZoom = Math.max(kindshipZoom - 0.25, 1);
+    if (kindshipZoom === 1) {
+        kindshipPositionX = 0;
+        kindshipPositionY = 0;
+    }
+    updateKindshipTransform();
+}
+
+function fotoSebelumnyaKindship() {
+    if (!fotoKindshipAktif.length) return;
+    kindshipCurrentIndex = (kindshipCurrentIndex - 1 + fotoKindshipAktif.length) % fotoKindshipAktif.length;
+    updateKindshipImage();
+}
+
+function fotoBerikutnyaKindship() {
+    if (!fotoKindshipAktif.length) return;
+    kindshipCurrentIndex = (kindshipCurrentIndex + 1) % fotoKindshipAktif.length;
+    updateKindshipImage();
+}
+
+kindshipClose.addEventListener('click', tutupKindshipLightbox);
+kindshipPrev.addEventListener('click', fotoSebelumnyaKindship);
+kindshipNext.addEventListener('click', fotoBerikutnyaKindship);
+
+kindshipLightbox.addEventListener('click', function(event) {
+    if (event.target === kindshipLightbox) tutupKindshipLightbox();
+});
+
+// Zoom dengan scroll mouse.
+kindshipLightbox.addEventListener('wheel', function(event) {
+    if (kindshipLightbox.hidden) return;
+    event.preventDefault();
+    event.deltaY < 0 ? zoomInKindship() : zoomOutKindship();
+}, { passive: false });
+
+// Drag saat foto diperbesar dan swipe saat foto dalam ukuran normal.
+kindshipLightboxImage.addEventListener('pointerdown', function(event) {
+    kindshipSwipeStartX = event.clientX;
+    kindshipSwipeStartY = event.clientY;
+
+    if (kindshipZoom > 1) {
+        kindshipDragging = true;
+        kindshipStartX = event.clientX - kindshipPositionX;
+        kindshipStartY = event.clientY - kindshipPositionY;
+        kindshipLightboxImage.style.cursor = 'grabbing';
+        kindshipLightboxImage.setPointerCapture(event.pointerId);
+    }
+});
+
+kindshipLightboxImage.addEventListener('pointermove', function(event) {
+    if (!kindshipDragging) return;
+    kindshipPositionX = event.clientX - kindshipStartX;
+    kindshipPositionY = event.clientY - kindshipStartY;
+    updateKindshipTransform();
+});
+
+kindshipLightboxImage.addEventListener('pointerup', function(event) {
+    if (kindshipDragging) {
+        kindshipDragging = false;
+        updateKindshipTransform();
+        return;
+    }
+
+    if (kindshipZoom === 1) {
+        const deltaX = event.clientX - kindshipSwipeStartX;
+        const deltaY = event.clientY - kindshipSwipeStartY;
+        if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
+            deltaX < 0 ? fotoBerikutnyaKindship() : fotoSebelumnyaKindship();
+        }
+    }
+});
+
+kindshipLightboxImage.addEventListener('pointercancel', function() {
+    kindshipDragging = false;
+    updateKindshipTransform();
+});
+
+document.addEventListener('keydown', function(event) {
+    if (kindshipLightbox.hidden) return;
+    if (event.key === 'Escape') tutupKindshipLightbox();
+    if (event.key === 'ArrowLeft') fotoSebelumnyaKindship();
+    if (event.key === 'ArrowRight') fotoBerikutnyaKindship();
+});
 
 renderArtikelLiterasi();
 
