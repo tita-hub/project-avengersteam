@@ -17616,3 +17616,67 @@ textarea {
 #detail-magang .faq-question span {
     color: #000000 !important;
 }
+
+/* =====================================================
+   HALAMAN ISI BERITA - GARIS TEPI HIJAU
+===================================================== */
+
+.article-card {
+    border: 2px solid #166534;
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(16, 32, 24, 0.055);
+}
+
+.article-header {
+    padding: 30px 34px 22px;
+    border-bottom: 1px solid #edf0ee;
+}
+
+.article-category {
+    color: #166534;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.article-header h1 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.article-date {
+    font-size: 12px;
+}
+
+.article-image {
+    width: min(100% - 68px, 900px);
+    max-height: 480px;
+    border-radius: 12px;
+}
+
+.article-content {
+    padding: 28px 34px 14px;
+    color: #424e46;
+    font-size: 15px;
+    line-height: 1.95;
+    text-align: justify;
+}
+
+.article-content p {
+    margin: 0 0 18px;
+}
+
+.article-actions {
+    padding: 10px 34px 30px;
+}
+
+/* breadcrumb isi berita */
+.news-page-header { display: none; }
+
+@media (max-width: 650px) {
+    .article-header,
+    .article-content { padding-left: 18px; padding-right: 18px; }
+    .article-actions { padding: 6px 18px 24px; }
+    .article-image { width: calc(100% - 36px); }
+    .article-header h1 { font-size: 22px; }
+    .article-content { font-size: 14px; }
+}

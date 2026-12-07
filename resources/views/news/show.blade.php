@@ -59,8 +59,7 @@
         <div class="article-content">
 
             @if($news->content)
-
-                {!! $news->content !!}
+                {!! strip_tags($news->content, '<p><br><strong><b><em><i><ul><ol><li><a><h2><h3><h4><blockquote>') !!}
 
             @elseif($news->excerpt)
 
