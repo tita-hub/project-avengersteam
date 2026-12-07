@@ -694,19 +694,19 @@
 
 
 
-    --green: #176b4d;
+    --green: #166534;
 
-    --green-dark: #124f39;
+    --green-dark: #166534
 
-    --green-light: #23805d;
+    --green-light: #166534;
 
     --green-soft: #eaf5ef;
 
 
 
-    --red: #8d2634;
+    --red: #a72537;
 
-    --red-dark: #721d29;
+    --red-dark: #a72537;
 
     --red-soft: #faeeee;
 
@@ -802,11 +802,11 @@
 
             135deg,
 
-            #105b43 0%,
+            #166534 0%,
 
-            #146d50 55%,
+            #166534 55%,
 
-            #298963 100%
+            #166534 100%
 
         );
 
@@ -1666,9 +1666,9 @@
 
             145deg,
 
-            #105b43,
+            #166534,
 
-            #218260
+            #166534
 
         );
 
@@ -1893,9 +1893,9 @@
 
     background: #f5f7f6;
 
-    color: #176b4d;
+    color: #166534;
 
-    border-color: #176b4d;
+    border-color: #166534;
 
 
 

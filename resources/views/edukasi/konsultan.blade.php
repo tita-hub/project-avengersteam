@@ -20,9 +20,9 @@
     .edu-page {
         font-family: 'Arial',sans-serif;
 
-        --green: #176b4d;
-        --green-dark: #124f39;
-        --green-light: #23805d;
+        --green: #166534;
+        --green-dark: #166534;
+        --green-light: #166534;
         --green-soft: #eaf5ef;
 
         --red: #8d2634;
@@ -65,8 +65,8 @@
 
         background: linear-gradient(
             120deg,
-            #124f39 0%,
-            #176b4d 60%,
+            #166534 0%,
+            #166534 60%,
             #23805d 100%
         );
 
@@ -778,8 +778,8 @@
         }
 
         .edu-page .access-card:nth-child(2) {
-            border-top-color: #20b9d2;
-            border-bottom-color: #8be8f0;
+            border-top-color: #a72537;
+            border-bottom-color: #a72537;
             box-shadow: 0 7px 22px rgba(32, 185, 210, 0.08);
         }
 
