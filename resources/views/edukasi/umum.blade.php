@@ -1474,35 +1474,6 @@
                                 Dokumentasi kegiatan Avengers Team
                                 bersama Baby Home Semarang di Gayamsari.
                             </p>
-
-                            <div class="kegiatan-info">
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-calendar-event"></i>
-
-                                    <span>
-                                        Jumat, 11 September 2026
-                                    </span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-clock"></i>
-
-                                    <span>
-                                        Pukul 14:00 WIB
-                                    </span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-geo-alt"></i>
-
-                                    <span>
-                                        Baby Home Semarang, Gayamsari
-                                    </span>
-                                </div>
-
-                            </div>
-
                             <button
                                 type="button"
                                 class="kegiatan-detail"
@@ -1537,24 +1508,6 @@
                                 Dokumentasi kegiatan Avengers Team Berbagi Takjil Ramadhan
                                 di PT Rifan Financindo Berjangka Semarang.
                             </p>
-
-                            <div class="kegiatan-info">
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-calendar-event"></i>
-                                    <span>Jumat, 11 April 2024</span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-clock"></i>
-                                    <span>Pukul 15:00 WIB</span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-geo-alt"></i>
-                                    <span>PT Rifan Financindo Berjangka Semarang</span>
-                                </div>
-                            </div>
-
                             <button
                                 type="button"
                                 class="kegiatan-detail kegiatan-detail-takjil"
@@ -1781,7 +1734,7 @@
                             <div class="kegiatan-dokumentasi-item">
                                 <img
                                     src="{{ asset('images/berbagi-takjil-3.jpg') }}"
-                                    alt="Dokumentasi kegiatan berbagi takjil lainnya"
+                                    alt="Dokumentasi ketiga kegiatan Berbagi Takjil Ramadhan"
                                     loading="lazy"
                                 >
                             </div>
@@ -1886,7 +1839,7 @@
     border: 0;
     border-top: 1px solid #e8e8e8;
     background: transparent;
-    color: #a72537;
+    color: #9b5361;
     font-family: inherit;
     font-size: 12px;
     font-weight: 700;
@@ -1909,20 +1862,66 @@
     margin-left: 8px;
 }
 
-/* Revisi terbatas: sejajarkan tombol Lihat Detail pada kedua card. */
-#detail-kegiatan .kegiatan-card {
-    position: relative;
+#detail-kegiatan .kegiatan-takjil-main-photo {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 24px;
 }
 
-#detail-kegiatan .kegiatan-card .kegiatan-detail {
-    position: absolute !important;
-    left: 28px;
-    right: 28px;
-    bottom: 28px;
-    width: auto !important;
-    margin: 0 !important;
+#detail-kegiatan .kegiatan-takjil-main-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
+#detail-kegiatan .kegiatan-takjil-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+#detail-kegiatan .kegiatan-takjil-gallery .kegiatan-dokumentasi-item {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+#detail-kegiatan .kegiatan-takjil-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+@media (max-width: 760px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: minmax(0, 330px);
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #detail-kegiatan .kegiatan-card {
+        width: 330px;
+        max-width: 100%;
+        height: 508px;
+    }
+
+    #detail-kegiatan .kegiatan-takjil-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 380px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #detail-kegiatan .kegiatan-card {
+        width: 100%;
+    }
+}
 </style>
 
 

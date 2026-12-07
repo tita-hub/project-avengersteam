@@ -11777,16 +11777,13 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     text-transform: uppercase;
 }
 
-.jurusan-list {
-    margin: 0;
-    padding-left: 20px;
-    color: var(--text);
-    font-size: 15px;
-    line-height: 1.8;
+#detail-magang .jurusan-list {
+    font-size: 18px;
+    line-height: 1.9;
 }
 
-.jurusan-list li {
-    padding-left: 3px;
+#detail-magang .jurusan-list li {
+    font-size: 18px;
 }
 
 /* =========================================================
@@ -17381,6 +17378,7 @@ textarea {
 }
 
 
+<<<<<<< HEAD
 
 /* =========================================================
    KINDSHIP TEAM - FULLSCREEN LIGHTBOX GALLERY
@@ -17526,3 +17524,78 @@ textarea {
         font-size: 12px;
     }
 }
+=======
+/* ============================================================
+   REVISI TYPOGRAPHY PROGRAM MAGANG
+   - Judul dan deskripsi section dibuat rata tengah
+   - Tulisan pada enam kartu manfaat diperbesar
+   ============================================================ */
+
+#detail-magang .magang-section-title {
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#detail-magang .magang-section-title h3 {
+    text-align: center;
+    font-size: 29px;
+    line-height: 1.35;
+    font-weight: 700;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#detail-magang .magang-section-title > p {
+    max-width: 820px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+#detail-magang .benefit-card h4 {
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+#detail-magang .benefit-card p {
+    font-size: 15.5px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    #detail-magang .magang-section-title h3 {
+        font-size: 24px;
+    }
+
+    #detail-magang .magang-section-title > p {
+        font-size: 15.5px;
+    }
+
+    #detail-magang .benefit-card h4 {
+        font-size: 17px;
+    }
+
+    #detail-magang .benefit-card p {
+        font-size: 14.5px;
+    }
+}
+
+#detail-magang .magang-section:has(.faq-list) .magang-section-title {
+    text-align: left;
+}
+
+#detail-magang .magang-section:has(.faq-list) .magang-section-title h3,
+#detail-magang .magang-section:has(.faq-list) .magang-section-title p {
+    text-align: left;
+}
+
+#detail-magang .faq-question,
+#detail-magang .faq-question span {
+    color: #000000;
+}
+>>>>>>> 148f42e (update)

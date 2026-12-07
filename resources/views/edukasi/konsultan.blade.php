@@ -67,7 +67,7 @@
             120deg,
             #166534 0%,
             #166534 60%,
-            #23805d 100%
+            #166534 100%
         );
 
         color: #ffffff;
@@ -334,7 +334,7 @@
         background: linear-gradient(
             90deg,
             #8d2634,
-            #176b4d
+            #166534
         );
     }
 
@@ -547,7 +547,7 @@
 
         border-radius: 10px;
 
-        background: #176b4d;
+        background: #166534;
 
         color: #fff !important;
 
@@ -562,7 +562,7 @@
 
 
     .access-btn:hover {
-        background: #124f39;
+        background: #166534;
 
         transform: translateX(3px);
 
@@ -772,8 +772,8 @@
         .edu-page .access-card {
             border-left-color: transparent;
             border-right-color: transparent;
-            border-top: 3px solid #00b879;
-            border-bottom: 3px solid #75dcae;
+            border-top: 3px solid #166534;
+            border-bottom: 3px solid #166534;
             box-shadow: 0 7px 22px rgba(0, 150, 95, 0.08);
         }
 
