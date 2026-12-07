@@ -349,7 +349,7 @@
                     <div class="kindship-event-heading">
                         <h3 id="kindshipDetailTitle"></h3>
                         <p id="kindshipDetailDescription"></p>
-                        <p class="kindship-detail-location" id="kindshipDetailLocation" hidden></p>
+                        <div class="kindship-detail-location" id="kindshipDetailLocation" hidden></div>
                     </div>
                     <div class="kindship-photo-grid" id="kindshipPhotoGrid"></div>
                 </div>
@@ -483,7 +483,7 @@
             ================================================== --}}
             <div class="magang-section">
 
-                <div class="magang-section-title magang-title-centered">
+                <div class="magang-section-title">
 
 
                     <h3>
@@ -610,7 +610,7 @@
                 id="jurusanMagang"
             >
 
-                <div class="magang-section-title magang-title-centered">
+                <div class="magang-section-title">
 
                     <h3>
                         Bidang / Jurusan
@@ -803,7 +803,7 @@
 
             <div class="magang-section">
 
-                <div class="magang-section-title magang-title-centered">
+                <div class="magang-section-title">
 
                     <h3>
                         Bagaimana Pengalaman Magang di PT Rifan Financindo Berjangka Semarang?
@@ -2590,6 +2590,42 @@ const dataLiterasi = [
         ]
     },
 
+
+    {
+        id: 'alsa-business-financial-development-unnes',
+        label: 'FINANCIAL LITERACY',
+        title: 'Universitas Negeri Semarang',
+        excerpt: 'Kegiatan ALSA Business and Financial Development di Universitas Negeri Semarang sebagai upaya memperluas wawasan mengenai dunia bisnis dan keuangan.',
+
+        meta: 'Universitas Negeri Semarang',
+
+        coverImage: 'cover-alsa-business-financial-development-unnes.jpg',
+        bannerImage: 'banner-alsa-business-financial-development-unnes.jpg',
+
+        gallery: [
+            'alsa-business-financial-development-unnes-galeri-01.jpg',
+            'alsa-business-financial-development-unnes-galeri-02.jpg',
+            'alsa-business-financial-development-unnes-galeri-03.jpg'
+        ],
+
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Kegiatan Trading Experience di Universitas Negeri Semarang menjadi kesempatan bagi peserta untuk mengenal lebih dekat dunia trading dan memahami dinamika pasar keuangan. Melalui kegiatan ini, peserta mendapatkan wawasan mengenai dasar-dasar trading, pergerakan pasar, serta berbagai faktor yang memengaruhi pengambilan keputusan dalam aktivitas perdagangan instrumen keuangan.'                ],
+                image: 'alsa-business-financial-development-unnes-01.jpg'
+            },
+            {
+                heading: 'Meningkatkan Wawasan Bisnis dan Keuangan',
+                paragraphs: [
+                    'Melalui pengalaman ini, peserta diajak untuk memahami strategi trading, mengenali peluang dan risiko, serta mengembangkan kemampuan analisis dalam menghadapi kondisi pasar. Kegiatan ini juga menjadi sarana untuk menambah pengetahuan dan pengalaman praktis mengenai dunia trading di lingkungan akademis Universitas Negeri Semarang.'
+                    ],
+                image: 'alsa-business-financial-development-unnes-02.jpg'
+            }
+        ]
+    },
+
+
 ];
 const jumlahArtikelPerHalaman = 6;
 let halamanLiterasiAktif = 1;
@@ -3118,12 +3154,6 @@ renderDaftarLowongan();
 @php
     $kindshipPath = public_path('images/kindship');
     $dataKindship = [];
-    $kindshipDescriptions = [
-        'jalan-jalan' => 'Momen kebersamaan Avengers Team saat menikmati perjalanan, menjelajahi tempat baru, dan mempererat hubungan antaranggota.',
-        '17-agustus' => 'Perayaan Hari Kemerdekaan Republik Indonesia yang diisi dengan semangat kebersamaan, perlombaan, dan kegiatan penuh keceriaan.',
-        'ulang-tahun' => 'Perayaan hari istimewa anggota tim sebagai bentuk apresiasi, perhatian, dan kebersamaan keluarga besar Avengers Team.',
-    ];
-
     if (\Illuminate\Support\Facades\File::isDirectory($kindshipPath)) {
         $folders = \Illuminate\Support\Facades\File::directories($kindshipPath);
         sort($folders, SORT_NATURAL | SORT_FLAG_CASE);
@@ -3137,15 +3167,31 @@ renderDaftarLowongan();
 
             foreach ($files as $file) {
                 $extension = strtolower($file->getExtension());
-                if (!in_array($extension, ['jpg', 'jpeg', 'png', 'webp', 'gif'])) continue;
+                if (!in_array($extension, ['jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp'])) continue;
 
                 $filename = pathinfo($file->getFilename(), PATHINFO_FILENAME);
                 $location = null;
                 $sortNumber = 999999;
-                if (preg_match('/^(.+)_([0-9]+)$/', $filename, $matches)) {
-                    $location = ucwords(str_replace(['_', '-'], ' ', $matches[1]));
-                    $sortNumber = (int) $matches[2];
-                    if (!in_array($location, $locations, true)) $locations[] = $location;
+
+                // Format nama file: bandung_01, surabaya_02, kota-batu_03.
+                // Nomor urut di akhir nama file tidak dihitung sebagai lokasi.
+                if (preg_match('/^(.+?)(?:[_-](\d+))?$/u', $filename, $matches)) {
+                    $locationPart = trim($matches[1], '_- ');
+                    if (!empty($matches[2])) {
+                        $sortNumber = (int) $matches[2];
+                    }
+
+                    // Garis bawah memisahkan beberapa lokasi; tanda hubung menyambung nama kota.
+                    $locationNames = preg_split('/_+/', $locationPart, -1, PREG_SPLIT_NO_EMPTY);
+                    foreach ($locationNames as $locationName) {
+                        $locationName = mb_convert_case(str_replace('-', ' ', trim($locationName)), MB_CASE_TITLE, 'UTF-8');
+                        if ($locationName !== '' && !in_array(mb_strtolower($locationName, 'UTF-8'), array_map(function ($value) {
+                            return mb_strtolower($value, 'UTF-8');
+                        }, $locations), true)) {
+                            $locations[] = $locationName;
+                        }
+                    }
+                    $location = $locationNames ? mb_convert_case(str_replace('-', ' ', trim($locationNames[0])), MB_CASE_TITLE, 'UTF-8') : null;
                 }
 
                 $photos[] = [
@@ -3167,7 +3213,6 @@ renderDaftarLowongan();
             $dataKindship[] = [
                 'slug' => $folderName,
                 'category' => $category,
-                'description' => $kindshipDescriptions[$folderName] ?? 'Dokumentasi ' . strtolower($category) . ' yang menjadi bagian dari momen kebersamaan dan aktivitas internal Avengers Team.',
                 'locations' => $locations,
                 'photos' => $photos,
             ];
@@ -3189,10 +3234,20 @@ const kindshipPage = document.querySelector('#detail-kindship .kindship-page');
 function bukaDetailKindship(item) {
     if (!item) return;
     kindshipDetailTitle.textContent = item.category;
-    kindshipDetailDescription.textContent = item.description;
-    const lokasi = item.locations && item.locations.length ? item.locations.join(' • ') : '';
-    kindshipDetailLocation.textContent = lokasi ? '📍 ' + lokasi : '';
-    kindshipDetailLocation.hidden = !lokasi;
+    kindshipDetailDescription.textContent = '';
+    kindshipDetailDescription.hidden = true;
+
+    kindshipDetailLocation.innerHTML = '';
+    const locations = item.locations || [];
+    locations.forEach(function(locationName) {
+        const tag = document.createElement('span');
+        tag.textContent = '📍 ' + locationName;
+        tag.style.display = 'block';
+        tag.style.width = 'fit-content';
+        tag.style.margin = '4px 0';
+        kindshipDetailLocation.appendChild(tag);
+    });
+    kindshipDetailLocation.hidden = locations.length === 0;
     kindshipPhotoGrid.innerHTML = '';
 
     item.photos.forEach(function(photo) {
@@ -3240,15 +3295,22 @@ if (kindshipGallery) {
         copy.className = 'kindship-zigzag-copy';
         const heading = document.createElement('h3');
         heading.textContent = item.category;
-        const description = document.createElement('p');
-        description.className = 'kindship-zigzag-description';
-        description.textContent = item.description;
-        const location = document.createElement('p');
-        location.className = 'kindship-zigzag-location';
-        location.textContent = item.locations && item.locations.length
-            ? '📍 ' + item.locations.join(' • ')
-            : item.photos.length + ' foto dokumentasi';
-        copy.append(heading, description, location);
+        copy.appendChild(heading);
+
+        // Semua kegiatan hanya menampilkan judul dan daftar lokasi berikon pin.
+        if (item.locations && item.locations.length) {
+            const locationList = document.createElement('div');
+            locationList.className = 'kindship-zigzag-location';
+            item.locations.forEach(function(locationName) {
+                const tag = document.createElement('span');
+                tag.textContent = '📍 ' + locationName;
+                tag.style.display = 'block';
+                tag.style.width = 'fit-content';
+                tag.style.margin = '4px 0';
+                locationList.appendChild(tag);
+            });
+            copy.appendChild(locationList);
+        }
 
         const photoContainer = document.createElement('div');
         photoContainer.className = 'kindship-zigzag-photo';
