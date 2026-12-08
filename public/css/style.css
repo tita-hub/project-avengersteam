@@ -17680,3 +17680,57 @@ textarea {
     .article-header h1 { font-size: 22px; }
     .article-content { font-size: 14px; }
 }
+
+/* ============================================================
+   PROGRAM MAGANG - JUDUL BAGIAN RATA TENGAH
+   FAQ TETAP MENGGUNAKAN PERATAAN ASLI (KIRI)
+   ============================================================ */
+.edu-page .magang-section-title.magang-center-title {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.edu-page .magang-section-title.magang-center-title h3,
+.edu-page .magang-section-title.magang-center-title p {
+    text-align: center;
+}
+
+/* ============================================================
+   PROGRAM MAGANG - MEMPERBESAR TEKS MANFAAT DAN DAFTAR JURUSAN
+   Perubahan dibatasi pada halaman edukasi/program magang.
+   ============================================================ */
+.edu-page .benefit-card h4 {
+    font-size: 19px;
+}
+
+.edu-page .benefit-card p {
+    font-size: 15px;
+}
+
+.edu-page .jurusan-content li {
+    font-size: 15px;
+}
+
+/* ==========================================
+   POSISI FOTO GALERI DOKUMENTASI (TIDAK KEPOTONG ATAS)
+========================================== */
+.kegiatan-dokumentasi-item img,
+.kegiatan-rezeki-gallery .kegiatan-dokumentasi-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+/* Penyesuaian halus khusus foto 1, 5, dan 6 agar wajah/kepala tidak terlalu mepet atas */
+.kegiatan-dokumentasi-item:nth-child(1) img,
+.kegiatan-dokumentasi-item:nth-child(5) img,
+.kegiatan-dokumentasi-item:nth-child(6) img,
+.kegiatan-rezeki-gallery .kegiatan-dokumentasi-item:nth-child(1) img,
+.kegiatan-rezeki-gallery .kegiatan-dokumentasi-item:nth-child(5) img,
+.kegiatan-rezeki-gallery .kegiatan-dokumentasi-item:nth-child(6) img {
+    object-position: 50% 15%;
+}

@@ -483,7 +483,7 @@
             ================================================== --}}
             <div class="magang-section">
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
 
                     <h3>
@@ -610,7 +610,7 @@
                 id="jurusanMagang"
             >
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
                     <h3>
                         Bidang / Jurusan
@@ -803,7 +803,7 @@
 
             <div class="magang-section">
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
                     <h3>
                         Bagaimana Pengalaman Magang di PT Rifan Financindo Berjangka Semarang?
@@ -1460,34 +1460,6 @@
                                 bersama Baby Home Semarang di Gayamsari.
                             </p>
 
-                            <div class="kegiatan-info">
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-calendar-event"></i>
-
-                                    <span>
-                                        Jumat, 11 September 2026
-                                    </span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-clock"></i>
-
-                                    <span>
-                                        Pukul 14:00 WIB
-                                    </span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-geo-alt"></i>
-
-                                    <span>
-                                        Baby Home Semarang, Gayamsari
-                                    </span>
-                                </div>
-
-                            </div>
-
                             <button
                                 type="button"
                                 class="kegiatan-detail"
@@ -1519,32 +1491,45 @@
                             <h3 class="kegiatan-title">Berbagi Takjil Ramadhan</h3>
 
                             <p class="kegiatan-description">
-                                Dokumentasi kegiatan Avengers Team Berbagi Takjil Ramadhan
+                                Dokumentasi kegiatan Berbagi Takjil Ramadhan
                                 di PT Rifan Financindo Berjangka Semarang.
                             </p>
-
-                            <div class="kegiatan-info">
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-calendar-event"></i>
-                                    <span>Jumat, 11 April 2024</span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-clock"></i>
-                                    <span>Pukul 15:00 WIB</span>
-                                </div>
-
-                                <div class="kegiatan-info-item">
-                                    <i class="bi bi-geo-alt"></i>
-                                    <span>PT Rifan Financindo Berjangka Semarang</span>
-                                </div>
-                            </div>
 
                             <button
                                 type="button"
                                 class="kegiatan-detail kegiatan-detail-takjil"
                                 onclick="bukaDetailKegiatan('takjil')"
                                 aria-label="Lihat detail kegiatan Berbagi Takjil Ramadhan"
+                            >
+                                <span>Lihat Detail</span>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    {{-- CARD KEGIATAN BERBAGI REZEKI --}}
+                    <div class="kegiatan-card">
+                        <div class="kegiatan-image">
+                            <img
+                                src="{{ asset('images/berbagi-rezeki-utama.jpg') }}"
+                                alt="Kegiatan Berbagi Rezeki Avengers Team"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="kegiatan-body">
+                            <h3 class="kegiatan-title">Berbagi Rezeki</h3>
+                            <p class="kegiatan-description">
+                                Dokumentasi kegiatan sosial PT Rifan Financindo Berjangka Semarang dalam
+                                menyalurkan bantuan dan berbagi kepedulian
+                                kepada masyarakat.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="kegiatan-detail kegiatan-detail-rezeki"
+                                onclick="bukaDetailKegiatan('rezeki')"
+                                aria-label="Lihat detail kegiatan Berbagi Rezeki"
                             >
                                 <span>Lihat Detail</span>
                                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -1711,25 +1696,8 @@
 
                         <h2 class="kegiatan-detail-title">Berbagi Takjil Ramadhan</h2>
 
-                        <div class="kegiatan-detail-info">
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-calendar-event"></i>
-                                <span>Jumat, 11 April 2024</span>
-                            </div>
-
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-clock"></i>
-                                <span>Pukul 15:00 WIB</span>
-                            </div>
-
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-geo-alt"></i>
-                                <span>PT Rifan Financindo Berjangka Semarang</span>
-                            </div>
-                        </div>
-
                         <p class="kegiatan-detail-description">
-                            Foto ini mendokumentasikan kegiatan Avengers Team dalam
+                            Foto ini mendokumentasikan kegiatan dalam
                             berbagi takjil Ramadhan kepada masyarakat dan orang-orang
                             di sekitar PT Rifan Financindo Berjangka Semarang.
                             Kegiatan ini menjadi wujud kepedulian dan semangat berbagi
@@ -1738,7 +1706,7 @@
                         </p>
 
                         <p class="kegiatan-detail-description">
-                            Melalui kegiatan sederhana ini, Avengers Team berharap
+                            Melalui kegiatan sederhana ini, kami berharap
                             dapat menghadirkan manfaat bagi sesama serta menumbuhkan
                             rasa saling peduli. Momen berbagi ini menjadi pengalaman
                             yang bermakna dan bagian dari upaya membangun hubungan
@@ -1775,15 +1743,87 @@
                 </div>
             </div>
 
+            {{-- ====================================================
+                 DETAIL FOTO BERBAGI REZEKI
+            ===================================================== --}}
+            <div
+                id="kegiatanRezekiPage"
+                class="kegiatan-detail-page kegiatan-rezeki-page"
+            >
+                <div class="kegiatan-detail-content">
+
+                    {{-- FOTO UTAMA --}}
+                    <div class="kegiatan-rezeki-main-photo">
+                        <img
+                            src="{{ asset('images/berbagi-rezeki-utama.jpg') }}"
+                            alt="Poster kegiatan Berbagi Rezeki Avengers Team"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="kegiatan-detail-body">
+                        <div class="kegiatan-detail-type">
+                            <i class="bi bi-heart-fill"></i>
+                            <span>Dokumentasi Kegiatan Sosial</span>
+                        </div>
+
+                        <h2 class="kegiatan-detail-title">Berbagi Rezeki</h2>
+
+                        <p class="kegiatan-detail-description">
+                            Kegiatan Berbagi Rezeki merupakan salah satu bentuk
+                            kepedulian sosial yang dilaksanakan oleh PT Rifan Financindo Berjangka Semarang dengan
+                            menyalurkan bantuan kepada masyarakat. Kegiatan ini
+                            menjadi wujud nyata semangat berbagi dan perhatian
+                            terhadap sesama, khususnya bagi masyarakat yang
+                            membutuhkan dukungan dalam kehidupan sehari-hari.
+                        </p>
+
+                        <p class="kegiatan-detail-description">
+                            Dalam pelaksanaannya, tim menyerahkan bantuan secara
+                            langsung sekaligus berinteraksi dengan para penerima.
+                            Melalui kegiatan ini, kami berharap dapat
+                            menghadirkan manfaat, mempererat hubungan dengan
+                            lingkungan sekitar, serta menumbuhkan rasa empati dan
+                            kepedulian. Kegiatan ini juga menjadi pengingat bahwa
+                            berbagi kebaikan dapat dilakukan melalui tindakan
+                            sederhana yang memberikan arti bagi orang lain.
+                        </p>
+
+                        <h3 class="kegiatan-dokumentasi-title">Galeri Dokumentasi</h3>
+
+                        <div class="kegiatan-dokumentasi kegiatan-rezeki-gallery">
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-1.jpg') }}" alt="Penyerahan bantuan kepada masyarakat" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-2.jpg') }}" alt="Avengers Team menyerahkan bantuan kepada warga" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-3.jpg') }}" alt="Kegiatan berbagi bersama masyarakat" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-4.jpg') }}" alt="Dokumentasi penyerahan bantuan sosial" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-5.jpg') }}" alt="Kebersamaan Avengers Team dengan penerima bantuan" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-6.jpg') }}" alt="Dokumentasi tambahan kegiatan Berbagi Rezeki" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
 
 <style>
-/* Kedua card dibuat mengikuti ukuran card Baby Home pada contoh. */
+/* Tiga card kegiatan sosial ditampilkan sejajar pada layar desktop. */
 #detail-kegiatan .kegiatan-list {
     display: grid;
-    grid-template-columns: repeat(2, 330px);
+    grid-template-columns: repeat(3, 330px);
     justify-content: start;
     align-items: stretch;
     gap: 28px;
@@ -1908,6 +1948,71 @@
     margin: 0 !important;
 }
 
+
+/* =====================================================
+   GALERI BERBAGI REZEKI: 3 KOLOM x 2 BARIS
+===================================================== */
+#detail-kegiatan .kegiatan-rezeki-main-photo {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 28px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+#detail-kegiatan .kegiatan-rezeki-main-photo img {
+    display: block;
+    width: 100%;
+    max-height: 560px;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+#detail-kegiatan .kegiatan-rezeki-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#detail-kegiatan .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#detail-kegiatan .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 1100px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: repeat(2, minmax(0, 330px));
+    }
+}
+
+@media (max-width: 600px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #detail-kegiatan .kegiatan-card {
+        width: 100%;
+    }
+
+    #detail-kegiatan .kegiatan-rezeki-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
 </style>
 
 
@@ -1925,17 +2030,21 @@ function bukaDetailKegiatan(jenis) {
     const listPage = document.getElementById('kegiatanListPage');
     const videoPage = document.getElementById('kegiatanVideoPage');
     const takjilPage = document.getElementById('kegiatanTakjilPage');
+    const rezekiPage = document.getElementById('kegiatanRezekiPage');
 
-    if (!listPage || !videoPage || !takjilPage) return;
+    if (!listPage || !videoPage || !takjilPage || !rezekiPage) return;
 
     listPage.style.display = 'none';
     videoPage.classList.remove('active');
     takjilPage.classList.remove('active');
+    rezekiPage.classList.remove('active');
 
     if (jenis === 'video') {
         videoPage.classList.add('active');
     } else if (jenis === 'takjil') {
         takjilPage.classList.add('active');
+    } else if (jenis === 'rezeki') {
+        rezekiPage.classList.add('active');
     }
 
     document.getElementById('detail-kegiatan').scrollIntoView({
@@ -1949,10 +2058,12 @@ function kembaliKeKegiatan() {
     const listPage = document.getElementById('kegiatanListPage');
     const videoPage = document.getElementById('kegiatanVideoPage');
     const takjilPage = document.getElementById('kegiatanTakjilPage');
+    const rezekiPage = document.getElementById('kegiatanRezekiPage');
 
     if (listPage) listPage.style.display = 'block';
     if (videoPage) videoPage.classList.remove('active');
     if (takjilPage) takjilPage.classList.remove('active');
+    if (rezekiPage) rezekiPage.classList.remove('active');
 
     document.getElementById('detail-kegiatan').scrollIntoView({
         behavior: 'smooth',
