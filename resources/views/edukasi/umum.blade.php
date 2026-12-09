@@ -336,37 +336,22 @@
 
                 </div>
 
-                {{-- GALERI KINDSHIP TEAM --}}
-                <div class="kindship-grid" id="kindshipGallery"></div>
+                {{-- DAFTAR KEGIATAN KINDSHIP TEAM --}}
+                <div id="kindshipOverview">
+                    <div class="kindship-zigzag" id="kindshipGallery"></div>
+                    <p class="kindship-empty" id="kindshipEmpty">
+                        Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.
+                    </p>
+                </div>
 
-                <p class="kindship-empty" id="kindshipEmpty">
-                    Dokumentasi kegiatan Kindship Team akan ditampilkan di sini.
-                </p>
-
-                <!-- LIGHTBOX KINDSHIP -->
-                <div class="kindship-lightbox" id="kindshipLightbox" hidden>
-                    <button type="button" class="kindship-lightbox-close" id="kindshipClose" aria-label="Tutup">
-                        &times;
-                    </button>
-
-                    <button type="button" class="kindship-lightbox-nav prev" id="kindshipPrev" aria-label="Foto sebelumnya">
-                        &#8249;
-                    </button>
-
-                    <div class="kindship-lightbox-content">
-                        <div class="kindship-lightbox-image-wrap" id="kindshipImageWrap">
-                            <img src="" alt="" id="kindshipLightboxImage">
-                        </div>
-
-                        <div class="kindship-lightbox-counter" id="kindshipCounter">
-                            1 / 1
-                        </div>
+                {{-- DETAIL KEGIATAN DAN GALERI FOTO --}}
+                <div class="kindship-event-detail" id="kindshipEventDetail" hidden>
+                    <div class="kindship-event-heading">
+                        <h3 id="kindshipDetailTitle"></h3>
+                        <p id="kindshipDetailDescription"></p>
+                        <div class="kindship-detail-location" id="kindshipDetailLocation" hidden></div>
                     </div>
-
-                    <button type="button" class="kindship-lightbox-nav next" id="kindshipNext" aria-label="Foto berikutnya">
-                        &#8250;
-                    </button>
-
+                    <div class="kindship-photo-grid" id="kindshipPhotoGrid"></div>
                 </div>
 
 
@@ -498,7 +483,7 @@
             ================================================== --}}
             <div class="magang-section">
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
 
                     <h3>
@@ -625,7 +610,7 @@
                 id="jurusanMagang"
             >
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
                     <h3>
                         Bidang / Jurusan
@@ -818,7 +803,7 @@
 
             <div class="magang-section">
 
-                <div class="magang-section-title">
+                <div class="magang-section-title magang-center-title">
 
                     <h3>
                         Bagaimana Pengalaman Magang di PT Rifan Financindo Berjangka Semarang?
@@ -1474,6 +1459,7 @@
                                 Dokumentasi kegiatan Avengers Team
                                 bersama Baby Home Semarang di Gayamsari.
                             </p>
+
                             <button
                                 type="button"
                                 class="kegiatan-detail"
@@ -1505,14 +1491,45 @@
                             <h3 class="kegiatan-title">Berbagi Takjil Ramadhan</h3>
 
                             <p class="kegiatan-description">
-                                Dokumentasi kegiatan Avengers Team Berbagi Takjil Ramadhan
+                                Dokumentasi kegiatan Berbagi Takjil Ramadhan
                                 di PT Rifan Financindo Berjangka Semarang.
                             </p>
+
                             <button
                                 type="button"
                                 class="kegiatan-detail kegiatan-detail-takjil"
                                 onclick="bukaDetailKegiatan('takjil')"
                                 aria-label="Lihat detail kegiatan Berbagi Takjil Ramadhan"
+                            >
+                                <span>Lihat Detail</span>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    {{-- CARD KEGIATAN BERBAGI REZEKI --}}
+                    <div class="kegiatan-card">
+                        <div class="kegiatan-image">
+                            <img
+                                src="{{ asset('images/berbagi-rezeki-utama.jpg') }}"
+                                alt="Kegiatan Berbagi Rezeki Avengers Team"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="kegiatan-body">
+                            <h3 class="kegiatan-title">Berbagi Rezeki</h3>
+                            <p class="kegiatan-description">
+                                Dokumentasi kegiatan sosial PT Rifan Financindo Berjangka Semarang dalam
+                                menyalurkan bantuan dan berbagi kepedulian
+                                kepada masyarakat.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="kegiatan-detail kegiatan-detail-rezeki"
+                                onclick="bukaDetailKegiatan('rezeki')"
+                                aria-label="Lihat detail kegiatan Berbagi Rezeki"
                             >
                                 <span>Lihat Detail</span>
                                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -1679,25 +1696,8 @@
 
                         <h2 class="kegiatan-detail-title">Berbagi Takjil Ramadhan</h2>
 
-                        <div class="kegiatan-detail-info">
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-calendar-event"></i>
-                                <span>Jumat, 11 April 2024</span>
-                            </div>
-
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-clock"></i>
-                                <span>Pukul 15:00 WIB</span>
-                            </div>
-
-                            <div class="kegiatan-detail-info-item">
-                                <i class="bi bi-geo-alt"></i>
-                                <span>PT Rifan Financindo Berjangka Semarang</span>
-                            </div>
-                        </div>
-
                         <p class="kegiatan-detail-description">
-                            Foto ini mendokumentasikan kegiatan Avengers Team dalam
+                            Foto ini mendokumentasikan kegiatan dalam
                             berbagi takjil Ramadhan kepada masyarakat dan orang-orang
                             di sekitar PT Rifan Financindo Berjangka Semarang.
                             Kegiatan ini menjadi wujud kepedulian dan semangat berbagi
@@ -1706,7 +1706,7 @@
                         </p>
 
                         <p class="kegiatan-detail-description">
-                            Melalui kegiatan sederhana ini, Avengers Team berharap
+                            Melalui kegiatan sederhana ini, kami berharap
                             dapat menghadirkan manfaat bagi sesama serta menumbuhkan
                             rasa saling peduli. Momen berbagi ini menjadi pengalaman
                             yang bermakna dan bagian dari upaya membangun hubungan
@@ -1734,9 +1734,81 @@
                             <div class="kegiatan-dokumentasi-item">
                                 <img
                                     src="{{ asset('images/berbagi-takjil-3.jpg') }}"
-                                    alt="Dokumentasi ketiga kegiatan Berbagi Takjil Ramadhan"
+                                    alt="Dokumentasi kegiatan berbagi takjil lainnya"
                                     loading="lazy"
                                 >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            {{-- ====================================================
+                 DETAIL FOTO BERBAGI REZEKI
+            ===================================================== --}}
+            <div
+                id="kegiatanRezekiPage"
+                class="kegiatan-detail-page kegiatan-rezeki-page"
+            >
+                <div class="kegiatan-detail-content">
+
+                    {{-- FOTO UTAMA --}}
+                    <div class="kegiatan-rezeki-main-photo">
+                        <img
+                            src="{{ asset('images/berbagi-rezeki-utama.jpg') }}"
+                            alt="Poster kegiatan Berbagi Rezeki Avengers Team"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="kegiatan-detail-body">
+                        <div class="kegiatan-detail-type">
+                            <i class="bi bi-heart-fill"></i>
+                            <span>Dokumentasi Kegiatan Sosial</span>
+                        </div>
+
+                        <h2 class="kegiatan-detail-title">Berbagi Rezeki</h2>
+
+                        <p class="kegiatan-detail-description">
+                            Kegiatan Berbagi Rezeki merupakan salah satu bentuk
+                            kepedulian sosial yang dilaksanakan oleh PT Rifan Financindo Berjangka Semarang dengan
+                            menyalurkan bantuan kepada masyarakat. Kegiatan ini
+                            menjadi wujud nyata semangat berbagi dan perhatian
+                            terhadap sesama, khususnya bagi masyarakat yang
+                            membutuhkan dukungan dalam kehidupan sehari-hari.
+                        </p>
+
+                        <p class="kegiatan-detail-description">
+                            Dalam pelaksanaannya, tim menyerahkan bantuan secara
+                            langsung sekaligus berinteraksi dengan para penerima.
+                            Melalui kegiatan ini, kami berharap dapat
+                            menghadirkan manfaat, mempererat hubungan dengan
+                            lingkungan sekitar, serta menumbuhkan rasa empati dan
+                            kepedulian. Kegiatan ini juga menjadi pengingat bahwa
+                            berbagi kebaikan dapat dilakukan melalui tindakan
+                            sederhana yang memberikan arti bagi orang lain.
+                        </p>
+
+                        <h3 class="kegiatan-dokumentasi-title">Galeri Dokumentasi</h3>
+
+                        <div class="kegiatan-dokumentasi kegiatan-rezeki-gallery">
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-1.jpg') }}" alt="Penyerahan bantuan kepada masyarakat" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-2.jpg') }}" alt="Avengers Team menyerahkan bantuan kepada warga" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-3.jpg') }}" alt="Kegiatan berbagi bersama masyarakat" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-4.jpg') }}" alt="Dokumentasi penyerahan bantuan sosial" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-5.jpg') }}" alt="Kebersamaan Avengers Team dengan penerima bantuan" loading="lazy">
+                            </div>
+                            <div class="kegiatan-dokumentasi-item">
+                                <img src="{{ asset('images/berbagi-rezeki-6.jpg') }}" alt="Dokumentasi tambahan kegiatan Berbagi Rezeki" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -1748,10 +1820,10 @@
 </section>
 
 <style>
-/* Kedua card dibuat mengikuti ukuran card Baby Home pada contoh. */
+/* Tiga card kegiatan sosial ditampilkan sejajar pada layar desktop. */
 #detail-kegiatan .kegiatan-list {
     display: grid;
-    grid-template-columns: repeat(2, 330px);
+    grid-template-columns: repeat(3, 330px);
     justify-content: start;
     align-items: stretch;
     gap: 28px;
@@ -1839,7 +1911,7 @@
     border: 0;
     border-top: 1px solid #e8e8e8;
     background: transparent;
-    color: #9b5361;
+    color: #a72537;
     font-family: inherit;
     font-size: 12px;
     font-weight: 700;
@@ -1862,58 +1934,71 @@
     margin-left: 8px;
 }
 
-#detail-kegiatan .kegiatan-takjil-main-photo {
+/* Revisi terbatas: sejajarkan tombol Lihat Detail pada kedua card. */
+#detail-kegiatan .kegiatan-card {
+    position: relative;
+}
+
+#detail-kegiatan .kegiatan-card .kegiatan-detail {
+    position: absolute !important;
+    left: 28px;
+    right: 28px;
+    bottom: 28px;
+    width: auto !important;
+    margin: 0 !important;
+}
+
+
+/* =====================================================
+   GALERI BERBAGI REZEKI: 3 KOLOM x 2 BARIS
+===================================================== */
+#detail-kegiatan .kegiatan-rezeki-main-photo {
     width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 28px;
     overflow: hidden;
     border-radius: 14px;
-    margin-bottom: 24px;
 }
 
-#detail-kegiatan .kegiatan-takjil-main-photo img {
+#detail-kegiatan .kegiatan-rezeki-main-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    max-height: 560px;
+    height: auto;
     object-fit: cover;
+    object-position: center;
 }
 
-#detail-kegiatan .kegiatan-takjil-gallery {
-    display: grid;
+#detail-kegiatan .kegiatan-rezeki-gallery {
+    display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
-}
-
-#detail-kegiatan .kegiatan-takjil-gallery .kegiatan-dokumentasi-item {
+    gap: 18px;
     width: 100%;
-    overflow: hidden;
-    border-radius: 10px;
+    margin-top: 20px;
 }
 
-#detail-kegiatan .kegiatan-takjil-gallery img {
+#detail-kegiatan .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#detail-kegiatan .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 100%;
     object-fit: cover;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1100px) {
     #detail-kegiatan .kegiatan-list {
-        grid-template-columns: minmax(0, 330px);
-        justify-content: center;
-        gap: 20px;
-    }
-
-    #detail-kegiatan .kegiatan-card {
-        width: 330px;
-        max-width: 100%;
-        height: 508px;
-    }
-
-    #detail-kegiatan .kegiatan-takjil-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 330px));
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 600px) {
     #detail-kegiatan .kegiatan-list {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -1921,7 +2006,13 @@
     #detail-kegiatan .kegiatan-card {
         width: 100%;
     }
+
+    #detail-kegiatan .kegiatan-rezeki-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
 }
+
 </style>
 
 
@@ -1939,17 +2030,21 @@ function bukaDetailKegiatan(jenis) {
     const listPage = document.getElementById('kegiatanListPage');
     const videoPage = document.getElementById('kegiatanVideoPage');
     const takjilPage = document.getElementById('kegiatanTakjilPage');
+    const rezekiPage = document.getElementById('kegiatanRezekiPage');
 
-    if (!listPage || !videoPage || !takjilPage) return;
+    if (!listPage || !videoPage || !takjilPage || !rezekiPage) return;
 
     listPage.style.display = 'none';
     videoPage.classList.remove('active');
     takjilPage.classList.remove('active');
+    rezekiPage.classList.remove('active');
 
     if (jenis === 'video') {
         videoPage.classList.add('active');
     } else if (jenis === 'takjil') {
         takjilPage.classList.add('active');
+    } else if (jenis === 'rezeki') {
+        rezekiPage.classList.add('active');
     }
 
     document.getElementById('detail-kegiatan').scrollIntoView({
@@ -1963,10 +2058,12 @@ function kembaliKeKegiatan() {
     const listPage = document.getElementById('kegiatanListPage');
     const videoPage = document.getElementById('kegiatanVideoPage');
     const takjilPage = document.getElementById('kegiatanTakjilPage');
+    const rezekiPage = document.getElementById('kegiatanRezekiPage');
 
     if (listPage) listPage.style.display = 'block';
     if (videoPage) videoPage.classList.remove('active');
     if (takjilPage) takjilPage.classList.remove('active');
+    if (rezekiPage) rezekiPage.classList.remove('active');
 
     document.getElementById('detail-kegiatan').scrollIntoView({
         behavior: 'smooth',
@@ -2604,6 +2701,42 @@ const dataLiterasi = [
         ]
     },
 
+
+    {
+        id: 'alsa-business-financial-development-unnes',
+        label: 'FINANCIAL LITERACY',
+        title: 'Universitas Negeri Semarang',
+        excerpt: 'Kegiatan ALSA Business and Financial Development di Universitas Negeri Semarang sebagai upaya memperluas wawasan mengenai dunia bisnis dan keuangan.',
+
+        meta: 'Universitas Negeri Semarang',
+
+        coverImage: 'cover-alsa-business-financial-development-unnes.jpg',
+        bannerImage: 'banner-alsa-business-financial-development-unnes.jpg',
+
+        gallery: [
+            'alsa-business-financial-development-unnes-galeri-01.jpg',
+            'alsa-business-financial-development-unnes-galeri-02.jpg',
+            'alsa-business-financial-development-unnes-galeri-03.jpg'
+        ],
+
+        sections: [
+            {
+                heading: '',
+                paragraphs: [
+                    'Kegiatan Trading Experience di Universitas Negeri Semarang menjadi kesempatan bagi peserta untuk mengenal lebih dekat dunia trading dan memahami dinamika pasar keuangan. Melalui kegiatan ini, peserta mendapatkan wawasan mengenai dasar-dasar trading, pergerakan pasar, serta berbagai faktor yang memengaruhi pengambilan keputusan dalam aktivitas perdagangan instrumen keuangan.'                ],
+                image: 'alsa-business-financial-development-unnes-01.jpg'
+            },
+            {
+                heading: 'Meningkatkan Wawasan Bisnis dan Keuangan',
+                paragraphs: [
+                    'Melalui pengalaman ini, peserta diajak untuk memahami strategi trading, mengenali peluang dan risiko, serta mengembangkan kemampuan analisis dalam menghadapi kondisi pasar. Kegiatan ini juga menjadi sarana untuk menambah pengetahuan dan pengalaman praktis mengenai dunia trading di lingkungan akademis Universitas Negeri Semarang.'
+                    ],
+                image: 'alsa-business-financial-development-unnes-02.jpg'
+            }
+        ]
+    },
+
+
 ];
 const jumlahArtikelPerHalaman = 6;
 let halamanLiterasiAktif = 1;
@@ -3125,243 +3258,196 @@ renderDaftarLowongan();
 ;
 
 // =========================================================
-// KINDSHIP TEAM - INSTAGRAM STYLE GALLERY OTOMATIS
-// Folder: all_nama-lokasi (contoh: all_bandung)
+// KINDSHIP TEAM - DAFTAR ZIGZAG DAN DETAIL GALERI PER KEGIATAN
+// Foto dibaca otomatis dari setiap subfolder di public/images/kindship.
+// kindship-banner.jpg berada di root dan tidak ikut dibaca sebagai foto galeri.
 // =========================================================
 @php
     $kindshipPath = public_path('images/kindship');
     $dataKindship = [];
-    $extensionsKindship = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
-
     if (\Illuminate\Support\Facades\File::isDirectory($kindshipPath)) {
         $folders = \Illuminate\Support\Facades\File::directories($kindshipPath);
         sort($folders, SORT_NATURAL | SORT_FLAG_CASE);
 
-        foreach ($folders as $folder) {
-            $folderName = basename($folder);
-            $namaLokasi = preg_replace('/^all_/i', '', $folderName);
-            $namaLokasi = str_replace(['_', '-'], ' ', $namaLokasi);
-            $namaLokasi = ucwords(trim($namaLokasi));
+        foreach ($folders as $folderPath) {
+            $folderName = basename($folderPath);
+            $category = ucwords(str_replace(['-', '_'], ' ', $folderName));
             $photos = [];
-
-            $files = \Illuminate\Support\Facades\File::files($folder);
-            usort($files, function ($a, $b) {
-                return strnatcasecmp($a->getFilename(), $b->getFilename());
-            });
+            $locations = [];
+            $files = \Illuminate\Support\Facades\File::files($folderPath);
 
             foreach ($files as $file) {
                 $extension = strtolower($file->getExtension());
+                if (!in_array($extension, ['jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp'])) continue;
 
-                if (in_array($extension, $extensionsKindship)) {
-                    $photos[] = [
-                        'url' => asset('images/kindship') . '/' . rawurlencode($folderName) . '/' . rawurlencode($file->getFilename()),
-                        'alt' => 'Dokumentasi Kindship Team di ' . $namaLokasi,
-                    ];
+                $filename = pathinfo($file->getFilename(), PATHINFO_FILENAME);
+                $location = null;
+                $sortNumber = 999999;
+
+                // Format nama file: bandung_01, surabaya_02, kota-batu_03.
+                // Nomor urut di akhir nama file tidak dihitung sebagai lokasi.
+                if (preg_match('/^(.+?)(?:[_-](\d+))?$/u', $filename, $matches)) {
+                    $locationPart = trim($matches[1], '_- ');
+                    if (!empty($matches[2])) {
+                        $sortNumber = (int) $matches[2];
+                    }
+
+                    // Garis bawah memisahkan beberapa lokasi; tanda hubung menyambung nama kota.
+                    $locationNames = preg_split('/_+/', $locationPart, -1, PREG_SPLIT_NO_EMPTY);
+                    foreach ($locationNames as $locationName) {
+                        $locationName = mb_convert_case(str_replace('-', ' ', trim($locationName)), MB_CASE_TITLE, 'UTF-8');
+                        if ($locationName !== '' && !in_array(mb_strtolower($locationName, 'UTF-8'), array_map(function ($value) {
+                            return mb_strtolower($value, 'UTF-8');
+                        }, $locations), true)) {
+                            $locations[] = $locationName;
+                        }
+                    }
+                    $location = $locationNames ? mb_convert_case(str_replace('-', ' ', trim($locationNames[0])), MB_CASE_TITLE, 'UTF-8') : null;
                 }
-            }
 
-            if (count($photos) > 0) {
-                $dataKindship[] = [
-                    'title' => $namaLokasi ?: 'Dokumentasi Kindship Team',
-                    'cover' => $photos[0],
-                    'photos' => $photos,
+                $photos[] = [
+                    'url' => asset('images/kindship/' . rawurlencode($folderName)) . '/' . rawurlencode($file->getFilename()),
+                    'alt' => 'Dokumentasi ' . $category,
+                    'location' => $location,
+                    'sort' => $sortNumber,
+                    'filename' => $file->getFilename(),
                 ];
             }
+
+            if (!$photos) continue;
+            usort($photos, function ($a, $b) {
+                return $a['sort'] === $b['sort']
+                    ? strnatcasecmp($a['filename'], $b['filename'])
+                    : $a['sort'] <=> $b['sort'];
+            });
+
+            $dataKindship[] = [
+                'slug' => $folderName,
+                'category' => $category,
+                'locations' => $locations,
+                'photos' => $photos,
+            ];
         }
     }
 @endphp
 
 const dataKindship = @json($dataKindship);
-
 const kindshipGallery = document.getElementById('kindshipGallery');
 const kindshipEmpty = document.getElementById('kindshipEmpty');
-const kindshipLightbox = document.getElementById('kindshipLightbox');
-const kindshipLightboxImage = document.getElementById('kindshipLightboxImage');
-const kindshipCounter = document.getElementById('kindshipCounter');
-const kindshipClose = document.getElementById('kindshipClose');
-const kindshipPrev = document.getElementById('kindshipPrev');
-const kindshipNext = document.getElementById('kindshipNext');
+const kindshipOverview = document.getElementById('kindshipOverview');
+const kindshipEventDetail = document.getElementById('kindshipEventDetail');
+const kindshipDetailTitle = document.getElementById('kindshipDetailTitle');
+const kindshipDetailDescription = document.getElementById('kindshipDetailDescription');
+const kindshipDetailLocation = document.getElementById('kindshipDetailLocation');
+const kindshipPhotoGrid = document.getElementById('kindshipPhotoGrid');
+const kindshipPage = document.querySelector('#detail-kindship .kindship-page');
 
-let fotoKindshipAktif = [];
-let kindshipCurrentIndex = 0;
-let kindshipZoom = 1;
-let kindshipPositionX = 0;
-let kindshipPositionY = 0;
-let kindshipDragging = false;
-let kindshipStartX = 0;
-let kindshipStartY = 0;
-let kindshipSwipeStartX = 0;
-let kindshipSwipeStartY = 0;
+function bukaDetailKindship(item) {
+    if (!item) return;
+    kindshipDetailTitle.textContent = item.category;
+    kindshipDetailDescription.textContent = '';
+    kindshipDetailDescription.hidden = true;
 
-// Buat satu kartu highlight untuk setiap folder lokasi.
-if (kindshipGallery) {
-    kindshipGallery.innerHTML = '';
+    kindshipDetailLocation.innerHTML = '';
+    const locations = item.locations || [];
+    locations.forEach(function(locationName) {
+        const tag = document.createElement('span');
+        tag.textContent = '📍 ' + locationName;
+        tag.style.display = 'block';
+        tag.style.width = 'fit-content';
+        tag.style.margin = '4px 0';
+        kindshipDetailLocation.appendChild(tag);
+    });
+    kindshipDetailLocation.hidden = locations.length === 0;
+    kindshipPhotoGrid.innerHTML = '';
 
-    dataKindship.forEach(function(item) {
-        const card = document.createElement('button');
-        card.type = 'button';
-        card.className = 'kindship-location-card';
-        card.setAttribute('aria-label', 'Buka galeri ' + item.title);
-
-        const imageWrap = document.createElement('span');
-        imageWrap.className = 'kindship-location-cover';
-
-        const image = document.createElement('img');
-        image.src = item.cover.url;
-        image.alt = item.cover.alt || ('Dokumentasi ' + item.title);
-        image.loading = 'lazy';
-        imageWrap.appendChild(image);
-
-        const overlay = document.createElement('span');
-        overlay.className = 'kindship-location-overlay';
-        overlay.innerHTML = '<span class="kindship-location-count"><i class="bi bi-images"></i> ' + item.photos.length + ' foto</span>';
-        imageWrap.appendChild(overlay);
-
-        const title = document.createElement('span');
-        title.className = 'kindship-location-title';
-        title.textContent = item.title;
-
-        card.appendChild(imageWrap);
-        card.appendChild(title);
-        card.addEventListener('click', function() {
-            bukaGaleriLokasiKindship(item);
-        });
-
-        kindshipGallery.appendChild(card);
+    item.photos.forEach(function(photo) {
+        const figure = document.createElement('figure');
+        figure.className = 'kindship-photo-item';
+        const img = document.createElement('img');
+        img.src = photo.url;
+        img.alt = photo.alt;
+        img.loading = 'lazy';
+        img.draggable = false;
+        figure.appendChild(img);
+        kindshipPhotoGrid.appendChild(figure);
     });
 
-    if (kindshipEmpty) {
-        kindshipEmpty.hidden = dataKindship.length > 0;
+    kindshipOverview.hidden = true;
+    kindshipEventDetail.hidden = false;
+    if (kindshipPage) kindshipPage.classList.add('is-detail');
+    if (!window.history.state || !window.history.state.kindshipDetail) {
+        window.history.pushState({ kindshipDetail: true }, '', window.location.href);
     }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function bukaGaleriLokasiKindship(item) {
-    fotoKindshipAktif = item.photos || [];
-    kindshipCurrentIndex = 0;
-    updateKindshipImage();
-    kindshipLightbox.hidden = false;
-    document.body.style.overflow = 'hidden';
-}
-
-function updateKindshipImage() {
-    const foto = fotoKindshipAktif[kindshipCurrentIndex];
-    if (!foto) return;
-
-    kindshipLightboxImage.src = foto.url;
-    kindshipLightboxImage.alt = foto.alt || 'Dokumentasi Kindship Team';
-    kindshipCounter.textContent = (kindshipCurrentIndex + 1) + ' / ' + fotoKindshipAktif.length;
-    resetKindshipZoom();
-}
-
-function tutupKindshipLightbox() {
-    kindshipLightbox.hidden = true;
-    document.body.style.overflow = '';
-    fotoKindshipAktif = [];
-    resetKindshipZoom();
-}
-
-function resetKindshipZoom() {
-    kindshipZoom = 1;
-    kindshipPositionX = 0;
-    kindshipPositionY = 0;
-    updateKindshipTransform();
-}
-
-function updateKindshipTransform() {
-    kindshipLightboxImage.style.transform =
-        `translate(${kindshipPositionX}px, ${kindshipPositionY}px) scale(${kindshipZoom})`;
-    kindshipLightboxImage.style.cursor = kindshipZoom > 1 ? 'grab' : 'default';
-}
-
-function zoomInKindship() {
-    kindshipZoom = Math.min(kindshipZoom + 0.25, 4);
-    updateKindshipTransform();
-}
-
-function zoomOutKindship() {
-    kindshipZoom = Math.max(kindshipZoom - 0.25, 1);
-    if (kindshipZoom === 1) {
-        kindshipPositionX = 0;
-        kindshipPositionY = 0;
-    }
-    updateKindshipTransform();
-}
-
-function fotoSebelumnyaKindship() {
-    if (!fotoKindshipAktif.length) return;
-    kindshipCurrentIndex = (kindshipCurrentIndex - 1 + fotoKindshipAktif.length) % fotoKindshipAktif.length;
-    updateKindshipImage();
-}
-
-function fotoBerikutnyaKindship() {
-    if (!fotoKindshipAktif.length) return;
-    kindshipCurrentIndex = (kindshipCurrentIndex + 1) % fotoKindshipAktif.length;
-    updateKindshipImage();
-}
-
-kindshipClose.addEventListener('click', tutupKindshipLightbox);
-kindshipPrev.addEventListener('click', fotoSebelumnyaKindship);
-kindshipNext.addEventListener('click', fotoBerikutnyaKindship);
-
-kindshipLightbox.addEventListener('click', function(event) {
-    if (event.target === kindshipLightbox) tutupKindshipLightbox();
-});
-
-// Zoom dengan scroll mouse.
-kindshipLightbox.addEventListener('wheel', function(event) {
-    if (kindshipLightbox.hidden) return;
-    event.preventDefault();
-    event.deltaY < 0 ? zoomInKindship() : zoomOutKindship();
-}, { passive: false });
-
-// Drag saat foto diperbesar dan swipe saat foto dalam ukuran normal.
-kindshipLightboxImage.addEventListener('pointerdown', function(event) {
-    kindshipSwipeStartX = event.clientX;
-    kindshipSwipeStartY = event.clientY;
-
-    if (kindshipZoom > 1) {
-        kindshipDragging = true;
-        kindshipStartX = event.clientX - kindshipPositionX;
-        kindshipStartY = event.clientY - kindshipPositionY;
-        kindshipLightboxImage.style.cursor = 'grabbing';
-        kindshipLightboxImage.setPointerCapture(event.pointerId);
+// Tombol Back browser mengembalikan pengguna ke daftar zigzag tanpa kontrol tambahan di galeri.
+window.addEventListener('popstate', function() {
+    if (kindshipEventDetail && !kindshipEventDetail.hidden) {
+        kindshipEventDetail.hidden = true;
+        kindshipOverview.hidden = false;
+        if (kindshipPage) kindshipPage.classList.remove('is-detail');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 });
 
-kindshipLightboxImage.addEventListener('pointermove', function(event) {
-    if (!kindshipDragging) return;
-    kindshipPositionX = event.clientX - kindshipStartX;
-    kindshipPositionY = event.clientY - kindshipStartY;
-    updateKindshipTransform();
-});
+if (kindshipGallery) {
+    kindshipGallery.innerHTML = '';
+    dataKindship.forEach(function(item, index) {
+        const imageOnRight = index % 2 === 1;
+        const article = document.createElement('article');
+        article.className = 'kindship-zigzag-item ' + (imageOnRight ? 'image-right' : 'image-left');
+        article.tabIndex = 0;
+        article.setAttribute('role', 'button');
+        article.setAttribute('aria-label', 'Lihat detail kegiatan ' + item.category);
 
-kindshipLightboxImage.addEventListener('pointerup', function(event) {
-    if (kindshipDragging) {
-        kindshipDragging = false;
-        updateKindshipTransform();
-        return;
-    }
+        const copy = document.createElement('div');
+        copy.className = 'kindship-zigzag-copy';
+        const heading = document.createElement('h3');
+        heading.textContent = item.category;
+        copy.appendChild(heading);
 
-    if (kindshipZoom === 1) {
-        const deltaX = event.clientX - kindshipSwipeStartX;
-        const deltaY = event.clientY - kindshipSwipeStartY;
-        if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
-            deltaX < 0 ? fotoBerikutnyaKindship() : fotoSebelumnyaKindship();
+        // Semua kegiatan hanya menampilkan judul dan daftar lokasi berikon pin.
+        if (item.locations && item.locations.length) {
+            const locationList = document.createElement('div');
+            locationList.className = 'kindship-zigzag-location';
+            item.locations.forEach(function(locationName) {
+                const tag = document.createElement('span');
+                tag.textContent = '📍 ' + locationName;
+                tag.style.display = 'block';
+                tag.style.width = 'fit-content';
+                tag.style.margin = '4px 0';
+                locationList.appendChild(tag);
+            });
+            copy.appendChild(locationList);
         }
-    }
-});
 
-kindshipLightboxImage.addEventListener('pointercancel', function() {
-    kindshipDragging = false;
-    updateKindshipTransform();
-});
+        const photoContainer = document.createElement('div');
+        photoContainer.className = 'kindship-zigzag-photo';
+        const img = document.createElement('img');
+        img.src = item.photos[0].url;
+        img.alt = item.photos[0].alt;
+        img.loading = 'lazy';
+        img.draggable = false;
+        const count = document.createElement('span');
+        count.className = 'kindship-zigzag-count';
+        count.textContent = item.photos.length + ' Foto';
+        photoContainer.append(img, count);
 
-document.addEventListener('keydown', function(event) {
-    if (kindshipLightbox.hidden) return;
-    if (event.key === 'Escape') tutupKindshipLightbox();
-    if (event.key === 'ArrowLeft') fotoSebelumnyaKindship();
-    if (event.key === 'ArrowRight') fotoBerikutnyaKindship();
-});
+        article.append(copy, photoContainer);
+        article.addEventListener('click', function() { bukaDetailKindship(item); });
+        article.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                bukaDetailKindship(item);
+            }
+        });
+        kindshipGallery.appendChild(article);
+    });
+    if (kindshipEmpty) kindshipEmpty.hidden = dataKindship.length > 0;
+}
+
 
 renderArtikelLiterasi();
 

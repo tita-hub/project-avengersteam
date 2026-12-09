@@ -8,7 +8,9 @@
     <nav class="news-breadcrumb" aria-label="Breadcrumb">
         <span>Analisis</span>
         <i class="bi bi-chevron-right" aria-hidden="true"></i>
-        <span class="current" aria-current="page">Berita</span>
+        <a href="{{ route('news.index') }}" style="color:inherit;text-decoration:none">Berita</a>
+        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        <span class="current" aria-current="page">Isi Berita</span>
     </nav>
 
 
