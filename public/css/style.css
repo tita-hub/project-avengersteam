@@ -9841,7 +9841,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- HERO ---------- */
 .transaction-header {
-    max-width: 1050px;
+    max-width: 1080px;
+    box-sizing: border-box;
     margin: 0 auto 24px;
     position: relative;
     overflow: hidden;
@@ -9941,7 +9942,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- INFO DEMO ---------- */
 .demo-info {
-    max-width: 1050px;
+    max-width: 1080px;
+    box-sizing: border-box;
     margin: 0 auto 20px;
     display: flex;
     align-items: center;
@@ -9984,7 +9986,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- JUDUL SEKSI ---------- */
 .transaction-section-title {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto 8px;
 }
 
@@ -10027,7 +10029,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
 .transaction-section-title:has(+ .transaction-timeline) {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto;
     box-sizing: border-box;
     padding: 24px 30px 14px;
@@ -10057,7 +10059,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- STEP ---------- */
 .transaction-timeline {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 0 30px 26px;
     box-sizing: border-box;
@@ -10202,7 +10204,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- PERHATIAN ---------- */
 .transaction-security {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 24px auto 0;
     position: relative;
     box-sizing: border-box;
@@ -10253,7 +10255,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- LEGAL ---------- */
 .transaction-legal-section {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 32px auto 0;
 }
 
@@ -10367,7 +10369,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- HERO ---------- */
 .online-hero {
     width: 100%;
-    max-width: 1210px;
+    max-width: 1080px;
     margin: 0 auto 24px;
     position: relative;
     overflow: hidden;
@@ -10464,7 +10466,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- JUDUL SEKSI ---------- */
 .online-section-title {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto 8px;
 }
 
@@ -10507,7 +10509,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
 .online-section-title:has(+ .online-timeline) {
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto;
     box-sizing: border-box;
     padding: 24px 30px 14px;
@@ -10538,7 +10540,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- STEP ---------- */
 .online-timeline {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 0 30px 26px;
     box-sizing: border-box;
@@ -10650,7 +10652,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- REKENING TERPISAH ---------- */
 .online-bank-section {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 30px auto 0;
 }
 
@@ -10776,7 +10778,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- LEGAL ---------- */
 .online-legal-section {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 32px auto 0;
 }
 
@@ -10865,7 +10867,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- PERHATIAN ---------- */
 .online-warning {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 24px auto 0;
     position: relative;
     box-sizing: border-box;
