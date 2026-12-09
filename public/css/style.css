@@ -17830,3 +17830,38 @@ textarea {
 @media (max-width: 650px) {
     .news-breadcrumb { font-size: 12px; }
 }
+
+/* ============================================================
+   REVISI KHUSUS: POSISI 3 CARD KEGIATAN SOSIAL
+   Bagian lain pada halaman Edukasi Umum tidak diubah.
+============================================================ */
+#detail-kegiatan .kegiatan-list {
+    grid-template-columns: repeat(3, minmax(0, 340px));
+    justify-content: center;
+    justify-items: center;
+}
+
+#detail-kegiatan .kegiatan-card {
+    width: 100%;
+    max-width: 340px;
+}
+
+/* Tablet: dua card per baris tetap berada di tengah */
+@media (max-width: 1000px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: repeat(2, minmax(0, 340px));
+        justify-content: center;
+    }
+}
+
+/* HP: satu card per baris dan tetap di tengah */
+@media (max-width: 700px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: minmax(0, 420px);
+        justify-content: center;
+    }
+
+    #detail-kegiatan .kegiatan-card {
+        max-width: 420px;
+    }
+}

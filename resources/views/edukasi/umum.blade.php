@@ -1828,7 +1828,7 @@
 #detail-kegiatan .kegiatan-list {
     display: grid;
     grid-template-columns: repeat(3, 330px);
-    justify-content: start;
+    justify-content: center;
     align-items: stretch;
     gap: 28px;
 }
