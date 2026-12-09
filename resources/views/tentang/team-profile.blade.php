@@ -2,8 +2,6 @@
 
 @section('content')
     <div class="avengers-team-page">
-
-
         @php
             $members = [
                 [

@@ -7,7 +7,8 @@
     {{-- =========================================================
          HERO
     ========================================================== --}}
-
+    <x-breadcrumb :items="['Prosedur', 'Petunjuk Transaksi']" max="1050px" />
+    
     <div class="transaction-header">
 
         <div class="transaction-header-line"></div>

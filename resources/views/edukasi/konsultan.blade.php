@@ -712,7 +712,7 @@
         }
 
 
-        
+
         /* =====================================================
         PERBESAR CARD AKSES KONSULTAN
         ===================================================== */
@@ -800,14 +800,14 @@
                 transition: none !important;
             }
         }
-        
+
         /* =====================================================
         PENYESUAIAN UKURAN FONT EDUKASI KONSULTAN
         MENYESUAIKAN EDUKASI NASABAH
         ===================================================== */
-        
+
         /* JUDUL DAN DESKRIPSI BANNER */
-        
+
         .edu-page .edu-hero .hero-title {
             font-size: 42px !important;
             font-weight: 800 !important;
@@ -824,7 +824,7 @@
        .edu-page .edu-hero .hero-label {
         font-size: 11px !important;
        }
-       
+
        /* JUDUL SECTION */
        .edu-page .section-heading h2 {
         font-size: clamp(30px, 4vw, 42px) !important;
@@ -836,35 +836,35 @@
         font-size: 15px !important;
         line-height: 1.75 !important;
        }
-       
+
        /* JUDUL CARD */
        .edu-page .access-card h3 {
         font-size: 20px !important;
         font-weight: 800 !important;
         line-height: 1.3;
        }
-       
+
        /* DESKRIPSI CARD */
        .edu-page .access-card p {
         font-size: 15px !important;
         line-height: 1.7 !important;
        }
-       
+
        /* TOMBOL CARD */
        .edu-page .access-btn {
         font-size: 13px !important;
        }
-       
+
        /* TABLET */
        @media (max-width: 768px) {
         .edu-page .edu-hero .hero-title {
         font-size: 32px !important;
        }
-       
+
        .edu-page .edu-hero .hero-description {
         font-size: 13px !important;
        }
-       
+
        .edu-page .section-heading h2 {
         font-size: 28px !important;
        }
@@ -874,11 +874,11 @@
         .edu-page .edu-hero .hero-title {
         font-size: 27px !important;
        }
-       
+
        .edu-page .edu-hero .hero-description {
         font-size: 12px !important;
        }
-       
+
        .edu-page .section-heading h2 {
         font-size: 24px !important;
        }
@@ -902,6 +902,7 @@
     {{-- =====================================================
          HERO
     ====================================================== --}}
+    <x-breadcrumb :items="['Edukasi', 'Edukasi Konsultan']" />
 
     <section class="edu-hero">
 

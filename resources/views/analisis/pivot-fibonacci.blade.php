@@ -331,6 +331,7 @@
     {{---------------- HTML ---------------}}
 
     <div class="pf-page">
+        <x-breadcrumb :items="['Analisis', 'Pivot & Fibonacci']" />
 
         <main class="pf-container">
 
@@ -546,9 +547,9 @@
 
             </section>
 
-            
+
     {{---------------- SCRIPT ---------------}}
-    
+
 
 
 <script>

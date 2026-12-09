@@ -2,6 +2,7 @@
 
 @section('content')
     <div class="container">
+
         <h1 style="text-align: center;">Wakil Pialang Avengers Team</h1>
 
         <div class="wakil-pialang-container">
