@@ -1002,7 +1002,7 @@ body.modal-open {
 }
 
 
-/* ============================================================    07 RESPONSIVE ============================================================ */
+/* ============================================================   RESPONSIVE TABLET & MOBILE ============================================================ */
 
 @media (max-width: 768px) {
 
@@ -1025,7 +1025,6 @@ body.modal-open {
     .profile-content p,
     .legalitas-item p,
     .avengers-team-page .history-content p,
-    .avengers-team-page .member-info p,
     .member-modal .modal-description {
         font-size: 15px;
         line-height: 1.5;
@@ -1034,6 +1033,8 @@ body.modal-open {
     .avengers-team-page .team-section-title {
         width: 94%;
     }
+
+/* ===========  HISTORY    ========== */
 
     .avengers-team-page .history-box {
         grid-template-columns: 1fr;
@@ -1048,18 +1049,194 @@ body.modal-open {
         padding: 25px;
     }
 
+    /* ===========       MEMBER LIST - MOBILE    ============== */
+
+    .avengers-team-page .member-list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
     .avengers-team-page .member-item {
-        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        min-height: unset;
+        height: auto;
+        padding: 20px;
+        overflow: visible;
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
+
+    .avengers-team-page .member-photo {
+        flex-shrink: 0;
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 18px;
+        overflow: hidden;
+        border-radius: 16px;
+    }
+
+    .avengers-team-page .member-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
     }
 
     .avengers-team-page .member-info {
-        padding: 0 12px;
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .avengers-team-page .member-info h3 {
+        margin: 0 0 5px;
+        font-size: 19px;
+        line-height: 1.35;
+        font-weight: 800;
+    }
+
+    .avengers-team-page .member-position {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .avengers-team-page .member-info p {
+        max-width: 100%;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.7;
+        color: #666666;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    /* TOMBOL */
+
+    .avengers-team-page .member-detail-btn {
+        position: static;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        align-self: flex-end;
+        width: auto;
+        margin-top: 15px;
+        padding: 5px 0;
+        font-size: 12px;
+        white-space: nowrap;
     }
 
     .avengers-team-page .video-box {
         height: 300px;
     }
+
+/* =======       POPUP MEMBER - MOBILE    ========== */
+
+    .member-modal {
+        padding: 15px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .member-modal-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 450px;
+        max-height: 90vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        border-radius: 18px;
+    }
+
+    .member-modal .modal-photo {
+        width: 100%;
+        height: 260px;
+        min-height: 260px;
+        flex-shrink: 0;
+        background: #eeeeee;
+    }
+
+    .member-modal .modal-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .member-modal .modal-info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 25px;
+        overflow: visible;
+    }
+
+    .member-modal .modal-info h2 {
+        font-size: 23px;
+    }
+
+    .member-modal .modal-position {
+        font-size: 12px;
+    }
+
+    .member-modal .modal-description {
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .member-modal-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 10;
+    }
+
 }
+
+/* ======    06.6 RESPONSIVE HP LAYAR KECIL ======== */
+
+@media (max-width: 400px) {
+
+    .avengers-team-page .member-item {
+        padding: 17px;
+    }
+
+    .avengers-team-page .member-photo {
+        width: 130px;
+        height: 130px;
+    }
+
+    .avengers-team-page .member-info h3 {
+        font-size: 18px;
+    }
+
+    .avengers-team-page .member-info p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .avengers-team-page .member-detail-btn {
+        font-size: 11px;
+    }
+
+}
+
 
 
 /* ============================================================ 07  WAKIL PIALANG   ============================================================ */
