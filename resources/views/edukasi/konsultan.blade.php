@@ -25,8 +25,8 @@
         --green-light: #166534;
         --green-soft: #eaf5ef;
 
-        --red: #8d2634;
-        --red-dark: #721d29;
+        --red: #a72537;
+        --red-dark: #a72537;
         --red-soft: #faeeee;
 
         --text: #252525;
@@ -333,7 +333,7 @@
 
         background: linear-gradient(
             90deg,
-            #8d2634,
+            #a72537,
             #166534
         );
     }
@@ -571,12 +571,12 @@
 
 
     .access-card:nth-child(2) .access-btn {
-        background: #8d2634;
+        background: #a72537;
     }
 
 
     .access-card:nth-child(2) .access-btn:hover {
-        background: #731f2b;
+        background: #a72537
     }
 
 
