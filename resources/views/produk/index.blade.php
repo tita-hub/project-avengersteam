@@ -1074,6 +1074,7 @@ body.modal-open {
 /* JUDUL SPESIFIKASI */
 
 .produk-spec-heading {
+    font-weight: 700;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -2737,6 +2738,7 @@ body.modal-open {
 
 
             <div class="produk-spec-heading">
+                
                 Tabel Spesifikasi Kontrak Berkala Brent Crude Oil
                 (BCO10_BBJ &amp; BCOF_BBJ)
             </div>
@@ -3588,7 +3590,7 @@ body.modal-open {
                 </div>
 
             </div>
-=
+
 
             <div class="produk-detail-description">
 
@@ -3620,6 +3622,7 @@ body.modal-open {
 
             </div>
 
+
             <div class="produk-spec-heading">
 
                 FOREX TRADE TABLE
@@ -3629,6 +3632,7 @@ body.modal-open {
                 UC10F_BBJ &amp; UC1010_BBJ
 
             </div>
+
 
             <div class="produk-table-wrapper">
     

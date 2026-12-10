@@ -18044,3 +18044,198 @@ textarea {
         max-width: 420px;
     }
 }
+
+
+
+/* =========================================================
+   RESPONSIVE COMPACT - EDUKASI UMUM & KEGIATAN LITERASI
+   Perubahan khusus tampilan tablet dan handphone.
+   Struktur Blade dan fungsi JavaScript tidak diubah.
+========================================================= */
+
+/* Card utama Edukasi Umum */
+@media (max-width: 600px) {
+    .edu-page .materi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .edu-page .materi-card {
+        min-width: 0;
+        min-height: 0;
+        border-radius: 10px;
+    }
+
+    .edu-page .edukasi-card-image {
+        height: 105px;
+        padding: 8px 8px 0;
+    }
+
+    .edu-page .edukasi-card-image img {
+        border-radius: 6px;
+    }
+
+    .edu-page .materi-content {
+        padding: 10px 10px 14px;
+    }
+
+    .edu-page .materi-content h2 {
+        margin: 0 0 7px;
+        font-size: 15px;
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .edu-page .materi-content p {
+        margin: 0;
+        font-size: 11px;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+        overflow: hidden;
+    }
+
+    .edu-page .materi-arrow {
+        display: none !important;
+    }
+}
+
+/* Layar HP yang sangat kecil tetap menggunakan 2 kolom */
+@media (max-width: 360px) {
+    .edu-page .materi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .edu-page .edukasi-card-image {
+        height: 90px;
+        padding: 7px 7px 0;
+    }
+
+    .edu-page .materi-content {
+        padding: 9px 8px 12px;
+    }
+
+    .edu-page .materi-content h2 {
+        font-size: 13px;
+    }
+
+    .edu-page .materi-content p {
+        font-size: 10px;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+    }
+}
+
+/* Kegiatan Literasi: 2 card per baris pada handphone */
+@media (max-width: 600px) {
+    #detail-literasi .literasi-list-heading,
+    #detail-literasi .literasi-activity-grid,
+    #detail-literasi .literasi-pagination {
+        width: calc(100% - 28px);
+    }
+
+    #detail-literasi .literasi-activity-grid {
+        max-width: none;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    #detail-literasi .literasi-activity-card {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        margin: 0;
+        border-radius: 9px;
+    }
+
+    #detail-literasi .literasi-activity-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    #detail-literasi .literasi-activity-content {
+        padding: 10px 9px 11px;
+    }
+
+    #detail-literasi .literasi-activity-date {
+        margin-bottom: 5px;
+        font-size: 8px;
+        line-height: 1.35;
+        letter-spacing: .6px;
+    }
+
+    #detail-literasi .literasi-activity-content h3 {
+        margin: 0 0 6px;
+        font-size: 13px;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    #detail-literasi .literasi-activity-content p {
+        margin: 0 0 10px;
+        font-size: 10px;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 5;
+        line-clamp: 5;
+        overflow: hidden;
+    }
+
+    #detail-literasi .literasi-activity-link {
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    #detail-literasi .literasi-list-heading {
+        margin-top: 28px;
+        margin-bottom: 14px;
+    }
+
+    #detail-literasi .literasi-list-heading h3 {
+        font-size: 18px;
+    }
+
+    #detail-literasi .literasi-list-heading p {
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-pagination {
+        gap: 8px;
+        margin-top: 24px;
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-pagination button {
+        min-height: 34px;
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+}
+
+/* HP sangat kecil: pertahankan dua kolom dan rapikan jarak */
+@media (max-width: 360px) {
+    #detail-literasi .literasi-activity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    #detail-literasi .literasi-activity-content {
+        padding: 9px 8px 10px;
+    }
+
+    #detail-literasi .literasi-activity-content h3 {
+        font-size: 12px;
+    }
+
+    #detail-literasi .literasi-activity-content p {
+        font-size: 9px;
+    }
+
+    #detail-literasi .literasi-pagination {
+        gap: 5px;
+    }
+}
