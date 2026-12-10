@@ -1317,8 +1317,11 @@ body.modal-open {
     {{-- ========================================================
          HEADER
     ========================================================= --}}
-    <x-breadcrumb :items="['Beranda', 'Produk']" />
-    
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Produk'],
+    ]" />
+
     <div class="produk-header">
 
         <h1>
@@ -2738,14 +2741,14 @@ body.modal-open {
 
 
             <div class="produk-spec-heading">
-                
+
                 Tabel Spesifikasi Kontrak Berkala Brent Crude Oil
                 (BCO10_BBJ &amp; BCOF_BBJ)
             </div>
 
 
             <div class="produk-table-wrapper">
-                
+
                 <table class="produk-detail-table">
                     <thead>
                         <tr>
@@ -3024,7 +3027,7 @@ body.modal-open {
 
 
             <div class="produk-table-wrapper">
-    
+
                 <table class="produk-detail-table">
 
                     <thead>
@@ -3332,7 +3335,7 @@ body.modal-open {
 
 
             <div class="produk-table-wrapper">
-    
+
                 <table class="produk-detail-table">
 
                     <thead>
@@ -3635,7 +3638,7 @@ body.modal-open {
 
 
             <div class="produk-table-wrapper">
-    
+
                 <table class="produk-detail-table">
 
                     <thead>
@@ -3938,7 +3941,7 @@ body.modal-open {
 
 
             <div class="produk-table-wrapper">
-    
+
                 <table class="produk-detail-table">
 
                     <thead>

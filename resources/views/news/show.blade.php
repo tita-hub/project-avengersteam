@@ -4,13 +4,17 @@
 
 <div class="news-page">
 
-    <nav class="news-breadcrumb" aria-label="Breadcrumb">
-        <span>Analisis</span>
-        <i class="bi bi-chevron-right" aria-hidden="true"></i>
-        <a href="{{ route('news.index') }}" class="news-breadcrumb-link">Berita</a>
-        <i class="bi bi-chevron-right" aria-hidden="true"></i>
-        <span class="current" aria-current="page">Isi Berita</span>
-    </nav>
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Analisis', 'children' => [
+            ['label' => 'Berita',            'url' => route('news.index')],
+            ['label' => 'Kalender Ekonomi',  'url' => route('analisis.kalender-ekonomi')],
+            ['label' => 'Data Historis',     'url' => route('analisis.data-historis')],
+            ['label' => 'Pivot & Fibonacci', 'url' => route('analisis.pivot-fibonacci')],
+        ]],
+        ['label' => 'Berita', 'url' => route('news.index')],
+        ['label' => 'Isi Berita'],
+    ]" />
 
     <article class="article-card">
 

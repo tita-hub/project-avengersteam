@@ -2,13 +2,25 @@
 
 @section('content')
 
+@php
+    $prosedurMenu = [
+        ['label' => 'Pembukaan Rekening', 'url' => route('prosedur.pembukaan')],
+        ['label' => 'Penarikan Dana',     'url' => route('prosedur.penarikan')],
+        ['label' => 'Petunjuk Transaksi', 'url' => route('prosedur.petunjuk')],
+    ];
+@endphp
+
 <div class="transaction-page">
 
     {{-- =========================================================
          HERO
     ========================================================== --}}
-    <x-breadcrumb :items="['Prosedur', 'Petunjuk Transaksi']" max="1050px" />
-    
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Prosedur', 'children' => $prosedurMenu],
+        ['label' => 'Petunjuk Transaksi'],
+    ]" max="1080px" />
+
     <div class="transaction-header">
 
         <div class="transaction-header-line"></div>

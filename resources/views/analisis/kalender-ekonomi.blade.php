@@ -813,14 +813,24 @@
 
 @media print { .country-panel { display: none !important; } }
 
-.economic-calendar-breadcrumb {
-    max-width: 1500px;
-    margin: 0 auto;
+.economic-calendar-page > .news-breadcrumb {
+    padding-top: 0;
+    margin-bottom: 12px;
 }
+.economic-calendar-page { padding-top: 10px; }
 </style>
 
 <div class="economic-calendar-page">
-    <x-breadcrumb :items="['Analisis', 'Kalender Ekonomi']" max="1500px" />
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Analisis', 'children' => [
+            ['label' => 'Berita',            'url' => route('news.index')],
+            ['label' => 'Kalender Ekonomi',  'url' => route('analisis.kalender-ekonomi')],
+            ['label' => 'Data Historis',     'url' => route('analisis.data-historis')],
+            ['label' => 'Pivot & Fibonacci', 'url' => route('analisis.pivot-fibonacci')],
+        ]],
+        ['label' => 'Kalender Ekonomi'],
+    ]" max="1500px" />
 
     <section class="economic-calendar-card">
 

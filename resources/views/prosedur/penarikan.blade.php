@@ -2,6 +2,14 @@
 
 @section('content')
 
+@php
+    $prosedurMenu = [
+        ['label' => 'Pembukaan Rekening', 'url' => route('prosedur.pembukaan')],
+        ['label' => 'Penarikan Dana',     'url' => route('prosedur.penarikan')],
+        ['label' => 'Petunjuk Transaksi', 'url' => route('prosedur.petunjuk')],
+    ];
+@endphp
+
 <div class="withdrawal-page">
 
 <div class="withdrawal-container">
@@ -9,8 +17,12 @@
     {{-- ========================================================
          HERO
     ========================================================= --}}
-    <x-breadcrumb :items="['Prosedur', 'Penarikan Dana']" />
-    
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Prosedur', 'children' => $prosedurMenu],
+        ['label' => 'Penarikan Dana'],
+    ]" />
+
     <section class="withdrawal-hero">
 
         <div class="hero-orbit"></div>

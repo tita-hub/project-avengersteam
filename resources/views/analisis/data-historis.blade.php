@@ -419,7 +419,16 @@
     </style>
 
     {{-- WADAH UTAMA DATA HISTORIS --}}
-    <x-breadcrumb :items="['Analisis', 'Data Historis']" />
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Analisis', 'children' => [
+            ['label' => 'Berita',            'url' => route('news.index')],
+            ['label' => 'Kalender Ekonomi',  'url' => route('analisis.kalender-ekonomi')],
+            ['label' => 'Data Historis',     'url' => route('analisis.data-historis')],
+            ['label' => 'Pivot & Fibonacci', 'url' => route('analisis.pivot-fibonacci')],
+        ]],
+        ['label' => 'Data Historis'],
+    ]" />
 
     <section class="hist-main-card">
 

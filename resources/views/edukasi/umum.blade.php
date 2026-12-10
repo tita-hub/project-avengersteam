@@ -180,7 +180,7 @@
                         <h2>Kindship Team</h2>
                         <p>
                             Melihat momen kebersamaan, kekompakan, dan
-                            aktivitas internal Avengers Team.
+                            aktivitas Team.
                         </p>
                     </div>
                     <span class="materi-arrow"><i class="bi bi-arrow-right"></i></span>
