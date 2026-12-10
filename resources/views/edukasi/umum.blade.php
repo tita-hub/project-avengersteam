@@ -1837,8 +1837,8 @@
     box-sizing: border-box;
     width: 330px;
     min-width: 0;
-    min-height: 508px;
-    height: 508px;
+    min-height: 0;
+    height: auto;
     padding: 28px;
     display: flex;
     flex-direction: column;
@@ -1910,8 +1910,8 @@
     width: 100%;
     min-height: 34px;
     flex: 0 0 auto;
-    margin-top: auto !important;
-    padding: 9px 0 0;
+    margin-top: 8px !important;
+    padding: 8px 0 0;
     border: 0;
     border-top: 1px solid #e8e8e8;
     background: transparent;
@@ -1938,18 +1938,14 @@
     margin-left: 8px;
 }
 
-/* Revisi terbatas: sejajarkan tombol Lihat Detail pada kedua card. */
-#detail-kegiatan .kegiatan-card {
-    position: relative;
-}
-
+/* Tombol Lihat Detail mengikuti deskripsi agar tidak ada ruang kosong berlebihan. */
 #detail-kegiatan .kegiatan-card .kegiatan-detail {
-    position: absolute !important;
-    left: 28px;
-    right: 28px;
-    bottom: 28px;
-    width: auto !important;
-    margin: 0 !important;
+    position: static !important;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100% !important;
+    margin: 8px 0 0 !important;
 }
 
 
@@ -2014,6 +2010,28 @@
     #detail-kegiatan .kegiatan-rezeki-gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
+    }
+}
+
+
+
+/* Perapat jarak konten card Kegiatan Sosial pada handphone */
+@media (max-width: 600px) {
+    #detail-kegiatan .kegiatan-card .kegiatan-title {
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 0 8px !important;
+        line-height: 1.3;
+    }
+
+    #detail-kegiatan .kegiatan-card .kegiatan-description {
+        margin: 0 0 8px !important;
+        line-height: 1.5;
+    }
+
+    #detail-kegiatan .kegiatan-card .kegiatan-detail {
+        margin-top: 6px !important;
+        padding-top: 7px;
     }
 }
 
