@@ -9,6 +9,10 @@
     {{-- =====================================================
          HERO
     ====================================================== --}}
+    <div class="edu-container" id="eduBreadcrumb">
+        <x-breadcrumb :items="['Edukasi', 'Edukasi Umum']" />
+    </div>
+
     <section class="edu-hero"
      id="eduHero"
     >
@@ -194,7 +198,7 @@
     ====================================================== --}}
     <section class="materi-detail" id="detail-lowongan">
         <div class="edu-container">
-            
+
             <div class="lowongan-page">
 
                 {{-- BAGIAN DEPAN --}}
@@ -217,7 +221,7 @@
                 </div>
 
                 <article class="lowongan-detail" id="lowonganDetail" hidden>
-                    
+
                     <div class="lowongan-detail-heading">
                         <span class="lowongan-eyebrow" id="lowonganDetailLabel">LOWONGAN PEKERJAAN</span>
                         <h2 id="lowonganDetailTitle"></h2>
@@ -421,7 +425,7 @@
                         <div class="literasi-detail-meta" id="literasiDetailMeta"></div>
                         <div class="literasi-article-body" id="literasiArticleBody"></div>
                         <section class="literasi-documentation" id="literasiDocumentation">
-                            
+
                             <div class="literasi-detail-gallery" id="literasiDetailGallery"></div>
                         </section>
                     </article>
@@ -1557,7 +1561,7 @@
                     {{-- VIDEO --}}
 
                     <div class="kegiatan-detail-video">
-                        
+
                         <iframe
                             src="https://www.youtube.com/embed/bGy_eT6BQYE"
                             title="Kunjungan Baby Home Semarang - Avengers Team"
@@ -2184,6 +2188,10 @@ function kembaliKeKegiatan() {
             hero.style.display = 'none';
         }
 
+        const crumb = document.getElementById('eduBreadcrumb');
+        if (crumb) {
+            crumb.style.display = 'none';
+        }
 
         /* Sembunyikan 3 card utama */
 
@@ -2238,6 +2246,10 @@ function kembaliKeKegiatan() {
             hero.style.display = 'block';
         }
 
+        const crumb = document.getElementById('eduBreadcrumb');
+        if (crumb) {
+            crumb.style.display = '';
+        }
 
         /* Sembunyikan semua detail */
 
@@ -2545,12 +2557,12 @@ const dataLiterasi = [
         meta: '',
         coverImage: 'cover-sosialisasi.jpg',
         bannerImage: 'banner-sosialisasi.jpg',
-        
+
         sections: [
             {
                 heading: '',
                 paragraphs: [
-                    'Kegiatan literasi keuangan di Universitas PGRI Semarang menjadi salah satu bentuk edukasi untuk memperkenalkan pengetahuan dasar mengenai keuangan dan perdagangan berjangka kepada mahasiswa. Melalui kegiatan ini, mahasiswa diajak untuk memahami dunia industri keuangan, menambah wawasan, serta mengenal peluang dan tantangan di bidang tersebut.'                
+                    'Kegiatan literasi keuangan di Universitas PGRI Semarang menjadi salah satu bentuk edukasi untuk memperkenalkan pengetahuan dasar mengenai keuangan dan perdagangan berjangka kepada mahasiswa. Melalui kegiatan ini, mahasiswa diajak untuk memahami dunia industri keuangan, menambah wawasan, serta mengenal peluang dan tantangan di bidang tersebut.'
                 ],
                 image: 'sosialisasi-01.jpg'
             },
@@ -2863,7 +2875,7 @@ dataLiterasi.forEach(function(item) {
 const nomorWhatsAppLowongan = '6285185297662';
 
 const dataLowongan = [
-    
+
     {
         id: 'consultant-staff',
         title: 'Consultant Staff',
@@ -2922,7 +2934,7 @@ const dataLowongan = [
         ]
     },
 
-    
+
     {
         id: 'call-center-officer',
         title: 'Call Center Officer',
@@ -2951,7 +2963,7 @@ const dataLowongan = [
         ]
     },
 
-    
+
     {
         id: 'schedule-maker',
         title: 'Schedule Maker',

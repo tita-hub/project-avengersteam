@@ -15592,10 +15592,11 @@ body {
    Tempel PALING BAWAH di app.css
    ============================================================ */
 
-/* ---------- Breadcrumb: Analisis > Berita ---------- */
-.news-page .news-breadcrumb {
+/* ---------- Breadcrumb (dipakai semua halaman Analisis) ---------- */
+.news-breadcrumb {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 8px;
     margin: 0 0 12px;
     color: #8a918d;
@@ -15603,14 +15604,36 @@ body {
     font-weight: 600;
 }
 
-.news-page .news-breadcrumb i {
+.news-breadcrumb i {
     font-size: 10px;
     color: #b3b9b5;
 }
 
-.news-page .news-breadcrumb .current {
+.news-breadcrumb .current {
     color: #a72537;
     font-weight: 700;
+}
+
+.news-breadcrumb-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.news-breadcrumb-link:hover {
+    color: #166534;
+    text-decoration: underline;
+}
+
+/* Rata dengan kotak utama tiap halaman */
+.breadcrumb-wrap {
+    width: 100%;
+}
+
+@media (max-width: 650px) {
+    .news-breadcrumb {
+        font-size: 12px;
+    }
 }
 
 /* ---------- Baris judul + pencarian ---------- */
@@ -15714,11 +15737,6 @@ body {
 
 /* ---------- HP ---------- */
 @media (max-width: 650px) {
-
-    .news-page .news-breadcrumb {
-        font-size: 12px;
-    }
-
     .news-page .news-list-title {
         gap: 12px;
     }
@@ -17732,4 +17750,83 @@ textarea {
 .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item:nth-child(5) img,
 .kegiatan-rezeki-gallery .kegiatan-dokumentasi-item:nth-child(6) img {
     object-position: 50% 15%;
+}
+/* Tombol Kembali di halaman Isi Berita (gaya "Lihat Semua Berita") */
+.article-actions .blue-btn {
+    padding: 9px 13px;
+    border: 1px solid rgba(0, 168, 79, 0.18);
+    border-radius: 8px;
+    background: rgba(0, 168, 79, 0.045);
+    color: #166534;
+    font-size: 10px;
+    font-weight: 800;
+    transition: all .25s ease;
+}
+
+.article-actions .blue-btn:hover {
+    background: #166534;
+    border-color: #166534;
+    color: #ffffff;
+    transform: translateX(-2px);
+}
+
+/* Link "Berita" di breadcrumb halaman Isi Berita */
+.article-actions-top {
+    padding: 22px 34px 0;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .article-actions-top {
+        padding: 18px 18px 0;
+    }
+}
+
+/* ---------- Breadcrumb (dipakai semua halaman) ---------- */
+.news-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 12px;
+    color: #8a918d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.news-breadcrumb i {
+    font-size: 10px;
+    color: #b3b9b5;
+}
+
+.news-breadcrumb .current {
+    color: #a72537;
+    font-weight: 700;
+}
+
+.news-breadcrumb-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.news-breadcrumb-link:hover {
+    color: #166534;
+    text-decoration: underline;
+}
+
+/* Untuk halaman yang kotaknya lebar 80% (Tentang Kami) */
+.breadcrumb-80 {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .breadcrumb-80 { width: 94%; max-width: 100%; }
+}
+
+@media (max-width: 650px) {
+    .news-breadcrumb { font-size: 12px; }
 }

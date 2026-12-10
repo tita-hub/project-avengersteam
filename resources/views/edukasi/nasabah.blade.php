@@ -2639,20 +2639,13 @@ cursor: zoom-out;
 
 
 <div class="edu-page">
-
-
-
     <div class="edu-container">
-
-
-
         {{-- ========================================================
 
              HERO
 
              ======================================================== --}}
-
-
+        <x-breadcrumb :items="['Edukasi', 'Edukasi Nasabah']" />
 
         <section class="edu-hero">
 

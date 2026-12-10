@@ -419,6 +419,8 @@
     </style>
 
     {{-- WADAH UTAMA DATA HISTORIS --}}
+    <x-breadcrumb :items="['Analisis', 'Data Historis']" />
+
     <section class="hist-main-card">
 
         {{-- JUDUL KIRI DAN TOMBOL KANAN --}}
@@ -946,7 +948,7 @@ document.addEventListener('DOMContentLoaded', function () {
         NZD: 'New Zealand Dollar',
         KRW: 'South Korean Won',
         THB: 'Thai Baht'
-        
+
     };
 
     const availableCurrencies = ['USD', 'IDR', 'EUR', 'GBP', 'JPY', 'AED', 'SGD', 'AUD', 'CAD', 'CHF', 'CNY', 'MYR', 'HKD', 'NZD', 'KRW', 'THB'];

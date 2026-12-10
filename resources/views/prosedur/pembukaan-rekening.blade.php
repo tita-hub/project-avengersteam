@@ -4,6 +4,7 @@
 @section('content')
 
 <div class="online-page">
+    <x-breadcrumb :items="['Prosedur', 'Pembukaan Rekening']" max="1050px" />
 
     {{-- =====================================================
          HERO
@@ -209,7 +210,7 @@
                 <h3>Setoran Dana Margin ke Rekening Terpisah</h3>
 
                 <p>
-                    Setelah proses verifikasi, Nasabah melakukan setoran 
+                    Setelah proses verifikasi, Nasabah melakukan setoran
                     dana margin awal dengan <strong>minimal sebesar Rp100.000.000 (seratus juta rupiah)</strong>
                     ke rekening terpisah yang telah ditentukan oleh PT Rifan Financindo Berjangka. Informasi rekening bank tujuan tersedia pada bagian
                     <strong>Rekening Terpisah</strong> di bawah halaman ini.
@@ -308,7 +309,7 @@
 
          <div class="online-status">
                 <span class="online-status-icon"></span>
-                Rekening khusus yang terpisah dari rekening operasional perusahaan, 
+                Rekening khusus yang terpisah dari rekening operasional perusahaan,
                 yang digunakan untuk menyimpan dana margin Nasabah sesuai dengan ketentuan yang berlaku.
             </div>
 

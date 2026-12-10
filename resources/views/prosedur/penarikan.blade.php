@@ -9,11 +9,12 @@
     {{-- ========================================================
          HERO
     ========================================================= --}}
-
+    <x-breadcrumb :items="['Prosedur', 'Penarikan Dana']" />
+    
     <section class="withdrawal-hero">
 
         <div class="hero-orbit"></div>
-        
+
         <div class="withdrawal-hero-content">
 
             <div class="withdrawal-label">

@@ -1316,7 +1316,8 @@ body.modal-open {
     {{-- ========================================================
          HEADER
     ========================================================= --}}
-
+    <x-breadcrumb :items="['Beranda', 'Produk']" />
+    
     <div class="produk-header">
 
         <h1>
@@ -1400,7 +1401,7 @@ body.modal-open {
 
             </div>
 
-            
+
 <div class="produk-modal" id="modalEmas" onclick="tutupJikaBackground(event)">
     <div class="produk-modal-box">
 
@@ -1807,7 +1808,7 @@ body.modal-open {
 
         </div>
 
-        
+
 
 
         <div class="produk-container">
@@ -2469,7 +2470,7 @@ body.modal-open {
     </div>
 
 </div>
-            
+
 {{-- Enam produk tambahan akan ditambahkan pada tahap berikutnya. --}}
 
 <div class="produk-card" style="--produk-color: #8d2634;">
@@ -2532,7 +2533,7 @@ body.modal-open {
         pergerakan dinamis di pasar valuta asing global.
     </p>
 
-    
+
     <div class="produk-button">
         <button
             class="btn-detail"
@@ -2610,7 +2611,7 @@ body.modal-open {
         yang dipengaruhi kondisi ekonomi dan sentimen global.
     </p>
 
-    
+
 
     <div class="produk-button">
         <button
@@ -2696,13 +2697,13 @@ body.modal-open {
 
                     <h2>Brent Crude Oil</h2>
 
-                    
+
                 </div>
             </div>
 
 
             <div class="produk-detail-description">
-                
+
                 <p>
                     Produk Derivatif Brent Crude Oil merupakan instrumen
                     perdagangan berbasis harga minyak mentah Brent, salah
