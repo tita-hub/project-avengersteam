@@ -331,7 +331,16 @@
     {{---------------- HTML ---------------}}
 
     <div class="pf-page">
-        <x-breadcrumb :items="['Analisis', 'Pivot & Fibonacci']" />
+        <x-breadcrumb :items="[
+            ['label' => 'Dashboard', 'url' => route('dashboard')],
+            ['label' => 'Analisis', 'children' => [
+                ['label' => 'Berita',            'url' => route('news.index')],
+                ['label' => 'Kalender Ekonomi',  'url' => route('analisis.kalender-ekonomi')],
+                ['label' => 'Data Historis',     'url' => route('analisis.data-historis')],
+                ['label' => 'Pivot & Fibonacci', 'url' => route('analisis.pivot-fibonacci')],
+            ]],
+            ['label' => 'Pivot & Fibonacci'],
+        ]" />
 
         <main class="pf-container">
 

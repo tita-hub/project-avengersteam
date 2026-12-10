@@ -1074,6 +1074,7 @@ body.modal-open {
 /* JUDUL SPESIFIKASI */
 
 .produk-spec-heading {
+    font-weight: 700;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -1316,8 +1317,11 @@ body.modal-open {
     {{-- ========================================================
          HEADER
     ========================================================= --}}
-    <x-breadcrumb :items="['Beranda', 'Produk']" />
-    
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Produk'],
+    ]" />
+
     <div class="produk-header">
 
         <h1>
@@ -1966,10 +1970,9 @@ body.modal-open {
 
             </div>
 
+            <div class="produk-table-wrapper">
 
-            <div class="produk-detail-table">
-
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
 
@@ -2738,14 +2741,15 @@ body.modal-open {
 
 
             <div class="produk-spec-heading">
+
                 Tabel Spesifikasi Kontrak Berkala Brent Crude Oil
                 (BCO10_BBJ &amp; BCOF_BBJ)
             </div>
 
 
-            <div class="produk-detail-table">
+            <div class="produk-table-wrapper">
 
-                <table>
+                <table class="produk-detail-table">
                     <thead>
                         <tr>
                             <th>SPESIFIKASI</th>
@@ -3022,9 +3026,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
+            <div class="produk-table-wrapper">
 
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3330,9 +3334,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
+            <div class="produk-table-wrapper">
 
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3633,9 +3637,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
+            <div class="produk-table-wrapper">
 
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3936,9 +3940,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
+            <div class="produk-table-wrapper">
 
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -4494,8 +4498,6 @@ body.modal-open {
                 AU10F_BBJ &amp; AU1010_BBJ
 
             </div>
-
-
 
             <div class="produk-table-wrapper">
 

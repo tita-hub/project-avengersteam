@@ -893,6 +893,78 @@
     }
 
 
+
+    /* =====================================================
+       HERO MOBILE: SAMAKAN UKURAN DENGAN EDUKASI NASABAH
+       Font tetap proporsional dan card mengikuti isi konten.
+    ===================================================== */
+    @media (max-width: 768px) {
+        .edu-page .edu-hero {
+            width: 100% !important;
+            min-height: 190px !important;
+            height: auto !important;
+            max-height: none !important;
+            padding: 28px 25px !important;
+            margin-bottom: 28px !important;
+            box-sizing: border-box !important;
+            border-radius: 20px !important;
+            align-items: center !important;
+        }
+
+        .edu-page .edu-hero .hero-content {
+            width: 100% !important;
+            min-height: 0 !important;
+            height: auto !important;
+            align-items: flex-start !important;
+        }
+
+        .edu-page .edu-hero .hero-text {
+            width: 100% !important;
+            max-width: 100% !important;
+            padding: 0 !important;
+        }
+
+        .edu-page .edu-hero .hero-label {
+            margin-bottom: 10px !important;
+            padding: 5px 12px !important;
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+        }
+
+        .edu-page .edu-hero .hero-label i {
+            font-size: 13px !important;
+        }
+
+        .edu-page .edu-hero .hero-title {
+            margin: 0 0 8px !important;
+            font-size: 30px !important;
+            line-height: 1.1 !important;
+            letter-spacing: normal !important;
+        }
+
+        .edu-page .edu-hero .hero-description {
+            max-width: 100% !important;
+            font-size: 15px !important;
+            line-height: 1.6 !important;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .edu-page .edu-hero {
+            min-height: 190px !important;
+            padding: 28px 25px !important;
+            border-radius: 20px !important;
+        }
+
+        .edu-page .edu-hero .hero-title {
+            font-size: 30px !important;
+        }
+
+        .edu-page .edu-hero .hero-description {
+            font-size: 15px !important;
+        }
+    }
+
 </style>
 
 

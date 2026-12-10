@@ -1002,7 +1002,7 @@ body.modal-open {
 }
 
 
-/* ============================================================    07 RESPONSIVE ============================================================ */
+/* ============================================================   RESPONSIVE TABLET & MOBILE ============================================================ */
 
 @media (max-width: 768px) {
 
@@ -1025,7 +1025,6 @@ body.modal-open {
     .profile-content p,
     .legalitas-item p,
     .avengers-team-page .history-content p,
-    .avengers-team-page .member-info p,
     .member-modal .modal-description {
         font-size: 15px;
         line-height: 1.5;
@@ -1034,6 +1033,8 @@ body.modal-open {
     .avengers-team-page .team-section-title {
         width: 94%;
     }
+
+/* ===========  HISTORY    ========== */
 
     .avengers-team-page .history-box {
         grid-template-columns: 1fr;
@@ -1048,18 +1049,194 @@ body.modal-open {
         padding: 25px;
     }
 
+    /* ===========       MEMBER LIST - MOBILE    ============== */
+
+    .avengers-team-page .member-list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
     .avengers-team-page .member-item {
-        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        min-height: unset;
+        height: auto;
+        padding: 20px;
+        overflow: visible;
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
+
+    .avengers-team-page .member-photo {
+        flex-shrink: 0;
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 18px;
+        overflow: hidden;
+        border-radius: 16px;
+    }
+
+    .avengers-team-page .member-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
     }
 
     .avengers-team-page .member-info {
-        padding: 0 12px;
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .avengers-team-page .member-info h3 {
+        margin: 0 0 5px;
+        font-size: 19px;
+        line-height: 1.35;
+        font-weight: 800;
+    }
+
+    .avengers-team-page .member-position {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .avengers-team-page .member-info p {
+        max-width: 100%;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.7;
+        color: #666666;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    /* TOMBOL */
+
+    .avengers-team-page .member-detail-btn {
+        position: static;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        align-self: flex-end;
+        width: auto;
+        margin-top: 15px;
+        padding: 5px 0;
+        font-size: 12px;
+        white-space: nowrap;
     }
 
     .avengers-team-page .video-box {
         height: 300px;
     }
+
+/* =======       POPUP MEMBER - MOBILE    ========== */
+
+    .member-modal {
+        padding: 15px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .member-modal-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 450px;
+        max-height: 90vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        border-radius: 18px;
+    }
+
+    .member-modal .modal-photo {
+        width: 100%;
+        height: 260px;
+        min-height: 260px;
+        flex-shrink: 0;
+        background: #eeeeee;
+    }
+
+    .member-modal .modal-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .member-modal .modal-info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 25px;
+        overflow: visible;
+    }
+
+    .member-modal .modal-info h2 {
+        font-size: 23px;
+    }
+
+    .member-modal .modal-position {
+        font-size: 12px;
+    }
+
+    .member-modal .modal-description {
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .member-modal-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 10;
+    }
+
 }
+
+/* ======    06.6 RESPONSIVE HP LAYAR KECIL ======== */
+
+@media (max-width: 400px) {
+
+    .avengers-team-page .member-item {
+        padding: 17px;
+    }
+
+    .avengers-team-page .member-photo {
+        width: 130px;
+        height: 130px;
+    }
+
+    .avengers-team-page .member-info h3 {
+        font-size: 18px;
+    }
+
+    .avengers-team-page .member-info p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .avengers-team-page .member-detail-btn {
+        font-size: 11px;
+    }
+
+}
+
 
 
 /* ============================================================ 07  WAKIL PIALANG   ============================================================ */
@@ -8966,6 +9143,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .rekening-header-label::before {
+    flex-shrink: 0;
     content: "";
     width: 6px;
     height: 6px;
@@ -9307,6 +9485,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-label-dot {
+    flex-shrink: 0;
     width: 7px;
     height: 7px;
     border-radius: 50%;
@@ -9355,6 +9534,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .status-icon {
+    flex-shrink: 0;
     width: 19px;
     height: 19px;
     display: flex;
@@ -9380,6 +9560,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .info-icon {
+    flex-shrink: 0;
     width: 38px;
     height: 38px;
     display: flex;
@@ -9644,6 +9825,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .money-node-icon {
+    flex-shrink: 0;
     width: 32px;
     height: 32px;
     display: flex;
@@ -9703,6 +9885,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .warning-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -9841,7 +10024,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- HERO ---------- */
 .transaction-header {
-    max-width: 1050px;
+    max-width: 1080px;
+    box-sizing: border-box;
     margin: 0 auto 24px;
     position: relative;
     overflow: hidden;
@@ -9883,6 +10067,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-header-label::before {
+    flex-shrink: 0;
     content: "";
     width: 7px;
     height: 7px;
@@ -9941,7 +10126,8 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- INFO DEMO ---------- */
 .demo-info {
-    max-width: 1050px;
+    max-width: 1080px;
+    box-sizing: border-box;
     margin: 0 auto 20px;
     display: flex;
     align-items: center;
@@ -9984,7 +10170,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- JUDUL SEKSI ---------- */
 .transaction-section-title {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto 8px;
 }
 
@@ -10027,7 +10213,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
 .transaction-section-title:has(+ .transaction-timeline) {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto;
     box-sizing: border-box;
     padding: 24px 30px 14px;
@@ -10057,7 +10243,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- STEP ---------- */
 .transaction-timeline {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 0 30px 26px;
     box-sizing: border-box;
@@ -10202,7 +10388,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- PERHATIAN ---------- */
 .transaction-security {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 24px auto 0;
     position: relative;
     box-sizing: border-box;
@@ -10225,6 +10411,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-security-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -10253,7 +10440,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* ---------- LEGAL ---------- */
 .transaction-legal-section {
-    max-width: 1050px;
+    max-width: 1080px;
     margin: 32px auto 0;
 }
 
@@ -10367,7 +10554,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- HERO ---------- */
 .online-hero {
     width: 100%;
-    max-width: 1210px;
+    max-width: 1080px;
     margin: 0 auto 24px;
     position: relative;
     overflow: hidden;
@@ -10410,6 +10597,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-label::before {
+    flex-shrink: 0;
     content: "";
     width: 7px;
     height: 7px;
@@ -10464,7 +10652,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- JUDUL SEKSI ---------- */
 .online-section-title {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto 8px;
 }
 
@@ -10507,7 +10695,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
 /* Judul + daftar tahapan menyatu dalam satu container (gaya legalitas) */
 .online-section-title:has(+ .online-timeline) {
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto;
     box-sizing: border-box;
     padding: 24px 30px 14px;
@@ -10538,7 +10726,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- STEP ---------- */
 .online-timeline {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 0 30px 26px;
     box-sizing: border-box;
@@ -10650,7 +10838,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- REKENING TERPISAH ---------- */
 .online-bank-section {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 30px auto 0;
 }
 
@@ -10776,7 +10964,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- LEGAL ---------- */
 .online-legal-section {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 32px auto 0;
 }
 
@@ -10865,7 +11053,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 /* ---------- PERHATIAN ---------- */
 .online-warning {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 24px auto 0;
     position: relative;
     box-sizing: border-box;
@@ -10888,6 +11076,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-warning-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -10987,14 +11176,14 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .rekening-header { padding: 24px 20px; border-radius: 19px; }
     .rekening-header h1 { font-size: 26px; }
     .rekening-header p { font-size: 13px; }
-    .rekening-header-status { align-items: flex-start; line-height: 1.5; }
+    .rekening-header-status { align-items: center; line-height: 1.5; }
     .rekening-section-title h2 { font-size: 21px; }
     .rekening-section-title p { margin-left: 0; }
     .rekening-title-icon { width: 39px; height: 39px; }
     .rekening-card { padding: 20px 18px; }
     .rekening-card h2 { font-size: 22px; }
     .rekening-card-top { align-items: flex-start; }
-    .rekening-info { align-items: flex-start; }
+    .rekening-info { align-items: center; }
 
     /* Tiga halaman prosedur: ukuran mobile seragam */
     .withdrawal-page,
@@ -11015,7 +11204,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .withdrawal-status,
     .transaction-status,
-    .online-status { align-items: flex-start; line-height: 1.5; font-size: 12.5px; }
+    .online-status { align-items: center; line-height: 1.5; font-size: 12.5px; }
 
     .withdrawal-info p,
     .demo-info p { font-size: 13px; }
@@ -17829,4 +18018,303 @@ textarea {
 
 @media (max-width: 650px) {
     .news-breadcrumb { font-size: 12px; }
+}
+
+/* ============================================================
+   REVISI KHUSUS: POSISI 3 CARD KEGIATAN SOSIAL
+   Bagian lain pada halaman Edukasi Umum tidak diubah.
+============================================================ */
+#detail-kegiatan .kegiatan-list {
+    grid-template-columns: repeat(3, minmax(0, 340px));
+    justify-content: center;
+    justify-items: center;
+}
+
+#detail-kegiatan .kegiatan-card {
+    width: 100%;
+    max-width: 340px;
+}
+
+/* Tablet: dua card per baris tetap berada di tengah */
+@media (max-width: 1000px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: repeat(2, minmax(0, 340px));
+        justify-content: center;
+    }
+}
+
+/* HP: satu card per baris dan tetap di tengah */
+@media (max-width: 700px) {
+    #detail-kegiatan .kegiatan-list {
+        grid-template-columns: minmax(0, 420px);
+        justify-content: center;
+    }
+
+    #detail-kegiatan .kegiatan-card {
+        max-width: 420px;
+    }
+}
+
+
+
+/* =========================================================
+   RESPONSIVE COMPACT - EDUKASI UMUM & KEGIATAN LITERASI
+   Perubahan khusus tampilan tablet dan handphone.
+   Struktur Blade dan fungsi JavaScript tidak diubah.
+========================================================= */
+
+/* Card utama Edukasi Umum */
+@media (max-width: 600px) {
+    .edu-page .materi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .edu-page .materi-card {
+        min-width: 0;
+        min-height: 0;
+        border-radius: 10px;
+    }
+
+    .edu-page .edukasi-card-image {
+        height: 105px;
+        padding: 8px 8px 0;
+    }
+
+    .edu-page .edukasi-card-image img {
+        border-radius: 6px;
+    }
+
+    .edu-page .materi-content {
+        padding: 10px 10px 14px;
+    }
+
+    .edu-page .materi-content h2 {
+        margin: 0 0 7px;
+        font-size: 15px;
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .edu-page .materi-content p {
+        margin: 0;
+        font-size: 11px;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+        overflow: hidden;
+    }
+
+    .edu-page .materi-arrow {
+        display: none !important;
+    }
+}
+
+/* Layar HP yang sangat kecil tetap menggunakan 2 kolom */
+@media (max-width: 360px) {
+    .edu-page .materi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .edu-page .edukasi-card-image {
+        height: 90px;
+        padding: 7px 7px 0;
+    }
+
+    .edu-page .materi-content {
+        padding: 9px 8px 12px;
+    }
+
+    .edu-page .materi-content h2 {
+        font-size: 13px;
+    }
+
+    .edu-page .materi-content p {
+        font-size: 10px;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+    }
+}
+
+/* Kegiatan Literasi: 2 card per baris pada handphone */
+@media (max-width: 600px) {
+    #detail-literasi .literasi-list-heading,
+    #detail-literasi .literasi-activity-grid,
+    #detail-literasi .literasi-pagination {
+        width: calc(100% - 28px);
+    }
+
+    #detail-literasi .literasi-activity-grid {
+        max-width: none;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    #detail-literasi .literasi-activity-card {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        margin: 0;
+        border-radius: 9px;
+    }
+
+    #detail-literasi .literasi-activity-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    #detail-literasi .literasi-activity-content {
+        padding: 10px 9px 11px;
+    }
+
+    #detail-literasi .literasi-activity-date {
+        margin-bottom: 5px;
+        font-size: 8px;
+        line-height: 1.35;
+        letter-spacing: .6px;
+    }
+
+    #detail-literasi .literasi-activity-content h3 {
+        margin: 0 0 6px;
+        font-size: 13px;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    #detail-literasi .literasi-activity-content p {
+        margin: 0 0 10px;
+        font-size: 10px;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 5;
+        line-clamp: 5;
+        overflow: hidden;
+    }
+
+    #detail-literasi .literasi-activity-link {
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    #detail-literasi .literasi-list-heading {
+        margin-top: 28px;
+        margin-bottom: 14px;
+    }
+
+    #detail-literasi .literasi-list-heading h3 {
+        font-size: 18px;
+    }
+
+    #detail-literasi .literasi-list-heading p {
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-pagination {
+        gap: 8px;
+        margin-top: 24px;
+        font-size: 11px;
+    }
+
+    #detail-literasi .literasi-pagination button {
+        min-height: 34px;
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+}
+
+/* HP sangat kecil: pertahankan dua kolom dan rapikan jarak */
+@media (max-width: 360px) {
+    #detail-literasi .literasi-activity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    #detail-literasi .literasi-activity-content {
+        padding: 9px 8px 10px;
+    }
+
+    #detail-literasi .literasi-activity-content h3 {
+        font-size: 12px;
+    }
+
+    #detail-literasi .literasi-activity-content p {
+        font-size: 9px;
+    }
+
+    #detail-literasi .literasi-pagination {
+        gap: 5px;
+    }
+}
+
+/* ---------- Dropdown pada breadcrumb ---------- */
+.crumb-dropdown {
+    position: relative;
+    display: inline-flex;
+}
+
+.crumb-dropdown-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.crumb-dropdown-btn:hover,
+.crumb-dropdown-btn[aria-expanded="true"] {
+    color: #166534;
+}
+
+.crumb-dropdown-btn i {
+    font-size: 8px;
+    color: #b3b9b5;
+}
+
+.crumb-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 50;
+    min-width: 200px;
+    padding: 6px;
+    background: #ffffff;
+    border: 1px solid #e3e7e4;
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(16, 32, 24, 0.12);
+}
+
+.crumb-dropdown-menu[hidden] {
+    display: none;
+}
+
+.crumb-dropdown-menu a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 7px;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background .15s ease, color .15s ease;
+}
+
+.crumb-dropdown-menu a:hover {
+    background: #f1faf5;
+    color: #166534;
+}
+
+/* Tombol Kembali di kiri, Buka Newsmaker.id di kanan */
+.article-actions-top {
+    justify-content: space-between;
 }

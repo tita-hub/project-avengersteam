@@ -3,8 +3,20 @@
 
 @section('content')
 
+@php
+    $prosedurMenu = [
+        ['label' => 'Pembukaan Rekening', 'url' => route('prosedur.pembukaan')],
+        ['label' => 'Penarikan Dana',     'url' => route('prosedur.penarikan')],
+        ['label' => 'Petunjuk Transaksi', 'url' => route('prosedur.petunjuk')],
+    ];
+@endphp
+
 <div class="online-page">
-    <x-breadcrumb :items="['Prosedur', 'Pembukaan Rekening']" max="1050px" />
+    <x-breadcrumb :items="[
+        ['label' => 'Dashboard', 'url' => route('dashboard')],
+        ['label' => 'Prosedur', 'children' => $prosedurMenu],
+        ['label' => 'Pembukaan Rekening'],
+    ]" max="1050px" />
 
     {{-- =====================================================
          HERO
