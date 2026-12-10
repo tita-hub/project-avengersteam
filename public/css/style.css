@@ -9143,6 +9143,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .rekening-header-label::before {
+    flex-shrink: 0;
     content: "";
     width: 6px;
     height: 6px;
@@ -9484,6 +9485,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .withdrawal-label-dot {
+    flex-shrink: 0;
     width: 7px;
     height: 7px;
     border-radius: 50%;
@@ -9532,6 +9534,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .status-icon {
+    flex-shrink: 0;
     width: 19px;
     height: 19px;
     display: flex;
@@ -9557,6 +9560,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .info-icon {
+    flex-shrink: 0;
     width: 38px;
     height: 38px;
     display: flex;
@@ -9821,6 +9825,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .money-node-icon {
+    flex-shrink: 0;
     width: 32px;
     height: 32px;
     display: flex;
@@ -9880,6 +9885,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .warning-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -10061,6 +10067,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-header-label::before {
+    flex-shrink: 0;
     content: "";
     width: 7px;
     height: 7px;
@@ -10404,6 +10411,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .transaction-security-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -10589,6 +10597,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-label::before {
+    flex-shrink: 0;
     content: "";
     width: 7px;
     height: 7px;
@@ -11067,6 +11076,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 }
 
 .online-warning-icon {
+    flex-shrink: 0;
     width: 31px;
     height: 31px;
     display: flex;
@@ -11166,14 +11176,14 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
     .rekening-header { padding: 24px 20px; border-radius: 19px; }
     .rekening-header h1 { font-size: 26px; }
     .rekening-header p { font-size: 13px; }
-    .rekening-header-status { align-items: flex-start; line-height: 1.5; }
+    .rekening-header-status { align-items: center; line-height: 1.5; }
     .rekening-section-title h2 { font-size: 21px; }
     .rekening-section-title p { margin-left: 0; }
     .rekening-title-icon { width: 39px; height: 39px; }
     .rekening-card { padding: 20px 18px; }
     .rekening-card h2 { font-size: 22px; }
     .rekening-card-top { align-items: flex-start; }
-    .rekening-info { align-items: flex-start; }
+    .rekening-info { align-items: center; }
 
     /* Tiga halaman prosedur: ukuran mobile seragam */
     .withdrawal-page,
@@ -11194,7 +11204,7 @@ body.nav-dark-mode .top-nav .nav-item.active::after {
 
     .withdrawal-status,
     .transaction-status,
-    .online-status { align-items: flex-start; line-height: 1.5; font-size: 12.5px; }
+    .online-status { align-items: center; line-height: 1.5; font-size: 12.5px; }
 
     .withdrawal-info p,
     .demo-info p { font-size: 13px; }
