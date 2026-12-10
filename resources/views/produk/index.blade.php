@@ -1966,10 +1966,9 @@ body.modal-open {
 
             </div>
 
+            <div class="produk-table-wrapper">
 
-            <div class="produk-detail-table">
-
-                <table>
+                <table class="produk-detail-table">
 
                     <thead>
 
@@ -2743,9 +2742,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
-
-                <table>
+            <div class="produk-table-wrapper">
+                
+                <table class="produk-detail-table">
                     <thead>
                         <tr>
                             <th>SPESIFIKASI</th>
@@ -3022,9 +3021,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
-
-                <table>
+            <div class="produk-table-wrapper">
+    
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3330,9 +3329,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
-
-                <table>
+            <div class="produk-table-wrapper">
+    
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3589,7 +3588,7 @@ body.modal-open {
                 </div>
 
             </div>
-
+=
 
             <div class="produk-detail-description">
 
@@ -3621,7 +3620,6 @@ body.modal-open {
 
             </div>
 
-
             <div class="produk-spec-heading">
 
                 FOREX TRADE TABLE
@@ -3632,10 +3630,9 @@ body.modal-open {
 
             </div>
 
-
-            <div class="produk-detail-table">
-
-                <table>
+            <div class="produk-table-wrapper">
+    
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -3936,9 +3933,9 @@ body.modal-open {
             </div>
 
 
-            <div class="produk-detail-table">
-
-                <table>
+            <div class="produk-table-wrapper">
+    
+                <table class="produk-detail-table">
 
                     <thead>
                         <tr>
@@ -4494,8 +4491,6 @@ body.modal-open {
                 AU10F_BBJ &amp; AU1010_BBJ
 
             </div>
-
-
 
             <div class="produk-table-wrapper">
 
