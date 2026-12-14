@@ -219,35 +219,34 @@ class SyncNewsmakerNews extends Command
             $category = Str::upper(str_replace('-', ' ', $seg[count($seg) - 2] ?? 'NEWS'));
         }
 
-        // Tanggal di URL (ddmmyyyy) dipakai sebagai patokan karena paling dapat dipercaya
-$urlDate = null;
-if (preg_match('#/(\d{2})(\d{2})(\d{4})-#', $path, $u)) {
-    $urlDate = Carbon::create((int) $u[3], (int) $u[2], (int) $u[1], 0, 0, 0, 'Asia/Jakarta');
-}
+        // Tanggal di URL hanya cadangan (formatnya tidak dijamin ddmmyyyy)
+        $urlDate = null;
+        if (preg_match('#/(\d{2})(\d{2})(\d{4})-#', $path, $u)
+            && checkdate((int) $u[2], (int) $u[1], (int) $u[3])) {
+            $urlDate = Carbon::create((int) $u[3], (int) $u[2], (int) $u[1], 0, 0, 0, 'Asia/Jakarta');
+        }
 
-// Tanggal dari teks kartu: "19 Nov 2026 - 09.55" (WIB)
-$publishedAt = null;
-$hasDate     = false;
+        // Tanggal dari teks kartu: "19 Nov 2026 - 09.55" (WIB) -> sumber utama
+        $publishedAt = null;
+        $hasDate     = false;
 
-if (preg_match('/(\d{1,2})\s+([A-Za-z]{3,})\s+(\d{4})\s*-\s*(\d{1,2})[.:](\d{2})/u', (string) $text($scope), $m)) {
-    $mon = self::MONTHS[strtolower(substr($m[2], 0, 3))] ?? null;
-    if ($mon) {
-        $publishedAt = Carbon::create((int) $m[3], $mon, (int) $m[1], (int) $m[4], (int) $m[5], 0, 'Asia/Jakarta');
-        $hasDate     = true;
-    }
-}
+        if (preg_match('/(\d{1,2})\s+([A-Za-z]{3,})\s+(\d{4})\s*-\s*(\d{1,2})[.:](\d{2})/u', (string) $text($scope), $m)) {
+            $mon = self::MONTHS[strtolower(substr($m[2], 0, 3))] ?? null;
+            if ($mon) {
+                $publishedAt = Carbon::create((int) $m[3], $mon, (int) $m[1], (int) $m[4], (int) $m[5], 0, 'Asia/Jakarta');
+                $hasDate     = true;
+            }
+        }
 
-// Kalau tanggal kartu tidak cocok dengan URL, pakai tanggal URL (jam tetap dari kartu)
-if ($publishedAt && $urlDate && $publishedAt->toDateString() !== $urlDate->toDateString()) {
-    $publishedAt = $urlDate->copy()->setTime($publishedAt->hour, $publishedAt->minute);
-}
+        // Tidak ada tanggal kartu -> pakai URL, tapi hanya kalau masuk akal (bukan masa depan)
+        if (! $publishedAt && $urlDate && ! $urlDate->isFuture()) {
+            $publishedAt = $urlDate;
+        }
 
-// Kalau teks kartu tidak punya tanggal, pakai tanggal URL
-if (! $publishedAt) {
-    $publishedAt = $urlDate;
-}
-
-if (! $publishedAt) return null;
+        // Tanggal di masa depan pasti salah, lewati daripada tampil ngawur
+        if (! $publishedAt || $publishedAt->gt(now()->addHour())) {
+            return null;
+        }
 
         return [
             'title'        => $title,

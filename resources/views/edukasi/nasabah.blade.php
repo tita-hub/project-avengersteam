@@ -2645,7 +2645,17 @@ cursor: zoom-out;
              HERO
 
              ======================================================== --}}
-        <x-breadcrumb :items="['Edukasi', 'Edukasi Nasabah']" />
+        <div class="edu-container" id="eduBreadcrumb">
+            <x-breadcrumb :items="[
+                ['label' => 'Dashboard', 'url' => route('dashboard')],
+                ['label' => 'Edukasi', 'children' => [
+                    ['label' => 'Edukasi Nasabah', 'url' => route('edukasi.nasabah')],
+                    ['label' => 'Edukasi Konsultan', 'url' => route('edukasi.konsultan')],
+                    ['label' => 'Edukasi Umum',    'url' => route('edukasi.umum')],
+                ]],
+                ['label' => 'Edukasi Nasabah'],
+            ]" />
+        </div>
 
         <section class="edu-hero">
 
